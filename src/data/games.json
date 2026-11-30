@@ -1437,5 +1437,24 @@
       "es": "Se abre la página en la tele (o en un PC conectado a ella), se escanea el código QR y se juega a minijuegos de fiesta cortos con el teléfono como control. Unos bots ocupan los lugares vacíos, así que bastan dos personas."
     },
     "tested": null
+  },
+  {
+    "id": "usdoku",
+    "name": "UsDoku",
+    "url": "https://www.usdoku.com/",
+    "keyword": "usdoku",
+    "types": ["arcade"],
+    "languages": ["en"],
+    "audience": ["friends"],
+    "players": { "min": 2, "max": 15 },
+    "duration": { "min": 10, "max": 30 },
+    "free": true, "noAccount": true, "mobile": false, "sharedScreen": true,
+    "desc": {
+      "en": "Sudoku as a race: everyone solves the same grid at once and each block goes to the first player who gets it right. Create a game, share the 4-letter code, up to 15 players. Free with ads.",
+      "fr": "Le sudoku en course : tout le monde remplit la même grille en même temps et chaque bloc revient au premier qui le réussit. On crée une partie, on partage le code à 4 lettres, jusqu'à 15 joueurs. Gratuit, avec publicité.",
+      "es": "El sudoku como carrera: todos resuelven la misma cuadrícula a la vez y cada bloque es del primero que lo acierta. Se crea una partida, se comparte el código de 4 letras, hasta 15 jugadores. Gratis, con publicidad."
+    },
+    "cover": false,
+    "tested": null
   }
 ]
