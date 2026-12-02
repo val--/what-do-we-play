@@ -332,10 +332,10 @@
   },
   "trickster-cards": {
     "state": "online",
-    "fails": 1,
+    "fails": 0,
     "lastChecked": "2026-12-02",
-    "lastOk": "2026-12-01",
-    "lastResult": "ECONNREFUSED",
+    "lastOk": "2026-12-02",
+    "lastResult": "HTTP 200",
     "added": "2026-11-19"
   },
   "cardgames-io": {
@@ -587,6 +587,14 @@
     "added": "2026-11-30"
   },
   "roadrival": {
+    "state": "online",
+    "fails": 0,
+    "lastChecked": "2026-12-02",
+    "lastOk": "2026-12-02",
+    "lastResult": "HTTP 200",
+    "added": "2026-12-02"
+  },
+  "scriptblade": {
     "state": "online",
     "fails": 0,
     "lastChecked": "2026-12-02",
