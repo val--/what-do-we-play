@@ -1456,5 +1456,23 @@
     },
     "cover": false,
     "tested": null
+  },
+  {
+    "id": "roadrival",
+    "name": "RoadRival",
+    "url": "https://roadrival.io/",
+    "keyword": "roadrival",
+    "types": ["arcade"],
+    "languages": ["en"],
+    "audience": ["friends"],
+    "players": { "min": 2, "max": 8 },
+    "duration": { "min": 10, "max": 30 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "A tower defence duel: each player lays the road the enemies will follow and places towers to protect their castle; the last castle standing wins. Private rooms by link or code, one against one, in teams or free-for-all, plus a co-op mode. Free, with optional purchases.",
+      "fr": "Un duel de défense de tours : chacun trace la route que suivront les ennemis et pose des tours pour protéger son château ; le dernier château debout gagne. Salons privés par lien ou par code, en un contre un, en équipes ou chacun pour soi, et un mode coopératif. Gratuit, avec achats facultatifs.",
+      "es": "Un duelo de defensa de torres: cada jugador traza el camino que seguirán los enemigos y coloca torres para proteger su castillo; gana el último castillo en pie. Salas privadas por enlace o código, uno contra uno, por equipos o todos contra todos, y un modo cooperativo. Gratis, con compras opcionales."
+    },
+    "tested": null
   }
 ]
