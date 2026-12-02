@@ -1474,5 +1474,23 @@
       "es": "Un duelo de defensa de torres: cada jugador traza el camino que seguirán los enemigos y coloca torres para proteger su castillo; gana el último castillo en pie. Salas privadas por enlace o código, uno contra uno, por equipos o todos contra todos, y un modo cooperativo. Gratis, con compras opcionales."
     },
     "tested": null
+  },
+  {
+    "id": "scriptblade",
+    "name": "ScriptBlade",
+    "url": "https://scriptblade.com/",
+    "keyword": "scriptblade",
+    "types": ["words"],
+    "languages": ["en"],
+    "audience": ["friends", "coworkers"],
+    "players": { "min": 2, "max": 10 },
+    "duration": { "min": 5, "max": 15 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "A word duel: each turn shows a few letters and you have seconds to type a word that contains them, then pick who it hits. The rarer the word, the bigger the damage; power cards add a bit of strategy. Rooms by invite link, bots can fill empty seats. Free, no ads, nothing to buy.",
+      "fr": "Un duel de mots en anglais : à chaque tour, quelques lettres s'affichent et on a quelques secondes pour taper un mot qui les contient, puis on choisit qui il frappe. Plus le mot est rare, plus il fait mal ; des cartes de pouvoir ajoutent un peu de stratégie. Salons par lien d'invitation, des robots peuvent compléter. Gratuit, sans publicité, rien à acheter.",
+      "es": "Un duelo de palabras en inglés: en cada turno aparecen unas letras y hay unos segundos para escribir una palabra que las contenga y elegir a quién golpea. Cuanto más rara la palabra, más daño hace; las cartas de poder añaden algo de estrategia. Salas por enlace de invitación, con bots para completar. Gratis, sin publicidad y sin nada que comprar."
+    },
+    "tested": null
   }
 ]
