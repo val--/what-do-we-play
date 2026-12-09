@@ -41,6 +41,8 @@ A candidate qualifies only if ALL of these hold:
 - At least TWO independent sources mention it, and at least one of them was published in the last three years. These do NOT count as sources: the game's own site, posts written by its creator or team (Show HN, a launch post, a Product Hunt page they submitted), press releases, and a second blog that copies the same list. Write down the URL and the date of each source.
 - You fetched the game's own site yourself and it responded with a real game page (not a parked domain, not a domain for sale, not a shutdown notice).
 
+These are the only reasons to drop a candidate. Never drop one because its type, language or kind of game is already well covered in the catalogue: two good blind tests are better than one. If you hold more qualifying games than the limits allow, prefer those that fill a gap, and list the others under "Écartés" with the words "limite atteinte".
+
 Always read the HOME page of a game's site, not only the page a source linked to. If it announces a new version, a new name, a move to another address or a shutdown ("we built a new version", "we've moved", "now called…", "try …"), follow it: evaluate the successor's own site instead, use the successor's name and address in the entry, and never propose the old address. Many sites are JavaScript apps whose raw HTML is empty: when a fetch returns almost no text, read the page another way (its script bundle, or a rendered view) before concluding anything.
 
 ### Games "to decide"
@@ -51,6 +53,8 @@ Small and recent games rarely have two independent sources, and the owner has ac
 - Its own site states in words that it is free, whether an account is needed, and how many players can join. For a game "to decide", none of these three may rest on a default of section 3.
 - The site looks finished and maintained: no "beta", "coming soon" or "alpha" label on the game itself, no broken pages.
 - Nothing you read suggests it is unsuitable (adult packs as the main content, gambling, an open chat with strangers as the only way to play).
+
+A candidate that misses ONLY the two-sources condition is never simply dropped: if its own site states the three facts above, it goes in this list; if it does not, list it under "Écartés" with the fact that is missing.
 
 At most three per week; prefer those that fill a gap in the catalogue. Their entries are written exactly like the others. If you have more than three, keep the three with the clearest sites and list the rest under "Écartés".
 
