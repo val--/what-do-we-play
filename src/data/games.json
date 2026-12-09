@@ -1492,5 +1492,41 @@
       "es": "Un duelo de palabras en inglés: en cada turno aparecen unas letras y hay unos segundos para escribir una palabra que las contenga y elegir a quién golpea. Cuanto más rara la palabra, más daño hace; las cartas de poder añaden algo de estrategia. Salas por enlace de invitación, con bots para completar. Gratis, sin publicidad y sin nada que comprar."
     },
     "tested": null
+  },
+  {
+    "id": "songclash",
+    "name": "SongClash",
+    "url": "https://songclash.io/",
+    "keyword": "songclash",
+    "types": ["music"],
+    "languages": ["fr", "en"],
+    "audience": ["family", "friends", "coworkers"],
+    "players": { "min": 2, "max": 20 },
+    "duration": { "min": 5, "max": 20 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "A music blind test: a clip plays and everyone types the artist and title, with bonus points for speed. Private games by link, code or QR code, with 46 playlists or your own imported from Spotify or Deezer. Free, no sign-up; an optional paid plan adds extras.",
+      "fr": "Un blind test musical : un extrait passe et chacun tape l'artiste et le titre, avec des points en plus pour les plus rapides. Partie privée par lien, code ou QR code, avec 46 playlists ou la sienne importée de Spotify ou Deezer. Gratuit et sans inscription ; une offre payante facultative ajoute des bonus.",
+      "es": "Un juego de adivinar canciones: suena un fragmento y cada uno escribe el artista y el título, con puntos extra por rapidez. Partidas privadas por enlace, código o QR, con 46 listas o la tuya importada de Spotify o Deezer. Gratis y sin registro; un plan de pago opcional añade extras."
+    },
+    "tested": null
+  },
+  {
+    "id": "numonaut",
+    "name": "Numonaut",
+    "url": "https://numonaut.com/",
+    "keyword": "numonaut",
+    "types": ["quiz"],
+    "languages": ["en"],
+    "audience": ["family", "friends", "coworkers"],
+    "players": { "min": 2, "max": 50 },
+    "duration": { "min": 5, "max": 15 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "An estimation game: everyone guesses the same real-world numbers, and the closest guesses send their little rocket higher. The host creates a room and friends join by code on their own phone or computer. Free, no account, no ads.",
+      "fr": "Un jeu d'estimation en anglais : tout le monde devine les mêmes chiffres réels, et les réponses les plus proches font monter leur petite fusée. L'hôte crée un salon et les amis le rejoignent par code, chacun sur son téléphone ou son ordinateur. Gratuit, sans compte et sans publicité.",
+      "es": "Un juego de estimación en inglés: todos adivinan las mismas cifras reales y las respuestas más cercanas hacen subir su pequeño cohete. El anfitrión crea una sala y los amigos entran con un código, cada uno desde su móvil u ordenador. Gratis, sin cuenta y sin publicidad."
+    },
+    "tested": null
   }
 ]
