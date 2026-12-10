@@ -1528,5 +1528,23 @@
       "es": "Un juego de estimación en inglés: todos adivinan las mismas cifras reales y las respuestas más cercanas hacen subir su pequeño cohete. El anfitrión crea una sala y los amigos entran con un código, cada uno desde su móvil u ordenador. Gratis, sin cuenta y sin publicidad."
     },
     "tested": null
+  },
+  {
+    "id": "tenpai",
+    "name": "Tenpai.gg",
+    "url": "https://tenpai.gg/",
+    "keyword": "tenpai mahjong",
+    "types": ["board"],
+    "languages": ["en", "fr"],
+    "audience": ["friends"],
+    "players": { "min": 2, "max": 4 },
+    "duration": { "min": 25, "max": 50 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "Japanese riichi mahjong at a four-seat table. The host opens a private room and shares a code or link; bots fill the empty seats. A short game takes about 25 minutes, a full one about 50. Free, no account needed; ads and an optional subscription for extras.",
+      "fr": "Le mahjong japonais (riichi) autour d'une table de quatre. L'hôte ouvre une salle privée et partage un code ou un lien ; des robots prennent les places vides. Une partie courte dure environ 25 minutes, une complète environ 50. Gratuit et sans compte ; de la publicité et un abonnement facultatif pour des extras.",
+      "es": "Mahjong japonés (riichi) en una mesa de cuatro. El anfitrión abre una sala privada y comparte un código o un enlace; los bots ocupan los asientos libres. Una partida corta dura unos 25 minutos, una completa unos 50. Gratis y sin cuenta; con publicidad y una suscripción opcional para extras."
+    },
+    "tested": null
   }
 ]
