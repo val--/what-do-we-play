@@ -290,6 +290,16 @@ h1.need { font-size: clamp(1.9rem, 5.2vw, 3rem); line-height: 1.08; letter-spaci
 .shots a { display: block; overflow: hidden; background: var(--line); border: 1.5px solid var(--line); border-radius: 12px; transition: border-color .12s; }
 .shots a:hover { border-color: var(--green); }
 .shots img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+.viewer { width: 100vw; max-width: none; height: 100dvh; max-height: none; margin: 0; padding: 0; border: 0; background: transparent; overflow: hidden; }
+.viewer::backdrop { background: rgb(8 12 24 / .9); }
+.viewer[open] { display: grid; place-items: center; }
+.viewer img { max-width: calc(100vw - 2rem); max-height: calc(100dvh - 5rem); border-radius: 8px; box-shadow: 0 10px 40px rgb(0 0 0 / .5); touch-action: pan-y; }
+.viewer button { position: absolute; display: grid; place-items: center; width: 2.8rem; height: 2.8rem; font-size: 2rem; line-height: 1; color: #fff; background: rgb(255 255 255 / .12); border: 0; border-radius: 999px; cursor: pointer; }
+.viewer button:hover, .viewer button:focus-visible { background: rgb(255 255 255 / .25); }
+.viewer .close { top: .8rem; right: .8rem; }
+.viewer .prev { left: .8rem; top: 50%; translate: 0 -50%; }
+.viewer .next { right: .8rem; top: 50%; translate: 0 -50%; }
+.viewer .count { position: absolute; bottom: .9rem; left: 0; right: 0; margin: 0; text-align: center; font-size: .9rem; font-weight: 600; color: rgb(255 255 255 / .8); }
 .alike { margin-top: 2rem; }
 .alike h2 { margin: 0 0 .8rem; font-family: var(--head); font-weight: 750; font-size: 1.4rem; }
 

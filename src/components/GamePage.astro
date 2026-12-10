@@ -83,9 +83,18 @@ const counted = { 'data-goatcounter-click': `open/${g.id}`, 'data-goatcounter-ti
       <h2>{t.shots}</h2>
       <ul>
         {shots.map((file, i) => (
-          <li><a href={`${base}/shots/${file}`} target="_blank" rel="noopener"><img src={`${base}/shots/${file}`} alt={t.shotAlt(g.name, i + 1)} loading="lazy" decoding="async" /></a></li>
+          <li><a href={`${base}/shots/${file}`} target="_blank" rel="noopener" data-shot={i}><img src={`${base}/shots/${file}`} alt={t.shotAlt(g.name, i + 1)} loading="lazy" decoding="async" /></a></li>
         ))}
       </ul>
+      {/* Viewer: opens a screenshot over the page instead of a new tab; the links still work without JavaScript. */}
+      <dialog class="viewer" aria-label={t.shots}>
+        <img alt="" />
+        <button type="button" class="close" aria-label={t.shotClose}>×</button>
+        {shots.length > 1 && <button type="button" class="prev" aria-label={t.shotPrev}>‹</button>}
+        {shots.length > 1 && <button type="button" class="next" aria-label={t.shotNext}>›</button>}
+        {shots.length > 1 && <p class="count"></p>}
+      </dialog>
+      <script src="../scripts/viewer.js"></script>
     </section>
   )}
 

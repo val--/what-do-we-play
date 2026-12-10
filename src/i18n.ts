@@ -86,6 +86,7 @@ export const strings = {
     similarTo: (name: string) => `Games similar to ${name}`,
     shots: 'Screenshots',
     shotAlt: (name: string, n: number) => `${name}, screenshot ${n}`,
+    shotClose: 'Close', shotPrev: 'Previous screenshot', shotNext: 'Next screenshot',
     fact: {
       inspiredBy: 'Inspired by', officialOf: 'Official version of',
       paid: 'Paid', noAccount: 'No sign-up', needsAccount: 'Sign-up needed',
@@ -161,6 +162,7 @@ export const strings = {
     similarTo: (name: string) => `Jeux similaires à ${name}`,
     shots: "Captures d'écran",
     shotAlt: (name: string, n: number) => `${name}, capture ${n}`,
+    shotClose: 'Fermer', shotPrev: 'Capture précédente', shotNext: 'Capture suivante',
     fact: {
       inspiredBy: 'Inspiré de', officialOf: 'Version officielle de',
       paid: 'Payant', noAccount: 'Sans inscription', needsAccount: 'Inscription requise',
@@ -236,6 +238,7 @@ export const strings = {
     similarTo: (name: string) => `Juegos parecidos a ${name}`,
     shots: 'Capturas de pantalla',
     shotAlt: (name: string, n: number) => `${name}, captura ${n}`,
+    shotClose: 'Cerrar', shotPrev: 'Captura anterior', shotNext: 'Captura siguiente',
     fact: {
       inspiredBy: 'Inspirado en', officialOf: 'Versión oficial de',
       paid: 'De pago', noAccount: 'Sin registro', needsAccount: 'Registro obligatorio',
