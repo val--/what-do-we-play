@@ -620,7 +620,7 @@
   },
   "tenpai": {
     "state": "online",
-    "fails": 1,
+    "fails": 2,
     "lastChecked": "2026-12-10",
     "lastResult": "\"tenpai mahjong\" not found on page",
     "added": "2026-12-10"
