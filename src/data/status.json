@@ -619,12 +619,12 @@
     "added": "2026-12-09"
   },
   "tenpai": {
-    "state": "offline",
-    "fails": 3,
+    "state": "online",
+    "fails": 0,
     "lastChecked": "2026-12-11",
-    "lastResult": "\"tenpai mahjong\" not found on page",
-    "added": "2026-12-10",
-    "offlineSince": "2026-12-11"
+    "lastOk": "2026-12-10",
+    "lastResult": "keyword fixed by hand",
+    "added": "2026-12-10"
   },
   "iq-versus": {
     "state": "online",
