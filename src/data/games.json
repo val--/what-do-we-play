@@ -1546,5 +1546,23 @@
       "es": "Mahjong japonés (riichi) en una mesa de cuatro. El anfitrión abre una sala privada y comparte un código o un enlace; los bots ocupan los asientos libres. Una partida corta dura unos 25 minutos, una completa unos 50. Gratis y sin cuenta; con publicidad y una suscripción opcional para extras."
     },
     "tested": null
+  },
+  {
+    "id": "iq-versus",
+    "name": "IQ Versus",
+    "url": "https://www.iqversus.com/",
+    "keyword": "iq versus",
+    "types": ["quiz"],
+    "languages": ["en"],
+    "audience": ["family", "friends", "coworkers"],
+    "players": { "min": 2, "max": 32 },
+    "duration": { "min": 5, "max": 15 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "Logic puzzles in the style of an IQ test: everyone gets the same picture puzzle at the same time and picks the missing piece, with extra points for speed. The host creates a private room, sets the rounds, timer and difficulty, and shares a link. The puzzles are pictures, so they need almost no English. Free, no account.",
+      "fr": "Des énigmes de logique façon test de QI : tout le monde reçoit la même énigme en images au même moment et choisit la pièce manquante, avec des points en plus pour la rapidité. L'hôte crée un salon privé, règle le nombre de manches, le temps et la difficulté, puis partage un lien. Le site est en anglais, mais les énigmes sont des dessins, avec presque rien à lire. Gratuit et sans compte.",
+      "es": "Acertijos de lógica al estilo de un test de CI: todos reciben el mismo acertijo en imágenes a la vez y eligen la pieza que falta, con puntos extra por rapidez. El anfitrión crea una sala privada, ajusta las rondas, el tiempo y la dificultad, y comparte un enlace. El sitio está en inglés, pero los acertijos son dibujos y casi no hace falta leer. Gratis y sin cuenta."
+    },
+    "tested": null
   }
 ]
