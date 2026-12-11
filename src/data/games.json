@@ -1564,5 +1564,23 @@
       "es": "Acertijos de lógica al estilo de un test de CI: todos reciben el mismo acertijo en imágenes a la vez y eligen la pieza que falta, con puntos extra por rapidez. El anfitrión crea una sala privada, ajusta las rondas, el tiempo y la dificultad, y comparte un enlace. El sitio está en inglés, pero los acertijos son dibujos y casi no hace falta leer. Gratis y sin cuenta."
     },
     "tested": null
+  },
+  {
+    "id": "canvas-clash",
+    "name": "Canvas Clash",
+    "url": "https://gametje.com/games/canvas_clash/",
+    "keyword": "canvas clash",
+    "types": ["drawing"],
+    "languages": ["en"],
+    "audience": ["friends", "coworkers"],
+    "players": { "min": 3, "max": 16 },
+    "duration": { "min": 10, "max": 20 },
+    "free": false, "noAccount": true, "mobile": true, "sharedScreen": true,
+    "desc": {
+      "en": "Two players draw the same word at the same time on their phones, the others guess, then everyone votes for their favourite drawing. A computer or TV shows the game to the whole group. The first three games are free with no account (up to 10 players), a free account adds six more, then a 72-hour pass is paid. For adults.",
+      "fr": "Deux joueurs dessinent le même mot en même temps sur leur téléphone, les autres devinent, puis tout le monde vote pour son dessin préféré. Un ordinateur ou une télé montre la partie à tout le groupe. Les trois premières parties sont gratuites et sans compte (jusqu'à 10 joueurs), un compte gratuit en ajoute six, puis un pass de 72 heures est payant. Pour adultes.",
+      "es": "Dos jugadores dibujan la misma palabra a la vez en su móvil, los demás adivinan y luego todos votan su dibujo favorito. Un ordenador o una tele muestra la partida a todo el grupo. Las tres primeras partidas son gratis y sin cuenta (hasta 10 jugadores), una cuenta gratuita añade seis más y después hay que pagar un pase de 72 horas. Para adultos."
+    },
+    "tested": null
   }
 ]
