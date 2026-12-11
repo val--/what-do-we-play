@@ -1555,7 +1555,7 @@
     "types": ["quiz"],
     "languages": ["en"],
     "audience": ["family", "friends", "coworkers"],
-    "players": { "min": 2, "max": 32 },
+    "players": { "min": 1, "max": 32 },
     "duration": { "min": 5, "max": 15 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
     "desc": {
