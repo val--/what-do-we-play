@@ -43,6 +43,8 @@ const ogImage = new URL(`${base}/og-${locale}.png`, Astro.site);
     <script is:inline data-goatcounter="https://whatdoweplay.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
     <!-- Applies a theme chosen earlier before the page paints, to avoid a flash. -->
     <script is:inline>try { var th = localStorage.getItem('wdwp:theme'); if (th === 'light' || th === 'dark') document.documentElement.dataset.theme = th; } catch (e) {}</script>
+    <!-- Christmas season (5 to 26 December, visitor's own date): light snow on the dark theme, see scripts/festive.js. -->
+    <script is:inline>(function () { var d = new Date(); if (d.getMonth() === 11 && d.getDate() >= 5 && d.getDate() <= 26) document.documentElement.classList.add('xmas'); })();</script>
     <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
   </head>
   <body>
@@ -70,5 +72,6 @@ const ogImage = new URL(`${base}/og-${locale}.png`, Astro.site);
     </footer>
 
     <script src="../scripts/theme.js"></script>
+    <script src="../scripts/festive.js"></script>
   </body>
 </html>
