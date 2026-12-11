@@ -622,8 +622,8 @@
     "state": "online",
     "fails": 0,
     "lastChecked": "2026-12-11",
-    "lastOk": "2026-12-10",
-    "lastResult": "keyword fixed by hand",
+    "lastOk": "2026-12-11",
+    "lastResult": "HTTP 200",
     "added": "2026-12-10"
   },
   "iq-versus": {
