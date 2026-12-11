@@ -37,6 +37,8 @@ const tested = formatDate(locale, g.tested);
 const lists = published.filter((l) => l.match(g));
 const alike = similar(g);
 const shots = shotsOf(g.id);
+// Only the first screenshots show as thumbnails; the last one shown opens the viewer on all of them.
+const SHOWN = 3;
 const counted = { 'data-goatcounter-click': `open/${g.id}`, 'data-goatcounter-title': g.name };
 ---
 <Base
@@ -83,7 +85,12 @@ const counted = { 'data-goatcounter-click': `open/${g.id}`, 'data-goatcounter-ti
       <h2>{t.shots}</h2>
       <ul>
         {shots.map((file, i) => (
-          <li><a href={`${base}/shots/${file}`} target="_blank" rel="noopener" data-shot={i}><img src={`${base}/shots/${file}`} alt={t.shotAlt(g.name, i + 1)} loading="lazy" decoding="async" /></a></li>
+          <li class:list={{ hidden: i >= SHOWN }}>
+            <a href={`${base}/shots/${file}`} target="_blank" rel="noopener" data-shot={i} aria-label={i === SHOWN - 1 && shots.length > SHOWN ? t.shotsAll(shots.length) : undefined}>
+              <img src={`${base}/shots/${file}`} alt={t.shotAlt(g.name, i + 1)} loading="lazy" decoding="async" />
+              {i === SHOWN - 1 && shots.length > SHOWN && <span class="more" aria-hidden="true">+{shots.length - SHOWN}</span>}
+            </a>
+          </li>
         ))}
       </ul>
       {/* Viewer: opens a screenshot over the page instead of a new tab; the links still work without JavaScript. */}

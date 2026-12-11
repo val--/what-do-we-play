@@ -286,10 +286,14 @@ h1.need { font-size: clamp(1.9rem, 5.2vw, 3rem); line-height: 1.08; letter-spaci
 .checks .icon { color: var(--green-ink); }
 .shots { margin-top: 2rem; }
 .shots h2 { margin: 0 0 .8rem; font-family: var(--head); font-weight: 750; font-size: 1.4rem; }
-.shots ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: .8rem; }
-.shots a { display: block; overflow: hidden; background: var(--line); border: 1.5px solid var(--line); border-radius: 12px; transition: border-color .12s; }
+.shots ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: .6rem; }
+.shots a { position: relative; display: block; overflow: hidden; background: #0b1020; border: 1.5px solid var(--line); border-radius: 12px; transition: border-color .12s; }
 .shots a:hover { border-color: var(--green); }
-.shots img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+/* Whole picture, never cropped: phone screenshots stand upright on a dark band. */
+.shots img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: contain; }
+.shots .hidden { display: none; }
+.shots .more { position: absolute; inset: 0; display: grid; place-items: center; font-family: var(--head); font-size: 2rem; font-weight: 750; color: #fff; background: rgb(8 12 24 / .6); }
+.shots a:hover .more { background: rgb(8 12 24 / .45); }
 .viewer { width: 100vw; max-width: none; height: 100dvh; max-height: none; margin: 0; padding: 0; border: 0; background: transparent; overflow: hidden; }
 .viewer::backdrop { background: rgb(8 12 24 / .9); }
 .viewer[open] { display: grid; place-items: center; }
