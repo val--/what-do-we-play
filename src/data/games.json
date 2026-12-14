@@ -1600,5 +1600,23 @@
       "es": "Adivina la película por sus imágenes: todos recorren escenas de la misma película y tienen cinco intentos para dar con el título. El anfitrión abre una sala privada, elige una lista (animación, ciencia ficción, años 90, películas de Navidad…) y comparte un código o un enlace. Las películas de terror están en listas aparte, señaladas."
     },
     "tested": null
+  },
+  {
+    "id": "imposter-games",
+    "name": "Imposter Games",
+    "url": "https://www.impostergames.io/",
+    "keyword": "imposter games",
+    "types": ["collection", "bluff", "drawing", "words"],
+    "languages": ["en"],
+    "audience": ["family", "friends", "coworkers"],
+    "players": { "min": 2, "max": 24 },
+    "duration": { "min": 5, "max": 10 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "Seventeen short games on one site. In several of them you unmask an imposter, through questions, words or a shared drawing; others are about words, geography or penguins pushing each other off the ice. Create a private lobby and share the link or code. The maximum number of players depends on the game, from 8 to 24.",
+      "fr": "Dix-sept petits jeux en anglais sur un même site. Dans plusieurs, il faut démasquer un imposteur, avec des questions, des mots ou un dessin commun ; d'autres parlent de mots, de géographie ou de pingouins qui se poussent hors de la glace. On crée un salon privé et on partage le lien ou le code. Le nombre maximum de joueurs dépend du jeu, de 8 à 24.",
+      "es": "Diecisiete juegos cortos en inglés en un mismo sitio. En varios hay que desenmascarar a un impostor, con preguntas, palabras o un dibujo común; otros van de palabras, de geografía o de pingüinos que se empujan fuera del hielo. Se crea una sala privada y se comparte el enlace o el código. El máximo de jugadores depende del juego, de 8 a 24."
+    },
+    "tested": null
   }
 ]
