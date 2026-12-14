@@ -26,13 +26,13 @@
     "types": ["drawing"],
     "languages": ["en", "fr", "es", "de", "it", "pt"],
     "audience": ["family", "friends", "coworkers"],
-    "players": { "min": 4, "max": 30 },
+    "players": { "min": 4, "max": 50 },
     "duration": { "min": 10, "max": 20 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
     "desc": {
-      "en": "The telephone game with drawings: write a sentence, draw it, describe the drawing, and laugh at the result.",
-      "fr": "Le téléphone arabe dessiné : on écrit une phrase, on la dessine, on décrit le dessin, et on rit du résultat.",
-      "es": "El teléfono descompuesto con dibujos: escribes una frase, alguien la dibuja, otro describe el dibujo, y al final todos se ríen del resultado."
+      "en": "The telephone game, played with drawings. Everyone writes a sentence; the next player draws it, another describes the drawing, and so on. At the end, you all look at what each sentence has become. Fifteen modes, from frame-by-frame animation to drawing without seeing your own lines.",
+      "fr": "Le jeu du téléphone sans fil, en dessins. Chacun écrit une phrase ; le joueur suivant la dessine, un autre décrit le dessin, et ainsi de suite. À la fin, on regarde ensemble ce que chaque phrase est devenue. Quinze modes de jeu, de l'animation image par image au dessin sans voir ses propres traits.",
+      "es": "El teléfono descompuesto, con dibujos. Cada uno escribe una frase; el siguiente jugador la dibuja, otro describe el dibujo, y así sucesivamente. Al final, todos ven en qué se ha convertido cada frase. Quince modos de juego, desde la animación fotograma a fotograma hasta dibujar sin ver los propios trazos."
     },
     "inspiredBy": ["Telestrations"],
     "tested": null
