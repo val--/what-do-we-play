@@ -84,7 +84,6 @@ export const filePosition = (id: string) => games.findIndex((g) => g.id === id);
 export const inspiredBy = (g: object) => (g as { inspiredBy?: string[] }).inspiredBy ?? [];
 export const isOfficial = (g: object) => (g as { official?: boolean }).official === true;
 
-export const lastCheck = Object.values(st).map((s) => s.lastChecked ?? '').sort().pop() || null;
 
 // Thumbnails fetched by scripts/fetch-covers.mjs; games without a file keep the coloured tile.
 export let covers = new Set<string>();

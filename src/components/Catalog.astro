@@ -3,7 +3,7 @@ import Base from './Base.astro';
 import GameCard from './GameCard.astro';
 import Icon from './Icon.astro';
 import { strings, perLocale, TYPES, AUDIENCES, LANGUAGES, type Locale } from '../i18n';
-import { ranked, lastCheck, daysAgo, formatDate, similar } from '../catalogue';
+import { ranked, daysAgo, formatDate, similar } from '../catalogue';
 import { published, likePages, pathOf, type Landing } from '../landings';
 
 // Without `landing` this is the home page with every game; with one, a page by need (src/landings.ts).
@@ -109,7 +109,6 @@ const perkIcons = ['shield', 'check', 'monitor', 'users'];
 
   <div class="tally">
     <strong id="count" aria-live="polite" data-one={t.count(1)} data-many={t.count(2).replace('2', '{n}')} data-zero={t.count(0)}>{t.count(visible.length)}</strong>
-    {lastCheck && <span class="verified"><Icon name="shield" />{t.linksChecked(formatDate(locale, lastCheck, 'short') ?? '')}</span>}
     {lastBatch > 0 && <button type="button" class="fresh" id="fresh" title={t.showNewest}>{t.added(lastBatch, formatDate(locale, lastAdded, 'short', false) ?? '')}</button>}
     <label class="search"><Icon name="search" /><input type="search" id="q" placeholder={t.search} aria-label={t.search} autocomplete="off" /></label>
     <label class="sort">{t.sortBy}
