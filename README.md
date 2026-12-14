@@ -35,6 +35,8 @@ Add an entry to [src/data/games.json](src/data/games.json):
 | `inspiredBy`, `official` | optional: the published games this one is an online version of (`["Wavelength"]`), and `true` when it is the publisher's own version |
 | `tested` | date of the last hands-on test (`null` until someone has actually played) |
 
+The top of the list ("Our pick") is [src/data/picks.json](src/data/picks.json): game ids, in order. The other games follow automatically, with their kinds mixed.
+
 Filter labels and all site text live in [src/i18n.ts](src/i18n.ts).
 
 ## Thumbnails

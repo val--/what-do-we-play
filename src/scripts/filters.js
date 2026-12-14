@@ -41,7 +41,7 @@ function paintFavs() {
 const SORTS = {
   '': (a, b) => a.dataset.i - b.dataset.i,
   // Same day: the game added later to games.json comes first (the robot only records the day).
-  new: (a, b) => b.dataset.added.localeCompare(a.dataset.added) || b.dataset.i - a.dataset.i,
+  new: (a, b) => b.dataset.added.localeCompare(a.dataset.added) || b.dataset.pos - a.dataset.pos,
   az: (a, b) => a.dataset.name.localeCompare(b.dataset.name),
   short: (a, b) => a.dataset.dmin - b.dataset.dmin || a.dataset.i - b.dataset.i,
   big: (a, b) => b.dataset.max - a.dataset.max || a.dataset.i - b.dataset.i,

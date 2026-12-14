@@ -1,6 +1,7 @@
 // The catalogue as the pages use it: games.json merged with what the daily robot knows (status.json).
 import { readdirSync } from 'node:fs';
 import games from './data/games.json';
+import picks from './data/picks.json';
 import status from './data/status.json';
 import { LOCALES, SITES, type Locale } from './i18n';
 
@@ -54,6 +55,29 @@ export const entries = games
   .map((g) => ({ ...g, offline: st[g.id]?.state === 'offline', offlineSince: st[g.id]?.offlineSince, lastOk: st[g.id]?.lastOk, added: st[g.id]?.added ?? '' }))
   .sort((a, b) => Number(a.offline) - Number(b.offline));
 export type Entry = (typeof entries)[number];
+
+// A typo in picks.json would silently drop a game from the top of the list: stop the build instead.
+for (const id of picks) {
+  if (!games.some((g) => g.id === id)) throw new Error(`picks.json: there is no game "${id}" in games.json.`);
+}
+
+// The order of the lists ("Our pick"): the games of picks.json first, then the others with their kinds
+// mixed, then the games that are offline. Mixing: the games of each kind (their first type) are spread
+// evenly from top to bottom, in the order of games.json.
+export const ranked: Entry[] = (() => {
+  const online = entries.filter((g) => !g.offline);
+  const top = picks.flatMap((id) => online.filter((g) => g.id === id));
+  const rest = online.filter((g) => !picks.includes(g.id));
+  const place = new Map<string, number>();
+  for (const type of new Set(rest.map((g) => g.types[0]))) {
+    const same = rest.filter((g) => g.types[0] === type);
+    same.forEach((g, i) => place.set(g.id, (i + 0.5) / same.length));
+  }
+  rest.sort((a, b) => place.get(a.id)! - place.get(b.id)!);
+  return [...top, ...rest, ...entries.filter((g) => g.offline)];
+})();
+// Position in games.json: the later a game was added, the higher.
+export const filePosition = (id: string) => games.findIndex((g) => g.id === id);
 
 // The published game(s) a game is an online version of, when it is one (`inspiredBy` in games.json);
 // `official` marks the version made by the game's own publisher.

@@ -5,7 +5,7 @@
 // `fav={false}` leaves out the favourite button, on pages that do not load the filters.
 import Icon from './Icon.astro';
 import { strings, type Locale } from '../i18n';
-import { covers, isNew, range, formatDate, gamePath, inspiredBy, type Entry } from '../catalogue';
+import { covers, isNew, range, formatDate, gamePath, inspiredBy, filePosition, type Entry } from '../catalogue';
 
 interface Props { g: Entry; i: number; locale: Locale; fav?: boolean }
 const { g, i, locale, fav = true } = Astro.props;
@@ -33,6 +33,7 @@ const counted = { 'data-goatcounter-click': `open/${g.id}`, 'data-goatcounter-ti
   data-max={g.players.max}
   data-dmin={g.duration.min}
   data-added={g.added}
+  data-pos={filePosition(g.id)}
   data-free={g.free ? 1 : 0}
   data-noaccount={g.noAccount ? 1 : 0}
   data-phone={g.mobile ? 1 : 0}
