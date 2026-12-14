@@ -664,5 +664,13 @@
     "lastOk": "2026-12-14",
     "lastResult": "HTTP 200",
     "added": "2026-12-14"
+  },
+  "party-quiz": {
+    "state": "online",
+    "fails": 0,
+    "lastChecked": "2026-12-14",
+    "lastOk": "2026-12-14",
+    "lastResult": "HTTP 200",
+    "added": "2026-12-14"
   }
 }
