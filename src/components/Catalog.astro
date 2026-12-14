@@ -76,6 +76,8 @@ const perkIcons = ['shield', 'check', 'monitor', 'users'];
       </div>
     </fieldset>
 
+    <div class="panel-foot">
+    <button type="button" class="lucky" id="lucky"><Icon name="dice" />{t.lucky}</button>
     <details class="more-filters" id="more">
       <summary><Icon name="chevron" />{t.moreFilters}<span class="active" id="more-count" hidden></span></summary>
       <fieldset>
@@ -89,7 +91,21 @@ const perkIcons = ['shield', 'check', 'monitor', 'users'];
         <label class="box favs"><input type="checkbox" name="favs" value="1" /><span><Icon name="heart" />{t.favOnly}</span></label>
       </div>
     </details>
+    </div>
   </form>
+
+  {/* "Pick for us": one game drawn among those the filters leave. The script copies its card here. */}
+  <dialog class="lucky-box" id="lucky-box" aria-labelledby="lucky-title">
+    <div class="lucky-head">
+      <h2 id="lucky-title">{t.luckyTitle}</h2>
+      <button type="button" id="lucky-close" aria-label={t.shotClose} title={t.shotClose}>×</button>
+    </div>
+    <ul class="lucky-slot" id="lucky-slot" aria-live="polite"></ul>
+    <div class="lucky-foot">
+      <span id="lucky-among" data-text={t.luckyAmong}></span>
+      <button type="button" class="lucky" id="lucky-again"><Icon name="dice" />{t.luckyAgain}</button>
+    </div>
+  </dialog>
 
   <div class="tally">
     <strong id="count" aria-live="polite" data-one={t.count(1)} data-many={t.count(2).replace('2', '{n}')} data-zero={t.count(0)}>{t.count(visible.length)}</strong>

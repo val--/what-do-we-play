@@ -31,6 +31,44 @@ function withoutPreset(state) {
   return rest;
 }
 
+// "Pick for us": a game drawn among those the filters leave, shown in a box.
+const lucky = document.getElementById('lucky');
+const luckyBox = document.getElementById('lucky-box');
+const luckyAgain = document.getElementById('lucky-again');
+const luckyAmong = document.getElementById('lucky-among');
+const drawable = () => games.filter((el) => !el.hidden && !el.classList.contains('off'));
+// Games already drawn: none comes back before all the others have been shown.
+let drawn = [];
+function draw() {
+  const all = drawable();
+  if (!all.length) return;
+  let left = all.filter((el) => !drawn.includes(el));
+  if (!left.length) {
+    const last = drawn.at(-1);
+    drawn = [];
+    left = all.length > 1 ? all.filter((el) => el !== last) : all;
+  }
+  const game = left[Math.floor(Math.random() * left.length)];
+  drawn.push(game);
+  const card = game.cloneNode(true);
+  card.querySelector('.fav')?.remove();
+  card.querySelector('img')?.setAttribute('loading', 'eager');
+  // The visit counter only knows the links present at load: count this copy by hand.
+  const play = card.querySelector('.play');
+  play.addEventListener('click', () => window.goatcounter?.count?.({
+    path: play.dataset.goatcounterClick, title: play.dataset.goatcounterTitle, event: true,
+  }));
+  document.getElementById('lucky-slot').replaceChildren(card);
+  luckyAgain.hidden = luckyAmong.hidden = all.length < 2;
+  luckyAmong.textContent = luckyAmong.dataset.text.replace('{n}', all.length);
+  if (!luckyBox.open) luckyBox.showModal();
+}
+lucky.addEventListener('click', draw);
+luckyAgain.addEventListener('click', draw);
+document.getElementById('lucky-close').addEventListener('click', () => luckyBox.close());
+// A click outside the box closes it.
+luckyBox.addEventListener('click', (e) => { if (e.target === luckyBox) luckyBox.close(); });
+
 // Same folding as the build: lower case, no accents.
 const plain = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 
@@ -115,6 +153,7 @@ function apply() {
   const { one, many, zero } = count.dataset;
   count.textContent = shown === 0 ? zero : shown === 1 ? one : many.replace('{n}', shown);
   none.hidden = shown !== 0;
+  lucky.disabled = !drawable().length;
 
   const query = toQuery(withoutPreset(state));
   history.replaceState(null, '', query ? `?${query}` : location.pathname);
