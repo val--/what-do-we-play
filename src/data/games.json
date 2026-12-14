@@ -1582,5 +1582,23 @@
       "es": "Dos jugadores dibujan la misma palabra a la vez en su móvil, los demás adivinan y luego todos votan su dibujo favorito. Un ordenador o una tele puede mostrar la partida a toda la sala, o cada uno la sigue en su propio navegador. Las tres primeras partidas son gratis y sin cuenta (hasta 10 jugadores), una cuenta gratuita añade seis más y después hay que pagar un pase de 72 horas."
     },
     "tested": null
+  },
+  {
+    "id": "cineguessr",
+    "name": "CineGuessr",
+    "url": "https://cineguessr.com/",
+    "keyword": "cineguessr",
+    "types": ["quiz"],
+    "languages": ["en", "fr", "es", "de", "it", "pt"],
+    "audience": ["family", "friends", "coworkers"],
+    "players": { "min": 1, "max": 24 },
+    "duration": { "min": 5, "max": 15 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "Guess the movie from its images: everyone looks through stills from the same film and has five tries to name it. The host opens a private room, picks a list (animation, science fiction, the 1990s, Christmas films…) and shares a code or link. Horror films are in separate, labelled lists.",
+      "fr": "Devinez le film à partir de ses images : tout le monde parcourt des scènes du même film et a cinq essais pour trouver le titre. L'hôte ouvre un salon privé, choisit une liste (animation, science-fiction, années 1990, films de Noël…) et partage un code ou un lien. Les films d'horreur sont dans des listes à part, signalées.",
+      "es": "Adivina la película por sus imágenes: todos recorren escenas de la misma película y tienen cinco intentos para dar con el título. El anfitrión abre una sala privada, elige una lista (animación, ciencia ficción, años 90, películas de Navidad…) y comparte un código o un enlace. Las películas de terror están en listas aparte, señaladas."
+    },
+    "tested": null
   }
 ]

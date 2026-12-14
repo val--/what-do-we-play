@@ -68,7 +68,7 @@ async function download(url) {
 
 // Large image: a plain crop.
 const crop = (bytes) =>
-  sharp(bytes).flatten({ background: '#ffffff' }).resize(WIDTH, HEIGHT, { fit: 'cover', position: 'attention' });
+  sharp(bytes).flatten({ background: '#ffffff' }).resize(WIDTH, HEIGHT, { fit: 'cover', position: 'centre' });
 
 // Small image or icon: centred on an enlarged, blurred copy of itself.
 async function iconCard(bytes) {
