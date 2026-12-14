@@ -1592,7 +1592,7 @@
     "languages": ["en", "fr", "es", "de", "it", "pt"],
     "audience": ["family", "friends", "coworkers"],
     "players": { "min": 1, "max": 24 },
-    "duration": { "min": 5, "max": 15 },
+    "duration": { "min": 3, "max": 8 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
     "desc": {
       "en": "Guess the movie from its images: everyone looks through stills from the same film and has five tries to name it. The host opens a private room, picks a list (animation, science fiction, the 1990s, Christmas films…) and shares a code or link. Horror films are in separate, labelled lists.",
