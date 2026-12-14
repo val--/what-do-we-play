@@ -11,9 +11,9 @@
     "duration": { "min": 10, "max": 20 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
     "desc": {
-      "en": "One player draws a word, everyone else races to guess it in the chat.",
-      "fr": "Un joueur dessine un mot, les autres tentent de le deviner dans le chat.",
-      "es": "Un jugador dibuja una palabra y los demás intentan adivinarla en el chat."
+      "en": "One player picks a word and draws it; the others type their guesses in the chat, and quick answers score more points. Everyone draws in turn. In a private room, you choose the language of the words, the drawing time and the number of rounds, and you can add your own words. There are also public rooms, with strangers.",
+      "fr": "Un joueur choisit un mot et le dessine ; les autres proposent leurs réponses dans le chat, et les plus rapides marquent plus de points. Chacun dessine à son tour. Dans un salon privé, on règle la langue des mots, le temps de dessin et le nombre de manches, et on peut ajouter ses propres mots. Il existe aussi des salons publics, avec des inconnus.",
+      "es": "Un jugador elige una palabra y la dibuja; los demás escriben sus respuestas en el chat, y las más rápidas dan más puntos. Todos dibujan por turnos. En una sala privada se eligen el idioma de las palabras, el tiempo de dibujo y el número de rondas, y se pueden añadir palabras propias. También hay salas públicas, con desconocidos."
     },
     "inspiredBy": ["Pictionary"],
     "tested": null
@@ -342,7 +342,7 @@
     "keyword": "scattergories",
     "types": ["words"],
     "languages": ["en", "fr", "es", "de", "it", "pt"],
-    "audience": ["kids", "family", "friends", "coworkers"],
+    "audience": ["family", "friends", "coworkers"],
     "players": { "min": 2, "max": 20 },
     "duration": { "min": 10, "max": 20 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
