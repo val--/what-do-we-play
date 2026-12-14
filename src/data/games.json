@@ -1637,5 +1637,23 @@
       "es": "Una carrera en directo: aparece una categoría y cada uno escribe, en inglés, todas las respuestas que pueda en 30 segundos. Cada respuesta aceptada hace avanzar a tu kril, y las poco comunes lo llevan más lejos. Gratis con publicidad; se crea una carrera privada, se elige el número de preguntas y el tiempo, y se comparte su código de seis cifras."
     },
     "tested": null
+  },
+  {
+    "id": "party-quiz",
+    "name": "Party Quiz",
+    "url": "https://www.partyquiz.fun/",
+    "keyword": "party quiz",
+    "types": ["quiz"],
+    "languages": ["en", "fr", "es", "de", "it", "pt"],
+    "audience": ["family", "friends", "coworkers"],
+    "players": { "min": 2, "max": 30 },
+    "duration": { "min": 15, "max": 25 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "About sixty ready-made quizzes of 15 to 30 questions: general knowledge, music, movies, science, sports… The host picks one and opens a room; the others join with a code, a link or a QR code. Questions also appear on each player's phone, so it works remotely. The site has a few party games too, such as Undercover and charades.",
+      "fr": "Une soixantaine de quiz prêts à jouer, de 15 à 30 questions : culture générale, musique, cinéma, sciences, sport… L'hôte en choisit un et ouvre un salon ; les autres le rejoignent avec un code, un lien ou un QR code. Les questions s'affichent aussi sur le téléphone de chacun, ce qui permet de jouer à distance. Le site propose également quelques jeux de soirée, comme Undercover ou un jeu de mimes.",
+      "es": "Unos sesenta cuestionarios listos para jugar, de 15 a 30 preguntas: cultura general, música, cine, ciencia, deporte… El anfitrión elige uno y abre una sala; los demás entran con un código, un enlace o un código QR. Las preguntas aparecen también en el teléfono de cada jugador, así que se puede jugar a distancia. El sitio ofrece además algunos juegos de fiesta, como Undercover o uno de mímica."
+    },
+    "tested": null
   }
 ]
