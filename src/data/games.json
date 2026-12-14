@@ -1618,5 +1618,24 @@
       "es": "Diecisiete juegos cortos en inglés en un mismo sitio. En varios hay que desenmascarar a un impostor, con preguntas, palabras o un dibujo común; otros van de palabras, de geografía o de pingüinos que se empujan fuera del hielo. Se crea una sala privada y se comparte el enlace o el código. El máximo de jugadores depende del juego, de 8 a 24."
     },
     "tested": null
+  },
+  {
+    "id": "krillocity",
+    "name": "Krillocity",
+    "url": "https://playdaily.org/krillocity",
+    "keyword": "krillocity",
+    "types": ["words"],
+    "languages": ["en"],
+    "audience": ["family", "friends", "coworkers"],
+    "players": { "min": 2, "max": 16 },
+    "duration": { "min": 3, "max": 7 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "inspiredBy": ["Krillion"],
+    "desc": {
+      "en": "A live race where a category appears and everyone types as many answers as they can in 30 seconds. Each accepted answer moves your krill forward, and rare ones move it further. Free with ads; create a private race, choose the number of prompts and the time, and share its six-digit code.",
+      "fr": "Une course en direct : une catégorie s'affiche et chacun tape le plus de réponses possible, en anglais, en 30 secondes. Chaque réponse acceptée fait avancer votre krill, et les plus rares le mènent plus loin. Gratuit avec publicités ; on crée une course privée, on choisit le nombre de questions et le temps, et on partage son code à six chiffres.",
+      "es": "Una carrera en directo: aparece una categoría y cada uno escribe, en inglés, todas las respuestas que pueda en 30 segundos. Cada respuesta aceptada hace avanzar a tu kril, y las poco comunes lo llevan más lejos. Gratis con publicidad; se crea una carrera privada, se elige el número de preguntas y el tiempo, y se comparte su código de seis cifras."
+    },
+    "tested": null
   }
 ]
