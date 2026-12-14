@@ -656,5 +656,13 @@
     "lastChecked": "2026-12-14",
     "lastResult": "HTTP 403",
     "added": "2026-12-14"
+  },
+  "krillocity": {
+    "state": "online",
+    "fails": 0,
+    "lastChecked": "2026-12-14",
+    "lastOk": "2026-12-14",
+    "lastResult": "HTTP 200",
+    "added": "2026-12-14"
   }
 }
