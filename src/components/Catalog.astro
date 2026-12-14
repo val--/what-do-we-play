@@ -51,26 +51,8 @@ const perkIcons = ['shield', 'check', 'monitor', 'users'];
       <button type="button" id="reset"><Icon name="reset" />{t.reset}</button>
     </div>
 
-    <fieldset>
-      <legend><Icon name="users" />{t.forWhom}</legend>
-      <div class="chips">
-        {AUDIENCES.map((a) => <label class="chip"><input type="checkbox" name="for" value={a} /><span>{t.audience[a]}</span></label>)}
-      </div>
-    </fieldset>
-    <fieldset>
-      <legend><Icon name="gamepad" />{t.kind}</legend>
-      <div class="chips">
-        {usedTypes.map((x) => <label class={`chip k-${x}`}><input type="checkbox" name="type" value={x} /><span><i class="dot"></i>{t.types[x]}</span></label>)}
-      </div>
-    </fieldset>
-    <fieldset>
-      <legend><Icon name="globe" />{t.inLang}</legend>
-      <div class="chips">
-        {LANGUAGES.map((l) => <label class="chip"><input type="checkbox" name="lang" value={l} /><span>{t.languages[l]}</span></label>)}
-      </div>
-    </fieldset>
-
-    <div class="pair">
+    {/* The questions every group asks itself come first; the rest is folded away. */}
+    <div class="quick">
       <label class="field"><span><Icon name="users" />{t.weAre}</span>
         <input type="number" name="n" min="1" max="99" inputmode="numeric" placeholder="8" />
       </label>
@@ -80,12 +62,33 @@ const perkIcons = ['shield', 'check', 'monitor', 'users'];
           {durations.map((d) => <option value={d}>{t.minutes(d)}</option>)}
         </select>
       </label>
+      <fieldset>
+        <legend><Icon name="users" />{t.forWhom}</legend>
+        <div class="chips">
+          {AUDIENCES.map((a) => <label class="chip"><input type="checkbox" name="for" value={a} /><span>{t.audience[a]}</span></label>)}
+        </div>
+      </fieldset>
     </div>
+    <fieldset>
+      <legend><Icon name="gamepad" />{t.kind}</legend>
+      <div class="chips">
+        {usedTypes.map((x) => <label class={`chip k-${x}`}><input type="checkbox" name="type" value={x} /><span><i class="dot"></i>{t.types[x]}</span></label>)}
+      </div>
+    </fieldset>
 
-    <div class="flags">
-      {(['free', 'noaccount', 'phone', 'noscreen'] as const).map((f) => <label class="box"><input type="checkbox" name={f} value="1" /><span>{t.flags[f]}</span></label>)}
-      <label class="box favs"><input type="checkbox" name="favs" value="1" /><span><Icon name="heart" />{t.favOnly}</span></label>
-    </div>
+    <details class="more-filters" id="more">
+      <summary><Icon name="chevron" />{t.moreFilters}<span class="active" id="more-count" hidden></span></summary>
+      <fieldset>
+        <legend><Icon name="globe" />{t.inLang}</legend>
+        <div class="chips">
+          {LANGUAGES.map((l) => <label class="chip"><input type="checkbox" name="lang" value={l} /><span>{t.languages[l]}</span></label>)}
+        </div>
+      </fieldset>
+      <div class="flags">
+        {(['free', 'noaccount', 'phone', 'noscreen'] as const).map((f) => <label class="box"><input type="checkbox" name={f} value="1" /><span>{t.flags[f]}</span></label>)}
+        <label class="box favs"><input type="checkbox" name="favs" value="1" /><span><Icon name="heart" />{t.favOnly}</span></label>
+      </div>
+    </details>
   </form>
 
   <div class="tally">

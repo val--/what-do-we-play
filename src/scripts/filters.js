@@ -5,6 +5,10 @@ const games = [...document.querySelectorAll('#games > .game')];
 const count = document.getElementById('count');
 const reset = document.getElementById('reset');
 const none = document.getElementById('none');
+// The less used filters are folded away; a badge says how many of them are on.
+const more = document.getElementById('more');
+const moreCount = document.getElementById('more-count');
+const countMore = () => more.querySelectorAll('input:checked').length;
 // The links to the other languages keep the filters: remember each one's own address.
 const langSwitches = [...document.querySelectorAll('[data-lang-switch]')].map((link) => ({ link, href: link.getAttribute('href') }));
 
@@ -99,6 +103,9 @@ function apply() {
     location.assign(all ? `${home}?${all}` : home);
     return;
   }
+  const extra = countMore();
+  moreCount.hidden = extra === 0;
+  moreCount.textContent = extra;
   let shown = 0;
   for (const el of games) {
     const ok = matches(el, state);
@@ -116,6 +123,8 @@ function apply() {
 
 fillForm(location.search);
 paintFavs();
+// Arriving with one of the folded filters on (shared link, page by need): show it.
+more.open = countMore() > 0;
 apply();
 // Coming back with the browser's Back button can bring the page as it was left: put it in order again.
 addEventListener('pageshow', (e) => {

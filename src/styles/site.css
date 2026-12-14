@@ -145,7 +145,19 @@ legend .icon, .field .icon { color: var(--soft); }
 .chip input:focus-visible + span { outline: 2.5px solid var(--green); outline-offset: 2px; }
 .dot { width: .6rem; height: .6rem; border-radius: 50%; background: var(--k); flex: none; }
 
-.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem; }
+.quick { display: grid; grid-template-columns: max-content max-content minmax(0, 1fr); gap: 0 1.4rem; margin-bottom: .95rem; }
+.quick fieldset { margin: 0; }
+.quick .field input, .quick .field select { padding-top: .38rem; padding-bottom: .38rem; }
+.quick .field > span { white-space: nowrap; }
+.more-filters { padding-top: .75rem; border-top: 1.5px solid var(--line); }
+.more-filters summary { display: inline-flex; align-items: center; gap: .4rem; padding: .15rem .3rem .15rem 0; font-weight: 650; font-size: .95rem; color: var(--soft); border-radius: 8px; cursor: pointer; list-style: none; }
+.more-filters summary::-webkit-details-marker { display: none; }
+.more-filters summary:hover { color: var(--ink); }
+.more-filters summary .icon { transition: transform .12s; }
+.more-filters[open] summary { margin-bottom: .8rem; }
+.more-filters[open] summary .icon { transform: rotate(90deg); }
+.more-filters .active { min-width: 1.35rem; padding: .02rem .4rem; font-size: .8rem; text-align: center; color: var(--green-ink); background: var(--green-tint); border-radius: 999px; }
+.more-filters .active[hidden] { display: none; }
 .field input, .field select, .sort select {
   width: 100%; font: inherit; font-weight: 550; color: var(--ink); background: var(--field);
   border: 1.5px solid var(--line); border-radius: 10px; padding: .5rem .75rem;
@@ -153,7 +165,7 @@ legend .icon, .field .icon { color: var(--soft); }
 .field input:hover, .field select:hover, .sort select:hover { border-color: var(--green); }
 .field input::placeholder { color: #a9b2c2; font-weight: 400; }
 
-.flags { display: flex; flex-wrap: wrap; gap: .6rem 1.6rem; padding-top: .9rem; border-top: 1.5px solid var(--line); }
+.flags { display: flex; flex-wrap: wrap; gap: .6rem 1.6rem; }
 .box { display: inline-flex; align-items: center; gap: .55rem; font-weight: 600; font-size: .95rem; cursor: pointer; }
 .box span { display: inline-flex; align-items: center; gap: .35rem; }
 .box input { appearance: none; margin: 0; width: 1.2rem; height: 1.2rem; flex: none; border: 1.5px solid #9aa5b8; border-radius: 6px; background: var(--field) center / 80% no-repeat; cursor: pointer; }
@@ -210,6 +222,8 @@ legend .icon, .field .icon { color: var(--soft); }
 .new { display: inline-block; margin-left: .5rem; padding: .1rem .5rem; font-family: var(--body); font-size: .68rem; font-weight: 700; letter-spacing: .03em; text-transform: uppercase; vertical-align: .2em; color: var(--amber-ink); background: var(--amber-tint); border-radius: 999px; }
 .body h2 a:hover { color: var(--green-ink); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .18em; }
 .body p { margin: .2rem 0 .55rem; color: var(--soft); font-size: .95rem; line-height: 1.4; }
+/* In the lists, two lines are enough: the whole text is on the game's own page. */
+.body p { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
 .meta { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem 1.1rem; font-weight: 600; font-size: .9rem; }
 .meta li { display: inline-flex; align-items: center; gap: .4rem; white-space: nowrap; }
 .meta .icon { color: var(--soft); }
@@ -325,6 +339,10 @@ footer a:hover { color: var(--green-ink); }
 .prose section p { margin: 0 0 .7rem; }
 .prose a { color: var(--green-ink); text-underline-offset: .18em; overflow-wrap: anywhere; }
 
+@media (max-width: 860px) {
+  .quick { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: .9rem .8rem; }
+  .quick fieldset { grid-column: 1 / -1; }
+}
 @media (max-width: 680px) {
   .top, main, footer { padding-left: .9rem; padding-right: .9rem; }
   .hero { padding-top: .75rem; }
@@ -334,6 +352,8 @@ footer a:hover { color: var(--green-ink); }
   .lang-nav a, .lang-nav span { padding: .22rem .42rem; }
   .lead { font-size: 1.02rem; }
   .panel { padding: 1rem; }
+  .quick .field > span { gap: .35rem; font-size: .88rem; }
+  .chip span { gap: .4rem; padding: .3rem .6rem .3rem .45rem; font-size: .88rem; }
   .box.favs { margin-left: 0; }
   .game { grid-template-columns: 6.4rem minmax(0, 1fr); gap: .75rem; position: relative; }
   .cover { align-self: start; }
