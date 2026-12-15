@@ -1655,5 +1655,23 @@
       "es": "Unos sesenta cuestionarios listos para jugar, de 15 a 30 preguntas: cultura general, música, cine, ciencia, deporte… El anfitrión elige uno y abre una sala; los demás entran con un código, un enlace o un código QR. Las preguntas aparecen también en el teléfono de cada jugador, así que se puede jugar a distancia. El sitio ofrece además algunos juegos de fiesta, como Undercover o uno de mímica."
     },
     "tested": null
+  },
+  {
+    "id": "coffee-hour-games",
+    "name": "Coffee Hour Games",
+    "url": "https://coffeehourgames.com/play-with-friends/",
+    "keyword": "coffee hour",
+    "types": ["board", "collection"],
+    "languages": ["en", "fr", "es", "de", "it", "pt"],
+    "audience": ["kids", "family", "friends"],
+    "players": { "min": 2, "max": 4 },
+    "duration": { "min": 5, "max": 30 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "Four classics to play online by sending a link: Hearts for up to four, and Connect Four, backgammon or checkers for two. In Hearts, the computer takes the empty seats. There is no chat, and you can enlarge the cards or raise the contrast. The other games on the site, such as solitaire and sudoku, are for one player.",
+      "fr": "Quatre classiques à jouer en ligne en envoyant un lien : la dame de pique jusqu'à quatre, et le Puissance 4, le backgammon ou les dames à deux. À la dame de pique, l'ordinateur prend les places vides. Il n'y a pas de discussion écrite, et on peut agrandir les cartes ou renforcer le contraste. Les autres jeux du site, comme le solitaire ou le sudoku, se jouent seul.",
+      "es": "Cuatro clásicos para jugar en línea enviando un enlace: Corazones para hasta cuatro, y Conecta 4, backgammon o damas para dos. En Corazones, el programa ocupa los lugares vacíos. No hay chat, y se pueden agrandar las cartas o aumentar el contraste. Los demás juegos del sitio, como el solitario o el sudoku, son para una sola persona."
+    },
+    "tested": null
   }
 ]
