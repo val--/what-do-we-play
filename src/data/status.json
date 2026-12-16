@@ -191,10 +191,10 @@
   },
   "jeopardylabs": {
     "state": "online",
-    "fails": 0,
+    "fails": 1,
     "lastChecked": "2026-12-16",
     "lastOk": "2026-12-16",
-    "lastResult": "HTTP 200",
+    "lastResult": "HTTP 503",
     "added": "2026-11-19"
   },
   "arcademics": {
