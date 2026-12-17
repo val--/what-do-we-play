@@ -3,12 +3,13 @@
 // over it in the stylesheet); the Play button opens the game itself.
 // The data-* attributes are what the filters read (src/scripts/filters.js).
 // `fav={false}` leaves out the favourite button, on pages that do not load the filters.
+// `latest` marks the last game added, framed at the top of the home page's list.
 import Icon from './Icon.astro';
 import { strings, type Locale } from '../i18n';
 import { covers, isNew, range, formatDate, gamePath, inspiredBy, filePosition, type Entry } from '../catalogue';
 
-interface Props { g: Entry; i: number; locale: Locale; fav?: boolean }
-const { g, i, locale, fav = true } = Astro.props;
+interface Props { g: Entry; i: number; locale: Locale; fav?: boolean; latest?: boolean }
+const { g, i, locale, fav = true, latest = false } = Astro.props;
 const t = strings[locale];
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const page = base + gamePath(locale, g.id);
@@ -21,7 +22,7 @@ const searchText = plain([g.name, g.desc[locale], ...inspiredBy(g), ...g.types.m
 const counted = { 'data-goatcounter-click': `open/${g.id}`, 'data-goatcounter-title': g.name };
 ---
 <li
-  class:list={['game', { off: g.offline }]}
+  class:list={['game', { off: g.offline, latest }]}
   data-id={g.id}
   data-i={i}
   data-name={g.name.toLowerCase()}
@@ -39,6 +40,7 @@ const counted = { 'data-goatcounter-click': `open/${g.id}`, 'data-goatcounter-ti
   data-phone={g.mobile ? 1 : 0}
   data-noscreen={g.sharedScreen ? 0 : 1}
 >
+  {latest && <span class="latest-tag">{t.latestAdded(formatDate(locale, g.added, 'short', false) ?? '')}</span>}
   <div class:list={['cover', `k-${g.types[0]}`, { photo: covers.has(g.id) }]} aria-hidden="true">
     {covers.has(g.id)
       ? <img src={`${base}/covers/${g.id}.webp`} alt="" width="480" height="300" loading="lazy" decoding="async" />

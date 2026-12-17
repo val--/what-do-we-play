@@ -81,7 +81,8 @@ function paintFavs() {
 }
 
 const SORTS = {
-  '': (a, b) => a.dataset.i - b.dataset.i,
+  // The last game added leads our own order, and only that one.
+  '': (a, b) => b.classList.contains('latest') - a.classList.contains('latest') || a.dataset.i - b.dataset.i,
   // Same day: the game added later to games.json comes first (the robot only records the day).
   new: (a, b) => b.dataset.added.localeCompare(a.dataset.added) || b.dataset.pos - a.dataset.pos,
   az: (a, b) => a.dataset.name.localeCompare(b.dataset.name),
@@ -181,6 +182,8 @@ reset.addEventListener('click', () => {
 });
 sort.addEventListener('change', () => {
   list.append(...[...games].sort(SORTS[sort.value]));
+  // In any other order the last game added is a card like the others, without its frame.
+  list.toggleAttribute('data-sorted', sort.value !== '');
 });
 // The "+3 games added" line sorts by newest first.
 document.getElementById('fresh')?.addEventListener('click', () => {

@@ -117,18 +117,6 @@ h1 { margin: 0; font-family: var(--head); font-weight: 800; font-size: clamp(2.4
 .art .sparks { stroke: var(--green); }
 
 /* Filter panel */
-/* The last game added: one slim line above the filters, on the home page. */
-.latest { display: flex; align-items: center; gap: .9rem; margin-bottom: 1rem; padding: .5rem .9rem .5rem .5rem; color: var(--ink); text-decoration: none; background: var(--card); border: 1.5px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); }
-.latest:hover { border-color: var(--green); }
-.latest img { flex: none; width: 80px; height: 50px; object-fit: cover; border-radius: 8px; }
-.latest-text { flex: 1; min-width: 0; }
-.latest-head { display: flex; flex-wrap: wrap; align-items: center; gap: .1rem .6rem; }
-.latest-head .new { margin: 0; vertical-align: 0; }
-.latest-head strong { font-family: var(--head); font-size: 1.05rem; }
-.latest-head time { font-size: .85rem; color: var(--soft); }
-.latest-desc { display: block; overflow: hidden; font-size: .9rem; color: var(--soft); text-overflow: ellipsis; white-space: nowrap; }
-.latest > svg { flex: none; color: var(--soft); }
-
 .panel { background: var(--card); border: 1.5px solid var(--line); border-radius: 18px; box-shadow: var(--shadow); padding: 1.1rem 1.25rem 1.25rem; }
 .panel-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: .9rem; }
 .panel-head h2 { display: flex; align-items: center; gap: .6rem; margin: 0; font-family: var(--head); font-size: 1.2rem; font-weight: 700; }
@@ -176,7 +164,7 @@ legend .icon, .field .icon { color: var(--soft); }
 #lucky-close { width: 2.1rem; height: 2.1rem; padding: 0; font: inherit; font-size: 1.5rem; line-height: 1; color: var(--soft); background: none; border: 0; border-radius: 50%; cursor: pointer; }
 #lucky-close:hover { color: var(--ink); background: var(--bg); }
 .lucky-slot { margin: .8rem 0 1rem; padding: 0; list-style: none; }
-.lucky-slot .game { grid-template-columns: minmax(0, 1fr); gap: .7rem; padding: 0; background: none; border: 0; box-shadow: none; transform: none; }
+.lucky-slot .game { grid-template-columns: minmax(0, 1fr); gap: .7rem; padding: 0; background: none; border: 0; box-shadow: none; }
 .lucky-slot .body p { display: block; overflow: visible; }
 .lucky-slot .body h2 { padding-right: 0; }
 .lucky-slot .side { grid-column: auto; padding: 0; align-items: stretch; }
@@ -220,9 +208,18 @@ legend .icon, .field .icon { color: var(--soft); }
 .game {
   display: grid; grid-template-columns: 10.5rem minmax(0, 1fr) auto; gap: 1.1rem; align-items: stretch;
   background: var(--card); border: 1.5px solid var(--line); border-radius: 16px; box-shadow: var(--shadow); padding: .65rem;
-  transition: transform .12s, border-color .12s;
+  transition: border-color .12s;
 }
-.game:hover { border-color: color-mix(in srgb, var(--green) 55%, var(--line)); transform: translateY(-1px); }
+.game:hover { border-color: color-mix(in srgb, var(--green) 55%, var(--line)); }
+/* The last game added leads the home page's list, framed. `data-sorted` (set by the script)
+   means the visitor chose another order: it is then a card like the others. */
+.latest-tag { display: none; }
+.games:not([data-sorted]) > .latest { margin-top: .6rem; padding-top: 1rem; border: 2px solid var(--green); }
+.games:not([data-sorted]) > .latest .latest-tag {
+  display: block; position: absolute; z-index: 1; top: 0; left: 1rem; transform: translateY(-55%); pointer-events: none;
+  padding: .12rem .65rem; font-size: .76rem; font-weight: 700; color: var(--green-ink); background: var(--green-tint); border: 1.5px solid var(--green); border-radius: 999px;
+}
+.games:not([data-sorted]) > .latest .new { display: none; }
 
 /* Fallback thumbnail: one colour per kind, the game's name as a logo */
 .cover {
@@ -382,7 +379,6 @@ footer a:hover { color: var(--green-ink); }
   .brand { font-size: 1.15rem; gap: .4rem; }
   .lang-nav a, .lang-nav span { padding: .22rem .42rem; }
   .lead { font-size: 1.02rem; }
-  .latest-desc { display: none; }
   .panel { padding: 1rem; }
   .quick .field > span { gap: .35rem; font-size: .88rem; }
   .chip span { gap: .4rem; padding: .3rem .6rem .3rem .45rem; font-size: .88rem; }
