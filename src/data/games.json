@@ -1673,5 +1673,23 @@
       "es": "Cuatro clásicos para jugar en línea enviando un enlace: Corazones para hasta cuatro, y Conecta 4, backgammon o damas para dos. En Corazones, el programa ocupa los lugares vacíos. No hay chat, y se pueden agrandar las cartas o aumentar el contraste. Los demás juegos del sitio, como el solitario o el sudoku, son para una sola persona."
     },
     "tested": null
+  },
+  {
+    "id": "pewpewpew",
+    "name": "PewPewPew",
+    "url": "https://pewpewpew.io/",
+    "keyword": "pewpewpew",
+    "types": ["arcade"],
+    "languages": ["en", "fr", "es", "de", "it", "pt"],
+    "audience": ["family", "friends", "coworkers"],
+    "players": { "min": 2, "max": 32 },
+    "duration": { "min": 3, "max": 10 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "A space shooter in the spirit of Asteroids: you steer a small ship between the rocks, pick up power-ups and shoot at the other pilots. To stay among yourselves, choose “Play with friends” and share the link; the “Play now” button leads to a public room. You set the length of the rounds, the weapons and the number of bots.",
+      "fr": "Un jeu de tir spatial dans l'esprit d'Asteroids : on pilote un petit vaisseau entre les rochers, on ramasse des bonus et on tire sur les autres pilotes. Pour rester entre vous, choisissez « Jouer entre amis » et partagez le lien ; le bouton « Jouer » mène à une salle publique. On règle la durée des manches, les armes et le nombre de robots.",
+      "es": "Un juego de disparos espacial al estilo de Asteroids: se pilota una pequeña nave entre las rocas, se recogen mejoras y se dispara a los demás pilotos. Para estar solo con amigos, hay que crear una sala privada y compartir el enlace; el botón principal de jugar lleva a una sala pública. Se ajustan la duración de las rondas, las armas y el número de bots."
+    },
+    "tested": null
   }
 ]
