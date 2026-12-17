@@ -3,7 +3,7 @@ import Base from './Base.astro';
 import GameCard from './GameCard.astro';
 import Icon from './Icon.astro';
 import { strings, perLocale, TYPES, AUDIENCES, LANGUAGES, type Locale } from '../i18n';
-import { ranked, daysAgo, formatDate, similar } from '../catalogue';
+import { ranked, daysAgo, formatDate, similar, latest, covers, gamePath } from '../catalogue';
 import { published, likePages, pathOf, type Landing } from '../landings';
 
 // Without `landing` this is the home page with every game; with one, a page by need (src/landings.ts).
@@ -44,6 +44,22 @@ const perkIcons = ['shield', 'check', 'monitor', 'users'];
       </g>
     </svg>
   </section>
+
+  {/* Home page only: the last game added, gone once it is no longer new (see `latest`). */}
+  {!landing && latest && (
+    <a class="latest" href={base + gamePath(locale, latest.id)}>
+      {covers.has(latest.id) && <img src={`${base}/covers/${latest.id}.webp`} alt="" width="480" height="300" decoding="async" />}
+      <span class="latest-text">
+        <span class="latest-head">
+          <span class="new">{t.isNew}</span>
+          <strong>{latest.name}</strong>
+          <time datetime={latest.added}>{t.addedOn(formatDate(locale, latest.added, 'short', false) ?? '')}</time>
+        </span>
+        <span class="latest-desc">{latest.desc[locale]}</span>
+      </span>
+      <Icon name="chevron" />
+    </a>
+  )}
 
   <form class="panel" id="filters" autocomplete="off" data-preset={landing?.filter} data-home={base + pathOf(locale)}>
     <div class="panel-head">

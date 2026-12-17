@@ -100,6 +100,10 @@ export const shotsOf = (id: string) =>
 // Latest arrivals: the daily robot stamps each game the first time it sees it (status.json, `added`).
 export const daysAgo = (iso: string) => (Date.now() - Date.parse(iso)) / 864e5;
 export const isNew = (g: Entry) => g.added !== '' && daysAgo(g.added) <= 14;
+// The last game added, while it is still new. Same day: the one placed later in games.json.
+export const latest: Entry | undefined = entries
+  .filter((g) => !g.offline && isNew(g))
+  .sort((a, b) => b.added.localeCompare(a.added) || filePosition(b.id) - filePosition(a.id))[0];
 
 export const range = (a: number, b: number) => (a === b ? `${a}` : `${a} – ${b}`);
 export const formatDate = (locale: Locale, iso?: string | null, month: 'long' | 'short' = 'long', year = true) =>

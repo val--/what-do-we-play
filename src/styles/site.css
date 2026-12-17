@@ -117,6 +117,18 @@ h1 { margin: 0; font-family: var(--head); font-weight: 800; font-size: clamp(2.4
 .art .sparks { stroke: var(--green); }
 
 /* Filter panel */
+/* The last game added: one slim line above the filters, on the home page. */
+.latest { display: flex; align-items: center; gap: .9rem; margin-bottom: 1rem; padding: .5rem .9rem .5rem .5rem; color: var(--ink); text-decoration: none; background: var(--card); border: 1.5px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); }
+.latest:hover { border-color: var(--green); }
+.latest img { flex: none; width: 80px; height: 50px; object-fit: cover; border-radius: 8px; }
+.latest-text { flex: 1; min-width: 0; }
+.latest-head { display: flex; flex-wrap: wrap; align-items: center; gap: .1rem .6rem; }
+.latest-head .new { margin: 0; vertical-align: 0; }
+.latest-head strong { font-family: var(--head); font-size: 1.05rem; }
+.latest-head time { font-size: .85rem; color: var(--soft); }
+.latest-desc { display: block; overflow: hidden; font-size: .9rem; color: var(--soft); text-overflow: ellipsis; white-space: nowrap; }
+.latest > svg { flex: none; color: var(--soft); }
+
 .panel { background: var(--card); border: 1.5px solid var(--line); border-radius: 18px; box-shadow: var(--shadow); padding: 1.1rem 1.25rem 1.25rem; }
 .panel-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: .9rem; }
 .panel-head h2 { display: flex; align-items: center; gap: .6rem; margin: 0; font-family: var(--head); font-size: 1.2rem; font-weight: 700; }
@@ -370,6 +382,7 @@ footer a:hover { color: var(--green-ink); }
   .brand { font-size: 1.15rem; gap: .4rem; }
   .lang-nav a, .lang-nav span { padding: .22rem .42rem; }
   .lead { font-size: 1.02rem; }
+  .latest-desc { display: none; }
   .panel { padding: 1rem; }
   .quick .field > span { gap: .35rem; font-size: .88rem; }
   .chip span { gap: .4rem; padding: .3rem .6rem .3rem .45rem; font-size: .88rem; }
