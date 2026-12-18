@@ -688,5 +688,13 @@
     "lastOk": "2026-12-18",
     "lastResult": "HTTP 200",
     "added": "2026-12-17"
+  },
+  "ink-rush": {
+    "state": "online",
+    "fails": 0,
+    "lastChecked": "2026-12-18",
+    "lastOk": "2026-12-18",
+    "lastResult": "HTTP 200",
+    "added": "2026-12-18"
   }
 }
