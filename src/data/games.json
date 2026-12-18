@@ -1691,5 +1691,23 @@
       "es": "Un juego de disparos espacial al estilo de Asteroids: se pilota una pequeña nave entre las rocas, se recogen mejoras y se dispara a los demás pilotos. Para estar solo con amigos, hay que crear una sala privada y compartir el enlace; el botón principal de jugar lleva a una sala pública. Se ajustan la duración de las rondas, las armas y el número de bots."
     },
     "tested": null
+  },
+  {
+    "id": "ink-rush",
+    "name": "Ink Rush",
+    "url": "https://inkrush.fun/",
+    "keyword": "ink rush",
+    "types": ["arcade"],
+    "languages": ["en"],
+    "audience": ["family", "friends", "coworkers"],
+    "players": { "min": 2, "max": 8 },
+    "duration": { "min": 5, "max": 15 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "A top-down cartoon brawler: you run around the map, pick up swords, crossbows or blasters and knock out the other players. The host creates a private room and shares its code or link; bots fill the empty seats. Several modes, including free for all, capture the flag and waves of monsters to survive together. Online play is for ages 13 and up.",
+      "fr": "Un jeu de combat en vue de dessus, au dessin très cartoon : on court sur la carte, on ramasse épées, arbalètes ou pistolets et on met les autres joueurs K.-O. L'hôte crée une salle privée et partage son code ou son lien ; des robots prennent les places libres. Plusieurs modes, dont le chacun pour soi, la capture du drapeau et des vagues de monstres à repousser ensemble. Le jeu en ligne est réservé aux 13 ans et plus.",
+      "es": "Un juego de peleas con vista desde arriba y dibujo de caricatura: se recorre el mapa, se recogen espadas, ballestas o pistolas y se deja fuera de combate a los demás jugadores. El anfitrión crea una sala privada y comparte su código o su enlace; los bots ocupan los lugares libres. Tiene varios modos, como todos contra todos, capturar la bandera y oleadas de monstruos que se enfrentan en equipo. El juego en línea es para mayores de 13 años."
+    },
+    "tested": null
   }
 ]
