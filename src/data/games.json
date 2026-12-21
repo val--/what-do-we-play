@@ -1709,5 +1709,41 @@
       "es": "Un juego de peleas con vista desde arriba y dibujo de caricatura: se recorre el mapa, se recogen espadas, ballestas o pistolas y se deja fuera de combate a los demás jugadores. El anfitrión crea una sala privada y comparte su código o su enlace; los bots ocupan los lugares libres. Tiene varios modos, como todos contra todos, capturar la bandera y oleadas de monstruos que se enfrentan en equipo. El juego en línea es para mayores de 13 años."
     },
     "tested": null
+  },
+  {
+    "id": "comedy-roaster",
+    "name": "Comedy Roaster",
+    "url": "https://comedyroaster.com/en",
+    "keyword": "comedy roaster",
+    "types": ["humor"],
+    "languages": ["en", "fr", "es", "de", "it", "pt"],
+    "audience": ["friends", "coworkers"],
+    "players": { "min": 2, "max": 20 },
+    "duration": { "min": 10, "max": 30 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": true,
+    "desc": {
+      "en": "A joke-writing game: a card appears on the shared screen, everyone writes an unsigned punchline on their phone, then the room votes for the funniest. Free to play a room with no account; paid plans only add a practice room and extras.",
+      "fr": "Un jeu d'écriture drôle : une carte s'affiche sur l'écran commun, chacun écrit sur son téléphone une chute sans la signer, puis le groupe vote pour la plus drôle. Une salle se joue gratuitement et sans compte ; les formules payantes ajoutent seulement une salle d'entraînement et des extras.",
+      "es": "Un juego de escribir chistes: aparece una carta en la pantalla compartida, cada uno escribe en su teléfono una frase graciosa sin firmar y el grupo vota la más divertida. La sala es gratis y sin registro; los planes de pago solo añaden una sala de práctica y extras."
+    },
+    "tested": null
+  },
+  {
+    "id": "lobble",
+    "name": "Lobble",
+    "url": "https://lobble.net/",
+    "keyword": "lobble",
+    "types": ["collection", "drawing", "bluff"],
+    "languages": ["en"],
+    "audience": ["friends"],
+    "players": { "min": 2, "max": 12 },
+    "duration": { "min": 10, "max": 15 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "Fourteen short party games about your friends (Same Brain, Know Me?, Most Likely To, Draw & Guess, Bluff Me…). Open a room, send one link and play on your own phones. Free with a few ads, never during a round.",
+      "fr": "Quatorze petits jeux de soirée sur vos amis (Same Brain, Know Me?, Most Likely To, Draw & Guess, Bluff Me…). On ouvre un salon, on envoie un lien et chacun joue sur son téléphone. Gratuit, avec quelques publicités, jamais pendant une manche.",
+      "es": "Catorce juegos cortos de fiesta sobre tus amigos (Same Brain, Know Me?, Most Likely To, Draw & Guess, Bluff Me…). Se abre una sala, se envía un enlace y cada uno juega en su teléfono. Gratis, con algunos anuncios, nunca durante una ronda."
+    },
+    "tested": null
   }
 ]
