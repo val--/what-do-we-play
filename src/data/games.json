@@ -1709,5 +1709,23 @@
       "es": "Un juego de peleas con vista desde arriba y dibujo de caricatura: se recorre el mapa, se recogen espadas, ballestas o pistolas y se deja fuera de combate a los demás jugadores. El anfitrión crea una sala privada y comparte su código o su enlace; los bots ocupan los lugares libres. Tiene varios modos, como todos contra todos, capturar la bandera y oleadas de monstruos que se enfrentan en equipo. El juego en línea es para mayores de 13 años."
     },
     "tested": null
+  },
+  {
+    "id": "jinxed",
+    "name": "Jinxed",
+    "url": "https://jinxed.party/",
+    "keyword": "jinxed",
+    "types": ["words", "quiz"],
+    "languages": ["en"],
+    "audience": ["family", "friends", "coworkers"],
+    "players": { "min": 2, "max": 20 },
+    "duration": { "min": 5, "max": 15 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "A category is shown, such as “Name an animal that lays eggs”, and everyone has 30 seconds to type as many answers as they can. Rare answers score more, but two players who give the same one split its points. The host creates a room and shares its code or link; choose “Code only” to keep it private. A family-friendly setting leaves out drinks and adult answers. Free; a few optional house rules need the host to have spent $5 in the shop.",
+      "fr": "Une catégorie s'affiche, par exemple « Citez un animal qui pond des œufs », et chacun a 30 secondes pour taper le plus de réponses possible. Les réponses rares rapportent plus, mais deux joueurs qui donnent la même se partagent ses points. L'hôte crée une salle et partage son code ou son lien ; choisissez « Code only » pour rester entre vous. Un réglage « Family-friendly » écarte l'alcool et les réponses pour adultes. Gratuit ; quelques règles en option demandent que l'hôte ait dépensé 5 $ dans la boutique.",
+      "es": "Aparece una categoría, por ejemplo «Nombra un animal que pone huevos», y cada uno tiene 30 segundos para escribir todas las respuestas que pueda. Las respuestas raras dan más puntos, pero si dos jugadores dan la misma, se reparten sus puntos. El anfitrión crea una sala y comparte su código o su enlace; con «Code only» la sala queda privada. Un ajuste «Family-friendly» deja fuera el alcohol y las respuestas para adultos. Gratis; algunas reglas opcionales requieren que el anfitrión haya gastado 5 $ en la tienda."
+    },
+    "tested": null
   }
 ]
