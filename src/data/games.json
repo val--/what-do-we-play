@@ -1745,5 +1745,23 @@
       "es": "Un juego para beber para adultos sentados a la misma mesa, cada uno con su teléfono. El anfitrión abre una sala y los demás entran con un código de cuatro letras o un código QR. Las rondas salen de 22 juegos cortos: reflejos, contar mentalmente, memoria, «quién es más probable que…», datos falsos para engañar a la mesa. Después de cada ronda, el juego dice quién bebe; los tragos se pueden cambiar por agua o contar solo como puntos."
     },
     "tested": null
+  },
+  {
+    "id": "puzzlepit",
+    "name": "PuzzlePit",
+    "url": "https://puzzlepit.games/",
+    "keyword": "puzzlepit",
+    "types": ["collection", "quiz", "geography"],
+    "languages": ["en", "fr", "es", "de", "it", "pt"],
+    "audience": ["family", "friends", "coworkers"],
+    "players": { "min": 2, "max": 12 },
+    "duration": { "min": 15, "max": 25 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "Sixteen party minigames in one room: drawing, trivia, music, maps, films and bluffing. The host creates a party and the others join with a code or an invite link, each on their own screen. A match plays four games of two rounds, picked at random or by the host, and the points add up. In Postcard, one player sees a photo and gives clues while the others pin the place on a world map; in Gavel Drop, you guess what real auction lots sold for. For ages 13 and up.",
+      "fr": "Seize mini-jeux de soirée dans une même salle : dessin, quiz, musique, cartes, cinéma et bluff. L'hôte crée une partie et les autres la rejoignent avec un code ou un lien d'invitation, chacun sur son écran. Un match enchaîne quatre jeux de deux manches, tirés au hasard ou choisis par l'hôte, et les points s'additionnent. Dans Postcard, un joueur voit une photo et donne des indices pendant que les autres placent le lieu sur une carte du monde ; dans Gavel Drop, on devine le prix de vente réel d'objets aux enchères. Dès 13 ans.",
+      "es": "Dieciséis minijuegos de fiesta en una misma sala: dibujo, preguntas, música, mapas, cine y engaño. El anfitrión crea una partida y los demás entran con un código o un enlace de invitación, cada uno en su pantalla. Un match encadena cuatro juegos de dos rondas, al azar o elegidos por el anfitrión, y los puntos se suman. En Postcard, un jugador ve una foto y da pistas mientras los demás sitúan el lugar en un mapa del mundo; en Gavel Drop, se adivina el precio real de lotes de subastas. A partir de 13 años."
+    },
+    "tested": null
   }
 ]
