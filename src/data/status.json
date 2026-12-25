@@ -704,5 +704,13 @@
     "lastOk": "2026-12-25",
     "lastResult": "HTTP 200",
     "added": "2026-12-24"
+  },
+  "tappyhour": {
+    "state": "online",
+    "fails": 0,
+    "lastChecked": "2026-12-25",
+    "lastOk": "2026-12-25",
+    "lastResult": "HTTP 200",
+    "added": "2026-12-25"
   }
 }
