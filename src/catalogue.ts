@@ -83,6 +83,9 @@ export const filePosition = (id: string) => games.findIndex((g) => g.id === id);
 // `official` marks the version made by the game's own publisher.
 export const inspiredBy = (g: object) => (g as { inspiredBy?: string[] }).inspiredBy ?? [];
 export const isOfficial = (g: object) => (g as { official?: boolean }).official === true;
+// Drinking games are for adults only: they carry an 18+ mark, are never suggested next to other
+// games, stay out of the pages by need and out of "Pick for us" unless their kind is ticked.
+export const adultsOnly = (g: { types: string[] }) => g.types.includes('drinking');
 
 
 // Thumbnails fetched by scripts/fetch-covers.mjs; games without a file keep the coloured tile.
@@ -100,9 +103,9 @@ export const shotsOf = (id: string) =>
 // Latest arrivals: the daily robot stamps each game the first time it sees it (status.json, `added`).
 export const daysAgo = (iso: string) => (Date.now() - Date.parse(iso)) / 864e5;
 export const isNew = (g: Entry) => g.added !== '' && daysAgo(g.added) <= 14;
-// The last game added, while it is still new. Same day: the one placed later in games.json.
+// The last game added, while it is still new, unless it is for adults only. Same day: the one placed later in games.json.
 export const latest: Entry | undefined = entries
-  .filter((g) => !g.offline && isNew(g))
+  .filter((g) => !g.offline && isNew(g) && !adultsOnly(g))
   .sort((a, b) => b.added.localeCompare(a.added) || filePosition(b.id) - filePosition(a.id))[0];
 
 export const range = (a: number, b: number) => (a === b ? `${a}` : `${a} – ${b}`);
@@ -116,11 +119,12 @@ export const gamePath = (locale: Locale, id: string) => `${SITES[locale].prefix}
 
 // Similar games, by one rule for the whole catalogue: at least one kind in common, then
 // 3 points per shared kind, 1 per shared audience, 1 if some group size suits both.
-// Equal scores keep the catalogue's order. Games that are offline are left out.
+// Equal scores keep the catalogue's order. Games that are offline are left out, and so are
+// games for adults only, unless the game itself is one.
 export function similar(game: Entry, count = 6) {
   const shared = (a: string[], b: string[]) => a.filter((x) => b.includes(x)).length;
   return entries
-    .filter((g) => g.id !== game.id && !g.offline && shared(g.types, game.types) > 0)
+    .filter((g) => g.id !== game.id && !g.offline && (!adultsOnly(g) || adultsOnly(game)) && shared(g.types, game.types) > 0)
     .map((g, i) => ({
       g, i,
       score: 3 * shared(g.types, game.types) + shared(g.audience, game.audience)

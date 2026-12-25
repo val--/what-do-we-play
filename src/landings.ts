@@ -1,7 +1,7 @@
 // Pages by need: one page per kind of game or situation, in every language, built from the catalogue.
 // To add one, add an entry below. A page is published only once enough games match (MIN_GAMES),
 // so a thin category appears by itself the day the catalogue fills it.
-import { entries, inspiredBy, isOfficial, slugOf, type Entry } from './catalogue';
+import { entries, inspiredBy, isOfficial, slugOf, adultsOnly, type Entry } from './catalogue';
 import { SITES, type Locale } from './i18n';
 
 export type Game = Entry;
@@ -171,6 +171,9 @@ export const landings: Landing[] = [
   },
 ];
 
+// Games for adults only stay out of every page by need.
+for (const l of landings) { const rule = l.match; l.match = (g) => !adultsOnly(g) && rule(g); }
+
 // The pages that have enough games today.
 export const published = landings.filter((l) => entries.filter(l.match).length >= MIN_GAMES);
 
@@ -183,7 +186,7 @@ export const likePages: Landing[] = [...new Set(entries.flatMap(inspiredBy))]
   .map((name) => ({
     key: `like-${slugOf(name)}`,
     like: name,
-    match: (g: Game) => inspiredBy(g).includes(name) || g.name === name,
+    match: (g: Game) => !adultsOnly(g) && (inspiredBy(g).includes(name) || g.name === name),
     en: { slug: `games-like-${slugOf(name)}`, label: name, h1: `Online games like ${name}`,
       lead: `Browser games inspired by ${name}, to play together with nothing to install.` },
     fr: { slug: `jeux-comme-${slugOf(name)}`, label: name, h1: `Jeux en ligne comme ${name}`,

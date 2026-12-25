@@ -1727,5 +1727,23 @@
       "es": "Aparece una categoría, por ejemplo «Nombra un animal que pone huevos», y cada uno tiene 30 segundos para escribir todas las respuestas que pueda. Las respuestas raras dan más puntos, pero si dos jugadores dan la misma, se reparten sus puntos. El anfitrión crea una sala y comparte su código o su enlace; con «Code only» la sala queda privada. Un ajuste «Family-friendly» deja fuera el alcohol y las respuestas para adultos. Gratis; algunas reglas opcionales requieren que el anfitrión haya gastado 5 $ en la tienda."
     },
     "tested": null
+  },
+  {
+    "id": "tappyhour",
+    "name": "TappyHour",
+    "url": "https://tappyhour.xyz/",
+    "keyword": "tappyhour",
+    "types": ["drinking", "collection"],
+    "languages": ["en"],
+    "audience": ["friends"],
+    "players": { "min": 2, "max": 12 },
+    "duration": { "min": 10, "max": 45 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "A drinking game for adults around the same table, each on their own phone. The host opens a room and the others join with a four-letter code or a QR code. Rounds come from 22 short games: reflexes, counting in your head, memory, Most Likely To, fake facts to bluff the table. After each round the results say who drinks; sips can be swapped for water or just kept as a score.",
+      "fr": "Un jeu à boire pour adultes réunis autour d'une même table, chacun sur son téléphone. L'hôte ouvre une salle et les autres la rejoignent avec un code de quatre lettres ou un QR code. Les manches sont tirées parmi 22 petits jeux : réflexes, compter dans sa tête, mémoire, « qui serait le plus capable de… », fausses anecdotes pour bluffer la table. Après chaque manche, le jeu dit qui boit ; on peut remplacer les gorgées par de l'eau ou simplement compter les points.",
+      "es": "Un juego para beber para adultos sentados a la misma mesa, cada uno con su teléfono. El anfitrión abre una sala y los demás entran con un código de cuatro letras o un código QR. Las rondas salen de 22 juegos cortos: reflejos, contar mentalmente, memoria, «quién es más probable que…», datos falsos para engañar a la mesa. Después de cada ronda, el juego dice quién bebe; los tragos se pueden cambiar por agua o contar solo como puntos."
+    },
+    "tested": null
   }
 ]

@@ -36,7 +36,7 @@ A candidate qualifies only if ALL of these hold:
 
 - It runs in a browser tab with nothing to install (no Steam, no app-store-only games).
 - Several people play together in the same private game or room.
-- It is suitable for at least one of: kids, family, friends, coworkers. No gambling, no adult-only or hateful content, no shooters with realistic violence.
+- It is suitable for at least one of: kids, family, friends, coworkers. No gambling, no adult-only or hateful content, no shooters with realistic violence. One exception: a drinking game for adults is allowed when the drinks can be swapped for water or points; give it the type `drinking` (the site marks it 18+) and the audience `friends` only.
 - The game itself can be played today: not "coming soon", not a waiting list, not a platform whose games are mostly unreleased.
 - At least TWO independent sources mention it, and at least one of them was published in the last three years. These do NOT count as sources: the game's own site, posts written by its creator or team (Show HN, a launch post, a Product Hunt page they submitted), press releases, and a second blog that copies the same list. Write down the URL and the date of each source.
 - You fetched the game's own site yourself and it responded with a real game page (not a parked domain, not a domain for sale, not a shutdown notice).

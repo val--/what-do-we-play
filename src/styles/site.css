@@ -28,6 +28,7 @@
   --k-humor: #d99600;
   --k-arcade: #4640d1;
   --k-collection: #334260;
+  --k-drinking: #a15c07;
 }
 /* Dark colours follow the device, unless the visitor chose a theme with the header button
    (data-theme on <html>, see src/scripts/theme.js). Keep the two lists below identical. */
@@ -70,7 +71,7 @@
 .k-drawing { --k: var(--k-drawing); } .k-quiz { --k: var(--k-quiz); } .k-words { --k: var(--k-words); }
 .k-bluff { --k: var(--k-bluff); } .k-board { --k: var(--k-board); } .k-geography { --k: var(--k-geography); }
 .k-music { --k: var(--k-music); } .k-humor { --k: var(--k-humor); } .k-arcade { --k: var(--k-arcade); }
-.k-collection { --k: var(--k-collection); }
+.k-collection { --k: var(--k-collection); } .k-drinking { --k: var(--k-drinking); }
 
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }

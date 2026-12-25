@@ -36,7 +36,9 @@ const lucky = document.getElementById('lucky');
 const luckyBox = document.getElementById('lucky-box');
 const luckyAgain = document.getElementById('lucky-again');
 const luckyAmong = document.getElementById('lucky-among');
-const drawable = () => games.filter((el) => !el.hidden && !el.classList.contains('off'));
+// Games for adults only (data-adults) are drawn only when their kind is ticked.
+const drawable = () => games.filter((el) => !el.hidden && !el.classList.contains('off')
+  && (!el.dataset.adults || form.querySelector('input[name=type][value=drinking]')?.checked));
 // Games already drawn: none comes back before all the others have been shown.
 let drawn = [];
 function draw() {
