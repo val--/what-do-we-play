@@ -1781,5 +1781,23 @@
       "es": "Ocho juegos cortos de adivinar seguidos, en una sala privada: ordenar una lista, adivinar un precio, reconocer una canción, señalar un país en un mapa y más. Una persona crea la partida y envía el enlace; los demás juegan desde su móvil o su ordenador, y la sala lleva la puntuación."
     },
     "tested": null
+  },
+  {
+    "id": "rocket-fight",
+    "name": "Rocket Fight",
+    "url": "https://dropyard.party/games/rocket-fight",
+    "keyword": "rocket fight",
+    "types": ["arcade"],
+    "languages": ["en"],
+    "audience": ["family", "friends", "coworkers"],
+    "players": { "min": 2, "max": 8 },
+    "duration": { "min": 3, "max": 10 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "A cartoon 3D shooter where everyone carries a rocket launcher, with the fast, jumpy feel of old-school arena shooters like Quake III. Launch pads throw you into the air, and you aim where the others will land. The game starts at once against bots; to play together, open the menu, choose “Invite friends” and send the match link. Free; character skins are sold separately.",
+      "fr": "Un jeu de tir en 3D au style cartoon où tout le monde a un lance-roquettes, avec le rythme rapide et les grands sauts des FPS d'arène old school comme Quake III. Des tremplins vous projettent en l'air, et on vise là où les autres vont retomber. La partie commence tout de suite contre des robots ; pour jouer ensemble, ouvrez le menu, choisissez « Invite friends » et envoyez le lien de la partie. Gratuit ; des tenues pour le personnage sont vendues à part.",
+      "es": "Un juego de disparos en 3D de estilo caricatura donde todos llevan un lanzacohetes, con el ritmo rápido y los grandes saltos de los shooters de arena clásicos como Quake III. Unas plataformas te lanzan por el aire, y se apunta adonde van a caer los demás. La partida empieza enseguida contra bots; para jugar juntos, abre el menú, elige «Invite friends» y envía el enlace de la partida. Gratis; los trajes del personaje se venden aparte."
+    },
+    "tested": null
   }
 ]
