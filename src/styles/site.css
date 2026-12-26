@@ -320,6 +320,10 @@ h1.need { font-size: clamp(1.9rem, 5.2vw, 3rem); line-height: 1.08; letter-spaci
 .facts div { padding: .75rem 1rem; box-shadow: 1px 0 0 var(--line), 0 1px 0 var(--line); }
 .facts dt { font-size: .78rem; font-weight: 650; color: var(--soft); }
 .facts dd { margin: .1rem 0 0; font-weight: 650; }
+.site { margin: .35rem 0 0; font-size: .95rem; color: var(--soft); }
+.site a { color: inherit; text-decoration: none; }
+.site a:hover { color: var(--green-ink); text-decoration: underline; text-underline-offset: .18em; }
+.site + .lead { margin-top: .75rem; }
 .origin { margin: .6rem 0 0; font-size: .95rem; color: var(--soft); }
 .origin strong, .origin a { color: var(--ink); font-weight: 650; }
 .origin a { text-decoration: underline; text-decoration-color: var(--green); text-decoration-thickness: 2px; text-underline-offset: .18em; }

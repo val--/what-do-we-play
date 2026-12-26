@@ -40,6 +40,8 @@ const alike = similar(g);
 const shots = shotsOf(g.id);
 // Only the first screenshots show as thumbnails; the last one shown opens the viewer on all of them.
 const SHOWN = 3;
+// The site's address without its scheme or "www.", so people see where the link leads.
+const site = new URL(g.url).hostname.replace(/^www\./, '');
 const counted = { 'data-goatcounter-click': `open/${g.id}`, 'data-goatcounter-title': g.name };
 ---
 <Base
@@ -58,6 +60,9 @@ const counted = { 'data-goatcounter-click': `open/${g.id}`, 'data-goatcounter-ti
     </a>
     <div>
       <h1 class="need">{g.name}</h1>
+      {g.offline
+        ? <p class="site">{site}</p>
+        : <p class="site"><a href={g.url} {...counted} target="_blank" rel="noopener">{site}</a></p>}
       <p class="lead">{g.desc[locale]}</p>
       {origins.length > 0 && (
         <p class="origin">{isOfficial(g) ? t.fact.officialOf : t.fact.inspiredBy}{' '}
