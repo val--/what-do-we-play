@@ -1763,5 +1763,23 @@
       "es": "Dieciséis minijuegos de fiesta en una misma sala: dibujo, preguntas, música, mapas, cine y engaño. El anfitrión crea una partida y los demás entran con un código o un enlace de invitación, cada uno en su pantalla. Un match encadena cuatro juegos de dos rondas, al azar o elegidos por el anfitrión, y los puntos se suman. En Postcard, un jugador ve una foto y da pistas mientras los demás sitúan el lugar en un mapa del mundo; en Gavel Drop, se adivina el precio real de lotes de subastas. A partir de 13 años."
     },
     "tested": null
+  },
+  {
+    "id": "party-mix",
+    "name": "Party Mix",
+    "url": "https://drawtheplot.com/party/mix",
+    "keyword": "party mix",
+    "types": ["collection", "quiz", "geography"],
+    "languages": ["en"],
+    "audience": ["family", "friends", "coworkers"],
+    "players": { "min": 2, "max": 8 },
+    "duration": { "min": 10, "max": 20 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "A private room of short guessing games from the Draw the Plot site. The host picks a nickname and creates a party, then shares the link or the six-letter code; the others join from their own phone or computer. The classic mix plays each game once: put a list in order, guess a price, find the most popular answer, name a song, pin a rare country, finish a chart, place a 360° photo and push penguins off the ice. The host can also build a custom mix of up to 30 rounds. The room keeps one shared score.",
+      "fr": "Une salle privée de petits jeux de devinettes, tirés du site Draw the Plot. L'hôte choisit un pseudo et crée la partie, puis partage le lien ou le code à six lettres ; les autres la rejoignent depuis leur téléphone ou leur ordinateur. Le mélange classique joue chaque jeu une fois : remettre une liste dans l'ordre, deviner un prix, trouver la réponse la plus donnée, reconnaître une chanson, placer un pays rare, compléter une courbe, situer une photo à 360° et pousser des pingouins hors de la glace. L'hôte peut aussi composer son propre mélange, jusqu'à 30 manches. La salle tient un score commun.",
+      "es": "Una sala privada de juegos cortos de adivinar, sacados del sitio Draw the Plot. El anfitrión elige un apodo y crea la partida, y luego comparte el enlace o el código de seis letras; los demás entran desde su móvil o su ordenador. La mezcla clásica juega cada juego una vez: ordenar una lista, adivinar un precio, encontrar la respuesta más popular, reconocer una canción, señalar un país poco común, completar una gráfica, situar una foto de 360° y echar pingüinos del hielo. El anfitrión también puede montar su propia mezcla de hasta 30 rondas. La sala lleva una puntuación común."
+    },
+    "tested": null
   }
 ]
