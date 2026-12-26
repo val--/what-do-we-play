@@ -9,6 +9,8 @@ export const SITES: Record<Locale, { prefix: string; games: string; date: string
   fr: { prefix: '/fr', games: 'jeux', date: 'fr-FR', og: 'fr_FR' },
   es: { prefix: '/es', games: 'juegos', date: 'es-ES', og: 'es_ES' },
 };
+// The owner's address, shown on the About page and the Suggest a game page.
+export const CONTACT = 'contact@whatdoweplay.games';
 // One value per language, e.g. a page's address in each.
 export const perLocale = <T>(make: (locale: Locale) => T) =>
   Object.fromEntries(LOCALES.map((l) => [l, make(l)])) as Record<Locale, T>;

@@ -100,6 +100,7 @@ each other under "More ideas" and are listed in the sitemap.
 The same file also builds one "games like …" page per published game that games of the catalogue are inspired by (`inspiredBy` in `games.json`): `/games-like-monopoly/`, `/fr/jeux-comme-monopoly/`, `/es/juegos-como-monopoly/`. Nothing to declare: filling `inspiredBy` on a game is enough.
 
 The "About" page (what the site is, contact, legal notice) has its text in `src/about.ts`, one block per language.
+The "Suggest a game" page has its text in `src/suggest.ts`. Its form posts to Formspree (`FORM_ACTION` in that file), which forwards each answer by email; `src/scripts/suggest.js` sends it without leaving the page.
 
 ## A page per game
 

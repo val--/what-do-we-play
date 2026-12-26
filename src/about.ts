@@ -1,9 +1,11 @@
 // The "About" page: what the site is, how to reach its owner, and the legal notice.
 // One short block of text per language; a paragraph may contain links.
-import { SITES, type Locale } from './i18n';
+import { SITES, CONTACT, type Locale } from './i18n';
+import { suggest, suggestPath } from './suggest';
 
-export const CONTACT = 'contact@whatdoweplay.games';
 const mail = `<a href="mailto:${CONTACT}">${CONTACT}</a>`;
+// Link to the Suggest a game page, for the contact paragraph.
+const form = (l: Locale) => `<a href="${import.meta.env.BASE_URL.replace(/\/$/, '')}${suggestPath(l)}">${suggest[l].title.toLowerCase()}</a>`;
 const HOST = 'GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107';
 
 // Address of the page in each language, without the site's base.
@@ -23,7 +25,7 @@ export const about: Record<Locale, About> = {
         "Links are checked every day. The details come from each game's own site and can change: when in doubt, the game's site is right.",
       ] },
       { h: 'Contact', p: [
-        `To suggest a game, report a mistake or ask for a page to be removed: ${mail}.`,
+        `To suggest a game, use the ${form('en')} form. To report a mistake or ask for a page to be removed: ${mail}.`,
       ] },
       { h: 'Legal notice', p: [
         `A personal, non-commercial site. Hosting: ${HOST}, United States.`,
@@ -40,7 +42,7 @@ export const about: Record<Locale, About> = {
         "Les liens sont vérifiés chaque jour. Les informations viennent du site de chaque jeu et peuvent changer : en cas de doute, c'est lui qui fait foi.",
       ] },
       { h: 'Contact', p: [
-        `Pour proposer un jeu, signaler une erreur ou demander le retrait d'une fiche : ${mail}.`,
+        `Pour proposer un jeu, utilisez le formulaire ${form('fr')}. Pour signaler une erreur ou demander le retrait d'une fiche : ${mail}.`,
       ] },
       { h: 'Mentions légales', p: [
         `Site personnel, non professionnel. Hébergement : ${HOST}, États-Unis.`,
@@ -57,7 +59,7 @@ export const about: Record<Locale, About> = {
         'Los enlaces se comprueban cada día. Los datos proceden del sitio de cada juego y pueden cambiar: en caso de duda, vale lo que diga el sitio del juego.',
       ] },
       { h: 'Contacto', p: [
-        `Para proponer un juego, avisar de un error o pedir que se retire una ficha: ${mail}.`,
+        `Para proponer un juego, usa el formulario ${form('es')}. Para avisar de un error o pedir que se retire una ficha: ${mail}.`,
       ] },
       { h: 'Aviso legal', p: [
         `Sitio personal, sin fines comerciales. Alojamiento: ${HOST}, Estados Unidos.`,

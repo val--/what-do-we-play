@@ -1,0 +1,58 @@
+---
+// The "Suggest a game" page; its text is in src/suggest.ts, its sending in src/scripts/suggest.js.
+import Base from './Base.astro';
+import { perLocale, strings, type Locale } from '../i18n';
+import { suggest, suggestPath, FORM_ACTION } from '../suggest';
+import { pathOf } from '../landings';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const s = suggest[locale];
+const t = strings[locale];
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const selects = [
+  { name: 'phone', label: s.phone, choices: s.phoneChoices },
+  { name: 'account', label: s.account, choices: s.accountChoices },
+  { name: 'price', label: s.price, choices: s.priceChoices },
+];
+---
+<Base locale={locale} title={`${s.title} — WhatDoWePlay`} desc={s.lead} paths={perLocale(suggestPath)}>
+  <p class="crumb"><a href={base + pathOf(locale)}>← {t.allGames}</a></p>
+  <article class="prose">
+    <h1 class="need">{s.title}</h1>
+    <p class="lead">{s.lead}</p>
+    <p>{s.rules}</p>
+
+    <form class="suggest" method="POST" action={FORM_ACTION} data-suggest data-sending={s.sending}>
+      <input type="hidden" name="_subject" value="Game suggestion" />
+      <input type="hidden" name="site_language" value={locale} />
+      <!-- Left empty by people; bots that fill every field are dropped by Formspree. -->
+      <input type="text" name="_gotcha" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+      <label><span>{s.name}</span><input type="text" name="game" required maxlength="120" /></label>
+      <label><span>{s.url}</span><input type="url" name="url" required placeholder="https://" maxlength="300" /></label>
+      <label><span>{s.players}</span><input type="text" name="players" required maxlength="40" placeholder={s.playersHint} /></label>
+      {selects.map((f) => (
+        <label><span>{f.label}</span>
+          <select name={f.name} required>
+            <option value="">{s.pick}</option>
+            {f.choices.map(([value, label]) => <option value={value}>{label}</option>)}
+          </select>
+        </label>
+      ))}
+      <label><span>{s.languages}</span><input type="text" name="languages" maxlength="120" placeholder={s.languagesHint} /></label>
+      <label><span>{s.about}</span><textarea name="about" rows="4" maxlength="1200"></textarea></label>
+      <label class="tick"><input type="checkbox" name="maker" value="yes" /><span>{s.maker}</span></label>
+      <label><span>{s.email}</span><input type="email" name="email" required maxlength="200" autocomplete="email" /></label>
+      <p class="hint">{s.privacy}</p>
+      <button type="submit" class="go">{s.send}</button>
+      <p class="done" data-sent hidden role="status">{s.sent}</p>
+      <p class="fail" data-failed hidden role="alert" set:html={s.failed} />
+    </form>
+
+    <section>
+      <p set:html={s.other} />
+    </section>
+  </article>
+  <script src="../scripts/suggest.js"></script>
+</Base>
