@@ -245,10 +245,10 @@
   },
   "geotastic": {
     "state": "online",
-    "fails": 0,
+    "fails": 1,
     "lastChecked": "2026-12-26",
     "lastOk": "2026-12-26",
-    "lastResult": "HTTP 200"
+    "lastResult": "UND_ERR_CONNECT_TIMEOUT"
   },
   "guess-where-you-are": {
     "state": "online",
