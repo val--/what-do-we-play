@@ -1799,5 +1799,23 @@
       "es": "Un juego de disparos en 3D de estilo caricatura donde todos llevan un lanzacohetes, con el ritmo rápido y los grandes saltos de los shooters de arena clásicos como Quake III. Unas plataformas te lanzan por el aire, y se apunta adonde van a caer los demás. La partida empieza enseguida contra bots; para jugar juntos, abre el menú, elige «Invite friends» y envía el enlace de la partida. Gratis; los trajes del personaje se venden aparte."
     },
     "tested": null
+  },
+  {
+    "id": "chiby",
+    "name": "Chiby.io",
+    "url": "https://chiby.io/",
+    "keyword": "chiby",
+    "types": ["collection", "drawing", "quiz", "words", "bluff"],
+    "languages": ["en", "fr", "es", "de", "it", "pt"],
+    "audience": ["family", "friends", "coworkers"],
+    "players": { "min": 2, "max": 20 },
+    "duration": { "min": 5, "max": 15 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "Six party games in one room: guess a flag or a picture, draw all at once and guess each other's drawings, find words before the bomb goes off, unmask the impostor, and more. The host creates a room, which is private by default, and sends the “Invite” link; everyone picks a nickname and a little character. The room has a text chat. For ages 13 and up.",
+      "fr": "Six jeux d'ambiance dans une même salle : deviner un drapeau ou une image, dessiner tous en même temps puis deviner les dessins des autres, trouver des mots avant que la bombe explose, démasquer l'imposteur, et d'autres. L'hôte crée une salle, privée par défaut, et envoie le lien « Invite » ; chacun choisit un pseudo et un petit personnage. La salle a une discussion écrite. À partir de 13 ans.",
+      "es": "Seis juegos de fiesta en una misma sala: adivinar una bandera o una imagen, dibujar todos a la vez y adivinar los dibujos de los demás, encontrar palabras antes de que explote la bomba, desenmascarar al impostor y más. El anfitrión crea una sala, privada por defecto, y envía el enlace «Invite»; cada uno elige un apodo y un pequeño personaje. La sala tiene chat de texto. A partir de 13 años."
+    },
+    "tested": null
   }
 ]
