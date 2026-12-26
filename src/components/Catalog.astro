@@ -75,7 +75,7 @@ const perkIcons = ['shield', 'check', 'monitor', 'users'];
     <fieldset>
       <legend><Icon name="gamepad" />{t.kind}</legend>
       <div class="chips">
-        {usedTypes.map((x) => <label class={`chip k-${x}`}><input type="checkbox" name="type" value={x} /><span><i class="dot"></i>{t.types[x]}</span></label>)}
+        {usedTypes.map((x) => <label class={`chip k-${x}`}><input type="checkbox" name="type" value={x} /><span><i class="dot"></i>{t.types[x]}{x === 'drinking' && <em class="adults">{t.adults}</em>}</span></label>)}
       </div>
     </fieldset>
 

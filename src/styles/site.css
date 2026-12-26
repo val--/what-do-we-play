@@ -263,6 +263,8 @@ legend .icon, .field .icon { color: var(--soft); }
 .tags { display: flex; flex-wrap: wrap; gap: .3rem .9rem; margin-top: .5rem; font-size: .8rem; font-weight: 600; color: var(--soft); }
 .tags li { display: inline-flex; align-items: center; gap: .35rem; }
 .tags .warn { color: var(--amber-ink); background: var(--amber-tint); padding: .02rem .5rem; border-radius: 999px; }
+/* The 18+ mark next to the drinking-game filter, drawn like the one on the cards. */
+.chip .adults { margin-left: .4rem; padding: .02rem .45rem; font-style: normal; font-size: .75rem; font-weight: 650; color: var(--amber-ink); background: var(--amber-tint); border-radius: 999px; }
 
 .side { display: flex; flex-direction: column; justify-content: space-between; align-items: flex-end; gap: .5rem; padding: .1rem .2rem .2rem 0; }
 .fav { display: grid; place-items: center; width: 2.1rem; height: 2.1rem; padding: 0; color: var(--soft); background: none; border: 0; border-radius: 50%; cursor: pointer; }
