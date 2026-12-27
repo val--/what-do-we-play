@@ -1817,5 +1817,23 @@
       "es": "Seis juegos de fiesta en una misma sala: adivinar una bandera o una imagen, dibujar todos a la vez y adivinar los dibujos de los demás, encontrar palabras antes de que explote la bomba, desenmascarar al impostor y más. El anfitrión crea una sala, privada por defecto, y envía el enlace «Invite»; cada uno elige un apodo y un pequeño personaje. La sala tiene chat de texto. A partir de 13 años."
     },
     "tested": null
+  },
+  {
+    "id": "pass-and-play-games",
+    "name": "Pass and Play Games",
+    "url": "https://passandplaygames.com/online",
+    "keyword": "pass and play",
+    "types": ["collection", "board", "bluff", "drawing", "words"],
+    "languages": ["en", "es"],
+    "audience": ["family", "friends", "coworkers"],
+    "players": { "min": 2, "max": 12 },
+    "duration": { "min": 5, "max": 30 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "Nearly fifty board, party and card games on one site: chess, ludo, backgammon, Imposter, Mafia, Draw and Guess, Yacht dice, Hearts and more. The host creates a room and shares the link or a six-character code; everyone plays on their own phone or computer. Most games are for 2 to 4 players, the party games up to 12. Free, with ads.",
+      "fr": "Près de cinquante jeux de plateau, d'ambiance et de cartes sur un même site : échecs, petits chevaux, backgammon, Imposter, Mafia, Draw and Guess, Yams, Dame de pique et d'autres. L'hôte crée une salle et partage le lien ou un code de six caractères ; chacun joue sur son téléphone ou son ordinateur. La plupart des jeux se jouent de 2 à 4, les jeux d'ambiance jusqu'à 12. Gratuit, avec de la publicité.",
+      "es": "Casi cincuenta juegos de mesa, de fiesta y de cartas en un mismo sitio: ajedrez, parchís, backgammon, Imposter, Mafia, Draw and Guess, Yacht, Corazones y otros. El anfitrión crea una sala y comparte el enlace o un código de seis caracteres; cada uno juega en su móvil o su ordenador. La mayoría de los juegos son para 2 a 4 jugadores, los de fiesta hasta 12. Gratis, con publicidad."
+    },
+    "tested": null
   }
 ]
