@@ -1907,5 +1907,23 @@
       "es": "Minijuegos de fiesta por rondas: quiz, «yo nunca», dibujar y adivinar, y un agente secreto que tiene que farolear. El anfitrión crea una sala y los demás entran con su código. Algunas rondas se juegan en la misma habitación. La mayoría de los juegos son gratis; hay packs premium de pago."
     },
     "tested": null
+  },
+  {
+    "id": "toot-together",
+    "name": "Toot Together",
+    "url": "https://toottogether.fun/",
+    "keyword": "toot together",
+    "types": ["arcade"],
+    "languages": ["en"],
+    "audience": ["family", "friends", "coworkers"],
+    "players": { "min": 2, "max": 16 },
+    "duration": { "min": 5, "max": 20 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "Up to four hippos share one raft and push it down a river by farting. Everyone has to agree on where to go, or the raft spins. Create a room and send the link or code; there is also a race mode with several rafts. On a phone, hold it sideways.",
+      "fr": "Jusqu'à quatre hippopotames partagent un radeau et le font avancer sur une rivière en pétant. Il faut se mettre d'accord sur la direction, sinon le radeau tourne en rond. On crée un salon et on envoie le lien ou le code ; il y a aussi un mode course à plusieurs radeaux. Sur téléphone, on le tient à l'horizontale.",
+      "es": "Hasta cuatro hipopótamos comparten una balsa y la hacen avanzar por un río tirándose pedos. Hay que ponerse de acuerdo en la dirección o la balsa da vueltas. Se crea una sala y se envía el enlace o el código; también hay un modo carrera con varias balsas. En el teléfono, se sostiene en horizontal."
+    },
+    "tested": null
   }
 ]
