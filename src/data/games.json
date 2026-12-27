@@ -1853,5 +1853,23 @@
       "es": "Un duelo a espada para dos, en el que cada jugador es la bandera de un país. Se salta, se esquiva, se para y se golpea: el primero que gana dos rondas se lleva el duelo. Un jugador crea un enlace de duelo y lo envía, o muestra un código QR si estáis juntos; el otro elige un apodo y acepta. En el móvil, los controles son botones en la pantalla."
     },
     "tested": null
+  },
+  {
+    "id": "ucreastories",
+    "name": "UcréaStories",
+    "url": "https://ucreastories.com/",
+    "keyword": "ucréastories",
+    "types": ["quiz", "humor"],
+    "languages": ["fr", "en"],
+    "audience": ["family", "friends"],
+    "players": { "min": 2, "max": 8 },
+    "duration": { "min": 30, "max": 45 },
+    "free": false, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "An illustrated story to read together, like a comic. Ten times along the way, everyone predicts on their own device what happens next; at each reveal, the author comments on each player's choice with a joke, and at the end you see who guessed right most often. The host creates a lobby and sends the invitation link. One full story is free, without signing up; after that, €4.99 for 28 days, paid by the host only. Allow 30 to 45 minutes.",
+      "fr": "Une histoire illustrée à lire ensemble, comme une bande dessinée. Dix fois au fil de l'histoire, chacun prédit sur son appareil ce qui va se passer ; à chaque révélation, l'auteur commente le choix de chacun avec humour, et on voit à la fin qui a eu raison le plus souvent. L'hôte crée un salon et envoie le lien d'invitation. Une histoire complète est gratuite, sans inscription ; ensuite, 4,99 € pour 28 jours, payés par l'hôte seulement. Comptez 30 à 45 minutes.",
+      "es": "Una historia ilustrada para leer juntos, como un cómic. Diez veces a lo largo de la historia, cada uno predice en su dispositivo lo que va a pasar; en cada revelación, el autor comenta con humor la elección de cada jugador, y al final se ve quién acertó más veces. El anfitrión crea una sala y envía el enlace de invitación. Una historia completa es gratis, sin registro; después, 4,99 € por 28 días, que paga solo el anfitrión. Calcula de 30 a 45 minutos."
+    },
+    "tested": null
   }
 ]
