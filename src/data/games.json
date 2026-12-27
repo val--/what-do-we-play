@@ -1889,5 +1889,23 @@
       "es": "Un juego de dibujo en el que todos dibujan la misma frase a la vez. Mientras corre el reloj, se pueden lanzar manchas de tinta a los demás: su pincel se vuelve gigante, la hoja se da la vuelta o tiembla durante unos segundos. Después, cada uno vota por su dibujo favorito, sin nombres. Otros modos: el teléfono dibujado, Copión, el dibujo libre y Dos mitades, en el que cada jugador dibuja una parte de la imagen sin ver el resto. Se entra con un enlace o un código de sala; de 3 a 12 jugadores en la mayoría de los modos, de 2 a 12 en Dos mitades (por parejas, con un trío si el número es impar) y hasta 16 en dibujo libre."
     },
     "tested": null
+  },
+  {
+    "id": "klybop",
+    "name": "KLYBOP",
+    "url": "https://party.klyraven.com/",
+    "keyword": "klybop",
+    "types": ["collection", "quiz", "bluff", "drawing"],
+    "languages": ["en", "es", "pt"],
+    "audience": ["family", "friends", "coworkers"],
+    "players": { "min": 2, "max": 12 },
+    "duration": { "min": 10, "max": 30 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "A large collection of short party games played in rounds: quiz questions, closest-number answers, “never have I ever”, one player draws while the others guess, and a secret agent who doesn't know the word and has to bluff. The host creates a room; the others enter its code or scan the QR code and pick a nickname. A computer or TV can show the shared board. Some rounds are meant for players in the same room. Most games are free; premium packs are paid. For ages 13 and up.",
+      "fr": "Une grande collection de petits jeux d'ambiance joués en manches : questions de quiz, réponse la plus proche d'un nombre, « je n'ai jamais », un joueur qui dessine pendant que les autres devinent, et un agent secret qui ne connaît pas le mot et doit bluffer. L'hôte crée une salle ; les autres tapent son code ou scannent le QR code et choisissent un pseudo. Un ordinateur ou une télé peut afficher le plateau commun. Certaines manches sont faites pour jouer dans la même pièce. La plupart des jeux sont gratuits ; des packs premium sont payants. À partir de 13 ans.",
+      "es": "Una gran colección de minijuegos de fiesta por rondas: preguntas de quiz, la respuesta más cercana a un número, «yo nunca», un jugador que dibuja mientras los demás adivinan, y un agente secreto que no conoce la palabra y tiene que farolear. El anfitrión crea una sala; los demás escriben su código o escanean el código QR y eligen un apodo. Un ordenador o una tele puede mostrar el tablero común. Algunas rondas están pensadas para jugar en la misma habitación. La mayoría de los juegos son gratis; hay packs premium de pago. A partir de 13 años."
+    },
+    "tested": null
   }
 ]
