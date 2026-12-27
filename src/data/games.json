@@ -1835,5 +1835,23 @@
       "es": "Casi cincuenta juegos de mesa, de fiesta y de cartas en un mismo sitio: ajedrez, parchís, backgammon, Imposter, Mafia, Draw and Guess, Yacht, Corazones y otros. El anfitrión crea una sala y comparte el enlace o un código de seis caracteres; cada uno juega en su móvil o su ordenador. La mayoría de los juegos son para 2 a 4 jugadores, los de fiesta hasta 12. Gratis, con publicidad."
     },
     "tested": null
+  },
+  {
+    "id": "world-clash",
+    "name": "World Clash",
+    "url": "https://playworldclash.com/duo",
+    "keyword": "world clash",
+    "types": ["arcade"],
+    "languages": ["en", "fr", "es", "de", "it", "pt"],
+    "audience": ["family", "friends", "coworkers"],
+    "players": { "min": 2, "max": 2 },
+    "duration": { "min": 2, "max": 5 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "A sword duel for two, where each player is a country's flag. Jump, dash, parry and strike: the first to win two rounds takes the duel. One player creates a duel link and sends it, or shows a QR code if you are side by side; the other picks a nickname and accepts. On a phone, the controls are buttons on the screen.",
+      "fr": "Un duel à l'épée pour deux, où chaque joueur est le drapeau d'un pays. On saute, on esquive, on pare et on frappe : le premier qui gagne deux manches remporte le duel. Un joueur crée un lien de duel et l'envoie, ou montre un QR code si vous êtes côte à côte ; l'autre choisit un pseudo et accepte. Sur téléphone, les commandes sont des boutons à l'écran.",
+      "es": "Un duelo a espada para dos, en el que cada jugador es la bandera de un país. Se salta, se esquiva, se para y se golpea: el primero que gana dos rondas se lleva el duelo. Un jugador crea un enlace de duelo y lo envía, o muestra un código QR si estáis juntos; el otro elige un apodo y acepta. En el móvil, los controles son botones en la pantalla."
+    },
+    "tested": null
   }
 ]
