@@ -245,10 +245,10 @@
   },
   "geotastic": {
     "state": "online",
-    "fails": 2,
+    "fails": 0,
     "lastChecked": "2026-12-27",
     "lastOk": "2026-12-27",
-    "lastResult": "UND_ERR_CONNECT_TIMEOUT"
+    "lastResult": "HTTP 200"
   },
   "guess-where-you-are": {
     "state": "online",
@@ -767,6 +767,13 @@
     "lastChecked": "2026-12-27",
     "lastOk": "2026-12-27",
     "lastResult": "HTTP 200",
+    "added": "2026-12-27"
+  },
+  "scrawl-party": {
+    "state": "online",
+    "fails": 0,
+    "lastChecked": "2026-12-27",
+    "lastResult": "HTTP 403",
     "added": "2026-12-27"
   }
 }
