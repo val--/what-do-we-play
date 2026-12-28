@@ -801,11 +801,12 @@
     "added": "2026-12-28"
   },
   "pick-and-guess": {
-    "state": "online",
-    "fails": 2,
+    "state": "offline",
+    "fails": 3,
     "lastChecked": "2026-12-28",
     "lastResult": "\"pick and guess\" not found on page",
-    "added": "2026-12-28"
+    "added": "2026-12-28",
+    "offlineSince": "2026-12-28"
   },
   "drill-the-earth": {
     "state": "online",
