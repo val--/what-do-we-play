@@ -20,7 +20,8 @@ const USER_AGENT = 'Mozilla/5.0 (compatible; WhatDoWePlayBot/1.0; link preview)'
 
 const gamesUrl = new URL('../src/data/games.json', import.meta.url);
 const coversDir = new URL('../public/covers/', import.meta.url);
-// Games whose cover is only their icon on a blurred backdrop: kept out of the home page header.
+// Games whose cover is too poor for the home page header (icon on a blurred backdrop, or a capture
+// of a plain home page added by hand): this script adds icon cards and removes real previews.
 const iconListUrl = new URL('../src/data/icon-covers.json', import.meta.url);
 const iconCovers = new Set(JSON.parse(await readFile(iconListUrl, 'utf8').catch(() => '[]')));
 const args = process.argv.slice(2);

@@ -92,8 +92,8 @@ export const adultsOnly = (g: { types: string[] }) => g.types.includes('drinking
 // Thumbnails fetched by scripts/fetch-covers.mjs; games without a file keep the coloured tile.
 export let covers = new Set<string>();
 try { covers = new Set(readdirSync('public/covers').map((f) => f.replace(/\.webp$/, ''))); } catch {}
-// Covers that are only the site's icon on a blurred backdrop (listed by fetch-covers.mjs): fine on a
-// card, too blurry for the big pile of the home page header.
+// Covers too poor for the big pile of the home page header, fine on a card: the site's icon on a
+// blurred backdrop (added by fetch-covers.mjs), or a capture of a plain home page (added by hand).
 export const iconCovers = new Set<string>(iconCoverList);
 
 // Screenshots taken by the owner, prepared by scripts/make-shots.mjs: public/shots/<id>-<n>.webp.
