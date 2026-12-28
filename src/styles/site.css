@@ -443,3 +443,21 @@ footer a:hover { color: var(--green-ink); }
   .state:empty { display: none; }
   .state { grid-column: 1 / -1; justify-content: flex-start; }
 }
+
+/* Phone: a short header and filters on few lines, so the list starts higher. */
+@media (max-width: 680px) {
+  .hero { padding: .6rem 0 .9rem; }
+  .hero .art { display: none; }
+  .hero h1:not(.need) { font-size: 2.1rem; }
+  .hero .lead { margin-top: .5rem; font-size: .95rem; }
+  .panel-head { margin-bottom: .6rem; }
+  fieldset { margin-bottom: .7rem; }
+  /* Each group of chips is one row that scrolls sideways; a selected chip is coloured, without a box. */
+  .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-right: -1rem; padding: .1rem 1rem .1rem 0; mask-image: linear-gradient(to right, #000 85%, transparent); }
+  .chips::-webkit-scrollbar { display: none; }
+  .chip { flex: none; }
+  .chip span { white-space: nowrap; }
+  .chip span::before { display: none; }
+  .chip span { padding: .38rem .75rem; }
+  .more-filters .chips { flex-wrap: wrap; overflow: visible; margin-right: 0; padding-right: 0; mask-image: none; }
+}
