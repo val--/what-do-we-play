@@ -3,7 +3,7 @@ import Base from './Base.astro';
 import GameCard from './GameCard.astro';
 import Icon from './Icon.astro';
 import { strings, perLocale, TYPES, AUDIENCES, LANGUAGES, type Locale } from '../i18n';
-import { ranked, daysAgo, formatDate, similar, latest } from '../catalogue';
+import { ranked, daysAgo, formatDate, similar, latest, covers, iconCovers, gamePath, adultsOnly } from '../catalogue';
 import { published, likePages, pathOf, type Landing } from '../landings';
 
 // Without `landing` this is the home page with every game; with one, a page by need (src/landings.ts).
@@ -23,6 +23,11 @@ const also = landing?.like && visible.length ? similar(visible[0], 12).filter((g
 const usedTypes = TYPES.filter((x) => visible.some((g) => g.types.includes(x)));
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+// The header shows four covers, each a link to the game's page (never a blurred icon cover). The page is built with the first
+// four games of the list that have a cover; src/scripts/stack.js then draws four at random among
+// the first 24 and swaps one now and then.
+const heroPool = ranked.filter((g) => covers.has(g.id) && !iconCovers.has(g.id) && !adultsOnly(g)).slice(0, 24)
+  .map((g) => ({ name: g.name, href: base + gamePath(locale, g.id), src: `${base}/covers/${g.id}.webp` }));
 const metaTitle = page ? `${page.h1} — WhatDoWePlay` : t.metaTitle;
 const metaDesc = page ? `${page.lead} ${t.pageDesc(visible.length)}` : t.metaDesc;
 const durations = [10, 20, 30];
@@ -36,16 +41,10 @@ const perkIcons = ['shield', 'check', 'monitor', 'users'];
         : <h1>{t.titleA}<span class="mark">{t.titleMark}</span>{t.titleEnd}</h1>}
       <p class="lead">{page ? page.lead : t.lead}</p>
     </div>
-    <svg class="art" viewBox="0 0 200 150" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-      <g class="sparks"><path d="M150 22l6-16M166 30l14-12M172 46l18-4" /></g>
-      <g transform="rotate(-8 100 85)">
-        <rect x="42" y="34" width="112" height="76" rx="8" />
-        <path d="M22 112h152l-8 16H30z" />
-        <circle cx="98" cy="62" r="8" /><path d="M84 88c0-9 6-14 14-14s14 5 14 14" />
-        <circle cx="72" cy="68" r="6" /><path d="M60 88c0-7 5-11 12-11" />
-        <circle cx="124" cy="68" r="6" /><path d="M136 88c0-7-5-11-12-11" />
-      </g>
-    </svg>
+    {/* A few of the games themselves, piled up like boxes on a table. */}
+    <div class="stack" data-pool={JSON.stringify(heroPool)}>
+      {heroPool.slice(0, 4).map((g) => <a href={g.href} title={g.name}><img src={g.src} alt={g.name} width="480" height="300" decoding="async" /></a>)}
+    </div>
   </section>
 
   <form class="panel" id="filters" autocomplete="off" data-preset={landing?.filter} data-home={base + pathOf(locale)}>
@@ -75,7 +74,7 @@ const perkIcons = ['shield', 'check', 'monitor', 'users'];
     <fieldset>
       <legend><Icon name="gamepad" />{t.kind}</legend>
       <div class="chips">
-        {usedTypes.map((x) => <label class={`chip k-${x}`}><input type="checkbox" name="type" value={x} /><span><i class="dot"></i>{t.types[x]}{x === 'drinking' && <em class="adults">{t.adults}</em>}</span></label>)}
+        {usedTypes.map((x) => <label class={`chip k-${x}`}><input type="checkbox" name="type" value={x} /><span><Icon name={`k-${x}`} />{t.types[x]}{x === 'drinking' && <em class="adults">{t.adults}</em>}</span></label>)}
       </div>
     </fieldset>
 
@@ -155,4 +154,5 @@ const perkIcons = ['shield', 'check', 'monitor', 'users'];
   </ul>
 
   <script src="../scripts/filters.js"></script>
+  <script src="../scripts/stack.js"></script>
 </Base>

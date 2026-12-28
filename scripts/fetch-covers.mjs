@@ -20,6 +20,9 @@ const USER_AGENT = 'Mozilla/5.0 (compatible; WhatDoWePlayBot/1.0; link preview)'
 
 const gamesUrl = new URL('../src/data/games.json', import.meta.url);
 const coversDir = new URL('../public/covers/', import.meta.url);
+// Games whose cover is only their icon on a blurred backdrop: kept out of the home page header.
+const iconListUrl = new URL('../src/data/icon-covers.json', import.meta.url);
+const iconCovers = new Set(JSON.parse(await readFile(iconListUrl, 'utf8').catch(() => '[]')));
 const args = process.argv.slice(2);
 const force = args.includes('--force');
 const only = args.filter((a) => !a.startsWith('--'));
@@ -101,6 +104,7 @@ async function cover(game) {
       if (width < MIN_ICON_WIDTH) { tried.push(`${kind} too small (${width}px)`); continue; }
       const image = kind === 'preview' && width >= MIN_SOURCE_WIDTH ? crop(bytes) : await iconCard(bytes);
       await writeFile(new URL(`${game.id}.webp`, coversDir), await image.webp({ quality: 78 }).toBuffer());
+      if (kind === 'preview' && width >= MIN_SOURCE_WIDTH) iconCovers.delete(game.id); else iconCovers.add(game.id);
       console.log(`ok    ${game.id.padEnd(18)} ${kind}${width < MIN_SOURCE_WIDTH ? ' as icon' : ''}`);
       return null;
     } catch (err) {
@@ -121,4 +125,5 @@ for (const game of games) {
   if (!problem) made++;
   if (problem) console.log(`skip  ${game.id.padEnd(18)} ${problem}`);
 }
+await writeFile(iconListUrl, JSON.stringify([...iconCovers].sort(), null, 2) + '\n');
 console.log(`\n${made} cover(s) written to public/covers/`);

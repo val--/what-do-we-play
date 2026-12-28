@@ -14,7 +14,7 @@
   --red-tint: #fde3e6;
   --amber-ink: #8a5a00;
   --amber-tint: #fdeec7;
-  --head: 'Outfit Variable', 'Segoe UI', system-ui, sans-serif;
+  --head: 'Bricolage Grotesque Variable', 'Segoe UI', system-ui, sans-serif;
   --body: 'DM Sans Variable', 'Segoe UI', system-ui, sans-serif;
   --shadow: 0 1px 2px rgb(17 26 54 / .05), 0 6px 18px rgb(17 26 54 / .05);
 
@@ -110,12 +110,23 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 .hero { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; padding: 1.75rem 0 1.5rem; }
 h1 { margin: 0; font-family: var(--head); font-weight: 800; font-size: clamp(2.4rem, 7.5vw, 4.2rem); line-height: 1.02; letter-spacing: -.03em; text-wrap: balance; }
 .mark {
-  padding-bottom: .12em;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 12' preserveAspectRatio='none'%3E%3Cpath d='M2 8c18-7 34 4 54-1s38-6 62-1' fill='none' stroke='%2320a55a' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E") bottom / 100% .22em no-repeat;
+  padding: 0 .06em .1em;
+  /* A felt-pen stroke under the word, slightly uneven. */
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 24' preserveAspectRatio='none'%3E%3Cpath d='M4 15c30-4 70-7 112-6 30 .5 55 2 80 4l-1 7c-28-3-52-4-80-4.5-40-.5-78 2-110 6z' fill='%2320a55a' fill-opacity='.55'/%3E%3C/svg%3E") bottom / 100% .42em no-repeat;
 }
 .lead { max-width: 30rem; margin: 1rem 0 0; font-size: 1.15rem; color: var(--soft); }
-.art { width: clamp(7rem, 22vw, 13rem); flex: none; }
-.art .sparks { stroke: var(--green); }
+.stack { position: relative; flex: none; width: clamp(11rem, 26vw, 16rem); aspect-ratio: 4 / 3; margin-right: .5rem; }
+.stack a { position: absolute; width: 60%; aspect-ratio: 16 / 10; border: 3px solid var(--card); border-radius: 10px; overflow: hidden; box-shadow: 0 6px 18px rgb(0 0 0 / .18); transition: transform .18s, box-shadow .18s; }
+.stack img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; transition: opacity .5s; }
+/* A new cover fades in over the old one, which goes once it is hidden. */
+.stack img.incoming { opacity: 0; }
+.stack a:nth-child(1) { left: 0; top: 6%; transform: rotate(-8deg); }
+.stack a:nth-child(2) { right: 0; top: 0; transform: rotate(6deg); }
+.stack a:nth-child(3) { left: 8%; bottom: 4%; transform: rotate(4deg); }
+.stack a:nth-child(4) { right: 2%; bottom: 0; transform: rotate(-5deg); }
+/* The card under the pointer comes to the top of the pile. */
+.stack a:hover, .stack a:focus-visible { z-index: 1; transform: rotate(0) scale(1.06); box-shadow: 0 10px 26px rgb(0 0 0 / .28); }
+@media (prefers-reduced-motion: reduce) { .stack a, .stack img { transition: none; } }
 
 /* Filter panel */
 .panel { background: var(--card); border: 1.5px solid var(--line); border-radius: 18px; box-shadow: var(--shadow); padding: 1.1rem 1.25rem 1.25rem; }
@@ -145,6 +156,8 @@ legend .icon, .field .icon { color: var(--soft); }
 }
 .chip input:focus-visible + span { outline: 2.5px solid var(--green); outline-offset: 2px; }
 .dot { width: .6rem; height: .6rem; border-radius: 50%; background: var(--k); flex: none; }
+/* The kind of a game: its icon, in its colour. */
+.tags li > .icon, .chip span > .icon { width: 1.05rem; height: 1.05rem; flex: none; color: var(--k); stroke-width: 2; }
 
 .quick { display: grid; grid-template-columns: max-content max-content minmax(0, 1fr); gap: 0 1.4rem; margin-bottom: .95rem; }
 .quick fieldset { margin: 0; }
@@ -447,7 +460,7 @@ footer a:hover { color: var(--green-ink); }
 /* Phone: a short header and filters on few lines, so the list starts higher. */
 @media (max-width: 680px) {
   .hero { padding: .6rem 0 .9rem; }
-  .hero .art { display: none; }
+  .hero .stack { display: none; }
   .hero h1:not(.need) { font-size: 2.1rem; }
   .hero .lead { margin-top: .5rem; font-size: .95rem; }
   .panel-head { margin-bottom: .6rem; }

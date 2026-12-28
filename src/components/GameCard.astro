@@ -58,7 +58,7 @@ const counted = { 'data-goatcounter-click': `open/${g.id}`, 'data-goatcounter-ti
       <li class="langs" title={g.languages.map((l) => t.languages[l as keyof typeof t.languages]).join(', ')}>{g.languages.map((l) => <b class:list={{ shown: l === leadLang }}>{l}</b>)}{g.languages.length > 1 && <i class="more">+{g.languages.length - 1}</i>}</li>
     </ul>
     <ul class="tags">
-      {g.types.map((x) => <li class={`k-${x}`}><i class="dot"></i>{t.types[x as keyof typeof t.types]}</li>)}
+      {g.types.map((x) => <li class={`k-${x}`}><Icon name={`k-${x}`} />{t.types[x as keyof typeof t.types]}</li>)}
       {[adultsOnly(g) && t.adults, !g.free && t.paid, !g.noAccount && t.account, !g.mobile && t.noPhone, g.sharedScreen && t.screen].filter(Boolean).map((c) => <li class="warn">{c}</li>)}
     </ul>
   </div>
