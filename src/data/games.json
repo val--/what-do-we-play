@@ -1925,5 +1925,24 @@
       "es": "Hasta cuatro hipopótamos comparten una balsa y la hacen avanzar por un río tirándose pedos. Hay que ponerse de acuerdo en la dirección o la balsa da vueltas. Se crea una sala y se envía el enlace o el código; también hay un modo carrera con varias balsas. En el teléfono, se sostiene en horizontal."
     },
     "tested": null
+  },
+  {
+    "id": "untatu",
+    "name": "Untatu",
+    "url": "https://untatu.com/",
+    "keyword": "untatu",
+    "types": ["collection", "words", "bluff", "drawing"],
+    "languages": ["en", "es", "pt"],
+    "audience": ["friends", "coworkers"],
+    "players": { "min": 2, "max": 16 },
+    "duration": { "min": 10, "max": 30 },
+    "free": true, "noAccount": false, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "Fifteen party games played on your phones: find the impostor, charades, who am I, drawing telephone, a race to fill categories with one letter, and more. The host creates a room and the others join with a 5-letter code; some games show the board on a TV. The free plan has the free games and up to 8 players; a paid plan unlocks the rest and 16 players. The host needs a free account, except for the trial game, and everyone must be 18 or older.",
+      "fr": "Quinze jeux d'ambiance qui se jouent sur les téléphones : trouver l'imposteur, mimes, « qui suis-je », téléphone dessiné, petit bac et d'autres. L'hôte crée une salle et les autres la rejoignent avec un code de 5 lettres ; certains jeux affichent le plateau sur une télé. La formule gratuite donne les jeux gratuits et 8 joueurs au plus ; un abonnement payant ouvre le reste et 16 joueurs. L'hôte a besoin d'un compte gratuit, sauf pour le jeu d'essai, et tous les joueurs doivent avoir 18 ans ou plus.",
+      "es": "Quince juegos de fiesta que se juegan en los teléfonos: descubrir al impostor, mímica, «¿quién soy?», teléfono dibujado, basta y otros. El anfitrión crea una sala y los demás entran con un código de 5 letras; algunos juegos muestran el tablero en una tele. El plan gratis incluye los juegos gratis y hasta 8 jugadores; un plan de pago abre el resto y 16 jugadores. El anfitrión necesita una cuenta gratis, salvo para el juego de prueba, y todos deben tener 18 años o más."
+    },
+    "inspiredBy": ["Scattergories", "Telestrations", "Codenames", "Wavelength", "Fibbage", "Quiplash", "Set"],
+    "tested": null
   }
 ]
