@@ -802,9 +802,17 @@
   },
   "pick-and-guess": {
     "state": "online",
-    "fails": 1,
+    "fails": 2,
     "lastChecked": "2026-12-28",
     "lastResult": "\"pick and guess\" not found on page",
+    "added": "2026-12-28"
+  },
+  "drill-the-earth": {
+    "state": "online",
+    "fails": 0,
+    "lastChecked": "2026-12-28",
+    "lastOk": "2026-12-28",
+    "lastResult": "HTTP 200",
     "added": "2026-12-28"
   }
 }
