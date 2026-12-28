@@ -1944,5 +1944,39 @@
     },
     "inspiredBy": ["Scattergories", "Telestrations", "Codenames", "Wavelength", "Fibbage", "Quiplash", "Set"],
     "tested": null
+  },
+  {
+    "id": "pick-and-guess",
+    "name": "Pick & Guess",
+    "url": "https://pickandguess.com/who-knows-me-best-game",
+    "keyword": "pick and guess",
+    "types": [
+      "humor"
+    ],
+    "languages": [
+      "en"
+    ],
+    "audience": [
+      "family",
+      "friends"
+    ],
+    "players": {
+      "min": 3,
+      "max": 6
+    },
+    "duration": {
+      "min": 10,
+      "max": 20
+    },
+    "free": true,
+    "noAccount": true,
+    "mobile": true,
+    "sharedScreen": false,
+    "desc": {
+      "en": "One player secretly picks three of nine cards, such as their midnight snacks, and everyone else guesses them at the same time on their own phone. The picks are revealed to the whole room, with one point per match. Each player takes a turn as the star, then the final scores appear. The host creates a live room and friends join with a QR code or an invite link.",
+      "fr": "Un joueur choisit en secret trois cartes sur neuf, par exemple ses grignotages de minuit, et les autres les devinent en même temps sur leur téléphone. Les choix sont révélés à tout le salon, avec un point par carte trouvée. Chacun passe une fois au centre, puis les scores s'affichent. L'hôte crée un salon et les autres le rejoignent avec un code QR ou un lien.",
+      "es": "Un jugador elige en secreto tres de nueve cartas, por ejemplo lo que comería a medianoche, y los demás las adivinan a la vez en su propio móvil. Las elecciones se revelan a toda la sala, con un punto por acierto. Cada jugador tiene un turno como protagonista y luego aparecen las puntuaciones. El anfitrión crea una sala y los demás entran con un código QR o un enlace."
+    },
+    "tested": null
   }
 ]

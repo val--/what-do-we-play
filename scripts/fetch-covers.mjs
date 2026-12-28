@@ -70,9 +70,18 @@ async function download(url) {
   return { bytes, width };
 }
 
-// Large image: a plain crop.
-const crop = (bytes) =>
-  sharp(bytes).flatten({ background: '#ffffff' }).resize(WIDTH, HEIGHT, { fit: 'cover', position: 'centre' });
+// Large image: shown whole, never cut at the sides, where titles and logos usually sit. A wider
+// image (most og:images are 1.9 : 1) fits the width and its top and bottom rows are stretched to
+// fill the frame; a taller one is cropped, keeping its top.
+async function crop(bytes) {
+  const { width = 1, height = 1 } = await sharp(bytes).metadata();
+  const base = sharp(bytes).flatten({ background: '#ffffff' });
+  if (width / height <= WIDTH / HEIGHT) return base.resize(WIDTH, HEIGHT, { fit: 'cover', position: 'top' });
+  const fitted = await base.resize(WIDTH, null).toBuffer({ resolveWithObject: true });
+  const missing = HEIGHT - fitted.info.height;
+  const top = Math.floor(missing / 2);
+  return sharp(fitted.data).extend({ top, bottom: missing - top, extendWith: 'copy' });
+}
 
 // Small image or icon: shown large and sharp in the middle of a plain backdrop, whose colour is the
 // mean of the icon's visible pixels softened toward white (more so for a dark icon). Its shadow is
@@ -115,7 +124,7 @@ async function cover(game) {
     try {
       const { bytes, width } = await download(url);
       if (width < MIN_ICON_WIDTH) { tried.push(`${kind} too small (${width}px)`); continue; }
-      const image = kind === 'preview' && width >= MIN_SOURCE_WIDTH ? crop(bytes) : await iconCard(bytes);
+      const image = kind === 'preview' && width >= MIN_SOURCE_WIDTH ? await crop(bytes) : await iconCard(bytes);
       await writeFile(new URL(`${game.id}.webp`, coversDir), await image.webp({ quality: 78 }).toBuffer());
       if (kind === 'preview' && width >= MIN_SOURCE_WIDTH) iconCovers.delete(game.id); else iconCovers.add(game.id);
       console.log(`ok    ${game.id.padEnd(18)} ${kind}${width < MIN_SOURCE_WIDTH ? ' as icon' : ''}`);
