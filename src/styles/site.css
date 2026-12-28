@@ -30,28 +30,9 @@
   --k-collection: #334260;
   --k-drinking: #a15c07;
 }
-/* Dark colours follow the device, unless the visitor chose a theme with the header button
-   (data-theme on <html>, see src/scripts/theme.js). Keep the two lists below identical. */
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    color-scheme: dark;
-    --bg: #0e1424;
-    --card: #171f33;
-    --ink: #eef2fa;
-    --soft: #a3adc2;
-    --line: #2a3450;
-    --field: #111829;
-    --green: #35c476;
-    --green-ink: #7fe3ab;
-    --green-tint: #123a27;
-    --red: #ff7385;
-    --red-tint: #46192190;
-    --amber-ink: #f3cc73;
-    --amber-tint: #3d3013;
-    --shadow: 0 1px 2px rgb(0 0 0 / .3);
-  }
-}
-:root[data-theme="dark"] {
+/* Dark is the default theme; the header button can switch to light (data-theme on <html>,
+   see src/scripts/theme.js). */
+:root:not([data-theme="light"]) {
   color-scheme: dark;
   --bg: #0e1424;
   --card: #171f33;
@@ -313,8 +294,7 @@ h1.need { font-size: clamp(1.9rem, 5.2vw, 3rem); line-height: 1.08; letter-spaci
 .side > * { position: relative; z-index: 1; }
 .play, .go { color: #fff; background: var(--green-ink); text-decoration: none; transition: transform .12s, filter .12s; }
 .play:hover, .go:hover { transform: translateY(-1px); filter: brightness(1.08); }
-:root[data-theme="dark"] :is(.play, .go) { color: #0e1424; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) :is(.play, .go) { color: #0e1424; } }
+:root:not([data-theme="light"]) :is(.play, .go) { color: #0e1424; }
 .play { margin-top: auto; display: inline-flex; align-items: center; gap: .4rem; padding: .42rem .9rem .42rem 1rem; font-family: var(--head); font-weight: 750; font-size: .95rem; border-radius: 999px; }
 .crumb { margin: .5rem 0 0; font-size: .9rem; font-weight: 600; }
 .crumb a { color: var(--soft); text-decoration: none; }

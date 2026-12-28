@@ -27,7 +27,7 @@ if (document.documentElement.classList.contains('xmas') && !matchMedia('(prefers
     alpha: 0.35 + Math.random() * 0.4,
   });
   const flakes = Array.from({ length: count }, () => flake(false));
-  const light = () => document.documentElement.dataset.theme === 'light' || (!document.documentElement.dataset.theme && matchMedia('(prefers-color-scheme: light)').matches);
+  const light = () => document.documentElement.dataset.theme === 'light';
   const step = () => {
     ctx.clearRect(0, 0, w, h);
     // The theme can change while the page is open: on the light theme, draw nothing.
