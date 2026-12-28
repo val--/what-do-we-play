@@ -1978,5 +1978,44 @@
       "es": "Un jugador elige en secreto tres de nueve cartas, por ejemplo lo que comería a medianoche, y los demás las adivinan a la vez en su propio móvil. Las elecciones se revelan a toda la sala, con un punto por acierto. Cada jugador tiene un turno como protagonista y luego aparecen las puntuaciones. El anfitrión crea una sala y los demás entran con un código QR o un enlace."
     },
     "tested": null
+  },
+  {
+    "id": "drill-the-earth",
+    "name": "Drill the Earth",
+    "url": "https://drill-the-earth.pages.dev/en/play-with-friends",
+    "keyword": "drill the earth",
+    "types": [
+      "words",
+      "quiz"
+    ],
+    "languages": [
+      "en",
+      "es"
+    ],
+    "audience": [
+      "family",
+      "friends"
+    ],
+    "players": {
+      "min": 2,
+      "max": 8
+    },
+    "duration": {
+      "min": 5,
+      "max": 15
+    },
+    "free": true,
+    "noAccount": true,
+    "mobile": true,
+    "sharedScreen": false,
+    "desc": {
+      "en": "The host creates a room and shares a code or a link, and up to eight friends join from their own phone or computer. Everyone gets the same question, such as a medical job, and types a secret answer. An answer already taken is refused, and the rarer a valid answer, the deeper your drill goes. There are nine modes, from duels to teams, with questions in English, Spanish or a mix of both.",
+      "fr": "L'hôte crée un salon et partage un code ou un lien, et jusqu'à huit amis le rejoignent depuis leur téléphone ou leur ordinateur. Tout le monde reçoit la même question, par exemple un métier de la santé, et tape une réponse secrète. Une réponse déjà prise est refusée, et plus une réponse valable est rare, plus votre foreuse descend. Il y a neuf modes, du duel aux équipes, avec des questions en anglais, en espagnol ou un mélange des deux.",
+      "es": "El anfitrión crea una sala y comparte un código o un enlace, y hasta ocho amigos entran desde su móvil u ordenador. Todos reciben la misma pregunta, por ejemplo una profesión sanitaria, y escriben una respuesta secreta. Una respuesta ya cogida no vale, y cuanto más rara sea una respuesta válida, más hondo baja tu taladro. Hay nueve modos, del duelo a los equipos, con preguntas en inglés, en español o mezcladas."
+    },
+    "inspiredBy": [
+      "Pointless"
+    ],
+    "tested": null
   }
 ]
