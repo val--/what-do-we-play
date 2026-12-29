@@ -2050,5 +2050,40 @@
       "es": "Se elige uno de los tres coches gratis, luego se crea una partida privada y se comparte su enlace para que los amigos entren en Mirai Bay, una ciudad en 3D. El anfitrión abre una sala de carrera y da la salida cuando todos están listos. Se puede correr en un circuito, sumar puntos derrapando durante 90 segundos, tomar las curvas juntos en tándem o hacer una carrera de aceleración. Los demás coches son fantasmas, así que nadie puede sacarte de la carretera."
     },
     "tested": null
+  },
+  {
+    "id": "who-said-that",
+    "name": "Who Said That?!",
+    "url": "https://play.squarebizdocs.com/?src=directory",
+    "keyword": "who said that",
+    "types": [
+      "humor"
+    ],
+    "languages": [
+      "en"
+    ],
+    "audience": [
+      "family",
+      "friends",
+      "coworkers"
+    ],
+    "players": {
+      "min": 3,
+      "max": 12
+    },
+    "duration": {
+      "min": 15,
+      "max": 30
+    },
+    "free": true,
+    "noAccount": true,
+    "mobile": true,
+    "sharedScreen": true,
+    "desc": {
+      "en": "The host opens a room on a shared screen, and friends join by scanning a QR code or typing the room code on their phones. In Most Likely, everyone votes for the friend who best fits a question, such as who would negotiate with a parking meter, and matching the room scores points. The other two games ask you to guess who wrote a secret answer, or to predict a friend's pick. A robot host reveals the results and keeps score over 12 rounds.",
+      "fr": "L'hôte ouvre un salon sur un écran partagé, et les amis le rejoignent en scannant un QR code ou en tapant le code sur leur téléphone. Dans Most Likely, chacun vote pour l'ami qui correspond le mieux à une question, par exemple qui négocierait avec un parcmètre, et voter comme la majorité rapporte des points. Les deux autres jeux demandent de deviner qui a écrit une réponse secrète, ou de prédire le choix d'un ami. Un animateur robot révèle les résultats et compte les points sur 12 manches.",
+      "es": "El anfitrión abre una sala en una pantalla compartida, y los amigos entran escaneando un código QR o escribiendo el código en su móvil. En Most Likely, todos votan por el amigo que mejor encaja con una pregunta, por ejemplo quién negociaría con un parquímetro, y coincidir con la mayoría da puntos. Los otros dos juegos consisten en adivinar quién escribió una respuesta secreta o predecir la elección de un amigo. Un presentador robot revela los resultados y lleva la cuenta durante 12 rondas."
+    },
+    "tested": null
   }
 ]
