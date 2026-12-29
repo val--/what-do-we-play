@@ -2161,5 +2161,41 @@
       "es": "Una carrera de un artículo de Wikipedia a otro usando solo los enlaces del texto; gana el primero en llegar y, en caso de empate, el que hizo menos clics. El anfitrión elige el recorrido y todos ven en directo los clics de los demás."
     },
     "tested": null
+  },
+  {
+    "id": "guessthesong",
+    "name": "GuessTheSong",
+    "url": "https://guessthesong.io/",
+    "keyword": "guessthesong",
+    "types": ["music", "quiz"],
+    "languages": ["en"],
+    "audience": ["friends", "family", "coworkers"],
+    "players": { "min": 2, "max": 15 },
+    "duration": { "min": 5, "max": 20 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": true,
+    "desc": {
+      "en": "A song clip plays for everyone at once, and the first to type its title scores the most; letters of the title appear as hints. Pick a decade or genre pack, or a random mix. A TV mode puts the music and scores on one big screen while everyone guesses from their phone.",
+      "fr": "Un extrait de chanson passe chez tout le monde en même temps, et le premier à taper le titre marque le plus de points ; des lettres du titre apparaissent en indice. On choisit une décennie, un genre ou un mélange au hasard. Un mode TV met la musique et les scores sur un grand écran pendant que chacun devine sur son téléphone.",
+      "es": "Suena un fragmento de canción para todos a la vez, y quien escribe primero el título gana más puntos; las letras del título aparecen como pistas. Se elige una década, un género o una mezcla al azar. Un modo TV pone la música y los marcadores en una pantalla grande mientras cada uno adivina desde su teléfono."
+    },
+    "tested": null
+  },
+  {
+    "id": "playacro",
+    "name": "PlayAcro",
+    "url": "https://playacro.com/",
+    "keyword": "playacro",
+    "types": ["words", "humor"],
+    "languages": ["en"],
+    "audience": ["friends", "coworkers"],
+    "players": { "min": 3, "max": 12 },
+    "duration": { "min": 15, "max": 30 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": true,
+    "desc": {
+      "en": "Random letters appear, and everyone writes a funny phrase with one word per letter, like CAT for Cats Avoid Taxes. Lines are shown unsigned and the room votes for the best; the first to 30 points reaches the final face-off. For ages 13 and up.",
+      "fr": "Des lettres sont tirées au hasard, et chacun écrit une phrase drôle avec un mot par lettre, en anglais. Les phrases s'affichent sans nom d'auteur et le groupe vote pour la meilleure ; à 30 points, on passe au duel final. À partir de 13 ans.",
+      "es": "Salen letras al azar y cada uno escribe una frase graciosa, en inglés, con una palabra por letra. Las frases aparecen sin autor y el grupo vota la mejor; al llegar a 30 puntos empieza el duelo final. A partir de 13 años."
+    },
+    "tested": null
   }
 ]
