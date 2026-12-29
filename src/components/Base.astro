@@ -42,7 +42,8 @@ const ogImage = new URL(`${base}/og-${locale}.png?v=2`, Astro.site);
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="sitemap" href={`${base}/sitemap.xml`} />
     <!-- Visit counter: no cookies, nothing personal stored. It ignores localhost by itself. -->
-    <script is:inline data-goatcounter="https://whatdoweplay.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+    <!-- Pinned version with its published hash (goatcounter.com/help/countjs-versions): the browser refuses the file if it was altered. -->
+    <script is:inline data-goatcounter="https://whatdoweplay.goatcounter.com/count" async src="https://gc.zgo.at/count.v5.js" crossorigin="anonymous" integrity="sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ"></script>
     <!-- Applies a theme chosen earlier before the page paints, to avoid a flash. -->
     <script is:inline>try { var th = localStorage.getItem('wdwp:theme'); if (th === 'light' || th === 'dark') document.documentElement.dataset.theme = th; } catch (e) {}</script>
     <!-- Holiday season (5 December to 15 January, visitor's own date): light snow on the dark theme, see scripts/festive.js. -->
