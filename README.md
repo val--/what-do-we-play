@@ -49,12 +49,12 @@ A game gets the "Popular" badge when its own site is among the 50,000 most visit
 
 - `npm run covers` only handles games without a thumbnail; `npm run covers -- --force` redoes everything, `npm run covers -- skribbl` redoes one game.
 - To reject a game's image, delete its file and add `"cover": false` to its entry.
-- The daily bot also runs this script, so a newly added game gets its thumbnail by the next day at the latest.
+- The daily bot also runs this script, so a newly added game gets its thumbnail within minutes of being merged.
 - A hand-picked image works too: drop it in `public/covers/` as `<id>.webp`.
 
 ## The link checker
 
-[scripts/check-links.mjs](scripts/check-links.mjs) runs every day through [.github/workflows/check-links.yml](.github/workflows/check-links.yml), records its result in `src/data/status.json`, then redeploys the site.
+[scripts/check-links.mjs](scripts/check-links.mjs) runs every day, and right after any push to `main` that changes `src/data/games.json` (so merged games are dated the same day), [.github/workflows/check-links.yml](.github/workflows/check-links.yml), records its result in `src/data/status.json`, then redeploys the site.
 
 - 3 failures in a row: the game is marked **Offline** and moves to the end of the list.
 - 30 days offline: the entry is archived (hidden from the site, kept in the data).

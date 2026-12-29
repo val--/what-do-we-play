@@ -4,6 +4,13 @@ on:
   schedule:
     - cron: '17 5 * * *' # every day at 05:17 UTC
   workflow_dispatch:
+  # Also right after a merge that adds or changes games, so new ones are dated the same day.
+  push:
+    branches: [main]
+    paths: ['src/data/games.json']
+
+concurrency:
+  group: check-links
 
 permissions:
   contents: write
@@ -29,6 +36,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add src/data/status.json public/covers
           git diff --cached --quiet || git commit -m "Bot: link status and thumbnails"
+          git pull --rebase
           git push
 
   # A push made with the bot's token does not trigger Deploy, so it is called from here.
