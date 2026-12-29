@@ -2089,5 +2089,77 @@
       "es": "Cada uno vota en su teléfono por el amigo que mejor encaja con la pregunta, por ejemplo quién negociaría con un parquímetro. Coincidir con la mayoría da puntos. Dos juegos más: adivinar quién escribió una respuesta o predecir la elección de un amigo, en una pantalla compartida con un presentador robot."
     },
     "tested": null
+  },
+  {
+    "id": "comedy-roaster",
+    "name": "Comedy Roaster",
+    "url": "https://comedyroaster.com/en",
+    "keyword": "comedy roaster",
+    "types": ["humor"],
+    "languages": ["en", "fr", "es", "de", "it", "pt"],
+    "audience": ["friends", "coworkers"],
+    "players": { "min": 2, "max": 20 },
+    "duration": { "min": 10, "max": 30 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": true,
+    "desc": {
+      "en": "A joke-writing game: a card appears on the shared screen, everyone writes an unsigned punchline on their phone, then the room votes for the funniest. Free to play a room with no account; paid plans only add a practice room and extras.",
+      "fr": "Un jeu d'écriture drôle : une carte s'affiche sur l'écran commun, chacun écrit sur son téléphone une chute sans la signer, puis le groupe vote pour la plus drôle. Une salle se joue gratuitement et sans compte ; les formules payantes ajoutent seulement une salle d'entraînement et des extras.",
+      "es": "Un juego de escribir chistes: aparece una carta en la pantalla compartida, cada uno escribe en su teléfono una frase graciosa sin firmar y el grupo vota la más divertida. La sala es gratis y sin registro; los planes de pago solo añaden una sala de práctica y extras."
+    },
+    "tested": null
+  },
+  {
+    "id": "lobble",
+    "name": "Lobble",
+    "url": "https://lobble.net/",
+    "keyword": "lobble",
+    "types": ["collection", "drawing", "bluff"],
+    "languages": ["en"],
+    "audience": ["friends"],
+    "players": { "min": 2, "max": 12 },
+    "duration": { "min": 10, "max": 15 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "Fourteen short party games about your friends (Same Brain, Know Me?, Most Likely To, Draw & Guess, Bluff Me…). Open a room, send one link and play on your own phones. Free with a few ads, never during a round.",
+      "fr": "Quatorze petits jeux de soirée sur vos amis (Same Brain, Know Me?, Most Likely To, Draw & Guess, Bluff Me…). On ouvre un salon, on envoie un lien et chacun joue sur son téléphone. Gratuit, avec quelques publicités, jamais pendant une manche.",
+      "es": "Catorce juegos cortos de fiesta sobre tus amigos (Same Brain, Know Me?, Most Likely To, Draw & Guess, Bluff Me…). Se abre una sala, se envía un enlace y cada uno juega en su teléfono. Gratis, con algunos anuncios, nunca durante una ronda."
+    },
+    "tested": null
+  },
+  {
+    "id": "itollechub",
+    "name": "ItollecHub",
+    "url": "https://itollechub.com/",
+    "keyword": "itollechub",
+    "types": ["collection", "bluff", "drawing", "quiz"],
+    "languages": ["fr", "en", "es", "de", "it", "pt"],
+    "audience": ["friends"],
+    "players": { "min": 2, "max": 40 },
+    "duration": { "min": 10, "max": 30 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "About twenty short games in one room, each player on their own phone or computer: Undercover, drawing, a blind test, Petit Bac, flag and logo quizzes, Wikipedia races. The host picks the game, the number of rounds and the timer.",
+      "fr": "Une vingtaine de petits jeux dans une même salle, chacun sur son téléphone ou son ordinateur : Undercover, dessin, blind test, petit bac, quiz de drapeaux ou de logos, courses sur Wikipédia. L'hôte choisit le jeu, le nombre de manches et le temps.",
+      "es": "Una veintena de juegos cortos en una misma sala, cada uno en su teléfono o su ordenador: Undercover, dibujo, un blind test, el juego de las categorías, quiz de banderas o de logotipos y carreras por Wikipedia. El anfitrión elige el juego, el número de rondas y el tiempo."
+    },
+    "tested": null
+  },
+  {
+    "id": "wikirace-online",
+    "name": "WikiRace Online",
+    "url": "https://wikiraceonline.com/",
+    "keyword": "wikirace online",
+    "types": ["quiz"],
+    "languages": ["en", "es"],
+    "audience": ["friends", "coworkers", "family"],
+    "players": { "min": 2, "max": 20 },
+    "duration": { "min": 5, "max": 20 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "Race from one Wikipedia article to another using only the links in the text; the first to arrive wins, and fewer clicks break a tie. The host picks the route, and everyone sees the others' click counts as they go.",
+      "fr": "Une course d'un article de Wikipédia à un autre en ne cliquant que sur les liens du texte ; le premier arrivé gagne, et le nombre de clics départage les égalités. L'hôte choisit le parcours, et chacun voit les clics des autres en direct.",
+      "es": "Una carrera de un artículo de Wikipedia a otro usando solo los enlaces del texto; gana el primero en llegar y, en caso de empate, el que hizo menos clics. El anfitrión elige el recorrido y todos ven en directo los clics de los demás."
+    },
+    "tested": null
   }
 ]
