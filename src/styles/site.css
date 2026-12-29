@@ -376,10 +376,6 @@ h1.need { font-size: clamp(1.9rem, 5.2vw, 3rem); line-height: 1.08; letter-spaci
 .alike { margin-top: 2rem; }
 .alike h2 { margin: 0 0 .8rem; font-family: var(--head); font-weight: 750; font-size: 1.4rem; }
 
-.perks { display: grid; grid-template-columns: repeat(4, 1fr); gap: .8rem; margin-top: 1.6rem; padding: 1rem 1.2rem; background: var(--green-tint); border-radius: 16px; }
-.perks li { display: flex; align-items: center; gap: .65rem; font-family: var(--head); font-weight: 650; font-size: .9rem; line-height: 1.25; }
-.perks .icon { width: 1.7rem; height: 1.7rem; color: var(--green-ink); }
-
 footer { padding-top: 1.4rem; padding-bottom: 2.5rem; font-size: .82rem; color: var(--soft); }
 footer p { max-width: 44rem; margin: 0 0 .4rem; }
 footer a { color: inherit; text-underline-offset: .18em; }
@@ -436,7 +432,6 @@ footer a:hover { color: var(--green-ink); }
   .play { margin-left: auto; }
   .search { order: 3; flex: 1 1 100%; }
   .search input { width: 100%; }
-  .perks { grid-template-columns: 1fr 1fr; }
   .sheet { grid-template-columns: 1fr; gap: 1rem; }
   .facts { grid-template-columns: 1fr 1fr; }
   .facts div:nth-child(3) { grid-column: 1 / -1; }

@@ -31,7 +31,6 @@ const heroPool = ranked.filter((g) => covers.has(g.id) && !iconCovers.has(g.id) 
 const metaTitle = page ? `${page.h1} — WhatDoWePlay` : t.metaTitle;
 const metaDesc = page ? `${page.lead} ${t.pageDesc(visible.length)}` : t.metaDesc;
 const durations = [10, 20, 30];
-const perkIcons = ['shield', 'check', 'monitor', 'users'];
 ---
 <Base locale={locale} title={metaTitle} desc={metaDesc} paths={perLocale((l) => pathOf(l, landing))}>
   <section class="hero">
@@ -165,10 +164,6 @@ const perkIcons = ['shield', 'check', 'monitor', 'users'];
       {likePages.filter((l) => l !== landing).map((l) => <li><a href={base + pathOf(locale, l)}>{l[locale].label}</a></li>)}
     </ul>
   </nav>
-
-  <ul class="perks">
-    {t.perks.map((p, i) => <li><Icon name={perkIcons[i]} />{p}</li>)}
-  </ul>
 
   <script src="../scripts/filters.js"></script>
   <script src="../scripts/stack.js"></script>

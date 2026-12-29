@@ -41,7 +41,6 @@ export const strings = {
     popularRowLead: 'Safe bets for a group, among the most visited game sites in the world.',
     latestAdded: (d: string) => `Latest addition · ${d}`,
     showNewest: 'Show the newest first',
-    perks: ['Links checked every day', 'No sign-up (most of them)', 'Computer and phone', 'Family, friends or work'],
     title: 'What do we play?',
     metaTitle: 'Online games to play with friends, family or your team — WhatDoWePlay',
     metaDesc:
@@ -128,7 +127,6 @@ export const strings = {
     popularRowLead: 'Des valeurs sûres pour jouer en groupe, parmi les sites de jeux les plus visités au monde.',
     latestAdded: (d: string) => `Dernier ajout · ${d}`,
     showNewest: 'Afficher les plus récents en premier',
-    perks: ['Liens vérifiés chaque jour', 'Sans inscription (la plupart)', 'Ordinateur et mobile', 'Famille, amis ou entreprise'],
     title: 'On joue à quoi ?',
     metaTitle: 'Jeux en ligne entre amis, en famille ou en équipe — WhatDoWePlay',
     metaDesc:
@@ -214,7 +212,6 @@ export const strings = {
     popularRowLead: 'Apuestas seguras para jugar en grupo, entre los sitios de juegos más visitados del mundo.',
     latestAdded: (d: string) => `Último añadido · ${d}`,
     showNewest: 'Mostrar primero los más recientes',
-    perks: ['Enlaces comprobados cada día', 'Sin registro (la mayoría)', 'PC y teléfono', 'Familia, amigos o trabajo'],
     title: '¿A qué jugamos?',
     metaTitle: 'Juegos online para jugar con amigos, en familia o en equipo — WhatDoWePlay',
     metaDesc:
