@@ -2125,5 +2125,41 @@
       "es": "Catorce juegos cortos de fiesta sobre tus amigos (Same Brain, Know Me?, Most Likely To, Draw & Guess, Bluff Me…). Se abre una sala, se envía un enlace y cada uno juega en su teléfono. Gratis, con algunos anuncios, nunca durante una ronda."
     },
     "tested": null
+  },
+  {
+    "id": "itollechub",
+    "name": "ItollecHub",
+    "url": "https://itollechub.com/",
+    "keyword": "itollechub",
+    "types": ["collection", "bluff", "drawing", "quiz"],
+    "languages": ["fr", "en", "es", "de", "it", "pt"],
+    "audience": ["friends"],
+    "players": { "min": 2, "max": 40 },
+    "duration": { "min": 10, "max": 30 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "About twenty short games in one room, each player on their own phone or computer: Undercover, drawing, a blind test, Petit Bac, flag and logo quizzes, Wikipedia races. The host picks the game, the number of rounds and the timer.",
+      "fr": "Une vingtaine de petits jeux dans une même salle, chacun sur son téléphone ou son ordinateur : Undercover, dessin, blind test, petit bac, quiz de drapeaux ou de logos, courses sur Wikipédia. L'hôte choisit le jeu, le nombre de manches et le temps.",
+      "es": "Una veintena de juegos cortos en una misma sala, cada uno en su teléfono o su ordenador: Undercover, dibujo, un blind test, el juego de las categorías, quiz de banderas o de logotipos y carreras por Wikipedia. El anfitrión elige el juego, el número de rondas y el tiempo."
+    },
+    "tested": null
+  },
+  {
+    "id": "wikirace-online",
+    "name": "WikiRace Online",
+    "url": "https://wikiraceonline.com/",
+    "keyword": "wikirace online",
+    "types": ["quiz"],
+    "languages": ["en", "es"],
+    "audience": ["friends", "coworkers", "family"],
+    "players": { "min": 2, "max": 20 },
+    "duration": { "min": 5, "max": 20 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "Race from one Wikipedia article to another using only the links in the text; the first to arrive wins, and fewer clicks break a tie. The host picks the route, and everyone sees the others' click counts as they go.",
+      "fr": "Une course d'un article de Wikipédia à un autre en ne cliquant que sur les liens du texte ; le premier arrivé gagne, et le nombre de clics départage les égalités. L'hôte choisit le parcours, et chacun voit les clics des autres en direct.",
+      "es": "Una carrera de un artículo de Wikipedia a otro usando solo los enlaces del texto; gana el primero en llegar y, en caso de empate, el que hizo menos clics. El anfitrión elige el recorrido y todos ven en directo los clics de los demás."
+    },
+    "tested": null
   }
 ]
