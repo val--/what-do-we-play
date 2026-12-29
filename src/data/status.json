@@ -823,5 +823,13 @@
     "lastOk": "2026-12-29",
     "lastResult": "HTTP 200",
     "added": "2026-12-29"
+  },
+  "who-said-that": {
+    "state": "online",
+    "fails": 0,
+    "lastChecked": "2026-12-29",
+    "lastOk": "2026-12-29",
+    "lastResult": "HTTP 200",
+    "added": "2026-12-29"
   }
 }
