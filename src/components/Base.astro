@@ -17,7 +17,8 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const canonical = new URL(base + paths[locale], Astro.site);
 const fallback = new URL(base + paths.en, Astro.site);
 // Share image, drawn by scripts/og/make.mjs.
-const ogImage = new URL(`${base}/og-${locale}.png`, Astro.site);
+// ?v=2: dark image since 2026-12-29; a new address makes Facebook and others fetch it again.
+const ogImage = new URL(`${base}/og-${locale}.png?v=2`, Astro.site);
 ---
 <!doctype html>
 <html lang={t.htmlLang}>

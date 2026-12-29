@@ -88,7 +88,7 @@ A game's page can show screenshots taken by the owner while playing. `screenshot
 
 ## Search engines and link previews
 
-`/sitemap.xml` and `/robots.txt` are generated at build time ([src/pages](src/pages)). The image shown when the site is shared (`public/og-en.png`, `public/og-fr.png`) is drawn from [scripts/og/card.html](scripts/og/card.html): after editing it, run `node scripts/og/make.mjs` (needs Chrome or Edge) and commit the two images.
+`/sitemap.xml` and `/robots.txt` are generated at build time ([src/pages](src/pages)). The image shown when the site is shared (`public/og-en.png`, `og-fr.png`, `og-es.png`) is drawn in the dark theme from [scripts/og/card.html](scripts/og/card.html) (`?theme=light` gives the light one): after editing it, run `node scripts/og/make.mjs` (needs Chrome or Edge), commit the three images and raise the `?v=` number in [src/components/Base.astro](src/components/Base.astro) so social networks fetch the new image.
 
 ## Pages by need
 

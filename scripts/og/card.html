@@ -29,6 +29,14 @@ p { margin-top: 30px; font-size: 31px; line-height: 1.35; color: #4a5573; }
 .c2 { top: 190px; left: 100px; transform: rotate(3deg); }
 .c3 { top: 328px; left: 50px; transform: rotate(-2deg); }
 .c4 { top: 466px; left: 110px; transform: rotate(4deg); }
+/* Dark theme, the site's default; ?theme=light draws the light one. */
+body.dark { background: #0e1424; color: #eef2fa; }
+body.dark .brand { color: #7fe3ab; }
+body.dark p { color: #a3adc2; }
+body.dark .pills span { background: #123a27; color: #7fe3ab; }
+body.dark .card { background: #1b2540; border: 2px solid #2f3b5c; box-shadow: 0 14px 34px rgba(0, 0, 0, .5); }
+body.dark .lines i { background: #2a3450; }
+body.dark .lines i:first-child { background: #eef2fa; opacity: .85; }
 </style>
 </head>
 <body>
@@ -46,11 +54,13 @@ p { margin-top: 30px; font-size: 31px; line-height: 1.35; color: #4a5573; }
 </div>
 <script>
 const text = {
-  en: { a: 'What do we ', mark: 'play', end: '?', lead: 'Browser games to play together, with family, friends or your team.', pills: ['Free', 'No sign-up', 'Nothing to install'] },
-  es: { a: '¿A qué ', mark: 'jugamos', end: '?', lead: 'Juegos de navegador para jugar en grupo, con la familia, los amigos o tu equipo.', pills: ['Gratis', 'Sin registro', 'Sin instalar nada'] },
+  en: { a: 'What do we ', mark: 'play', end: '?', lead: 'Browser games to play together, with family, friends or coworkers.', pills: ['Free', 'No sign-up', 'Nothing to install'] },
+  es: { a: '¿A qué ', mark: 'jugamos', end: '?', lead: 'Juegos de navegador para jugar en grupo, en familia, con amigos o con compañeros de trabajo.', pills: ['Gratis', 'Sin registro', 'Sin instalar nada'] },
   fr: { a: 'On ', mark: 'joue', end: ' à quoi ?', lead: 'Des jeux à plusieurs dans le navigateur, en famille, entre amis ou entre collègues.', pills: ['Gratuit', 'Sans compte', 'Rien à installer'] },
 };
-const t = text[new URLSearchParams(location.search).get('lang')] || text.en;
+const q = new URLSearchParams(location.search);
+const t = text[q.get('lang')] || text.en;
+if (q.get('theme') !== 'light') document.body.classList.add('dark');
 const h = document.getElementById('title');
 h.append(t.a);
 const m = document.createElement('span'); m.className = 'mark'; m.textContent = t.mark; h.append(m, t.end);
