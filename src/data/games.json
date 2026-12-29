@@ -146,6 +146,7 @@
       "fr": "Chacun répond sur son téléphone aux douze mêmes questions farfelues, puis le groupe vote pour la meilleure réponse. Une série de paquets de questions est gratuite ; les paquets supplémentaires et les questions personnalisées demandent un pass payant, acheté une seule fois par l'hôte.",
       "es": "Cada uno responde en su teléfono a las mismas doce preguntas absurdas y el grupo vota por la mejor respuesta. Hay una serie de paquetes de preguntas gratis; los paquetes adicionales y las preguntas propias requieren un pase de pago, que el anfitrión compra una sola vez."
     },
+    "inspiredBy": ["Quiplash"],
     "tested": null
   },
 
@@ -845,6 +846,7 @@
       "fr": "Une quarantaine de jeux de plateau et de cartes (Azul, Yahtzee, façon Uno, Dame de pique, petits chevaux...) : on choisit un nom de salon, on le partage, et chacun joue sur son appareil. Gratuit, avec un peu de publicité.",
       "es": "Unos cuarenta juegos de mesa y de cartas (Azul, Yahtzee, al estilo Uno, Corazones, parchís...): se elige un nombre de sala, se comparte, y cada uno juega en su dispositivo. Gratis, con algo de publicidad."
     },
+    "inspiredBy": ["Uno"],
     "tested": null
   },  {
     "id": "trickster-cards",
@@ -1121,7 +1123,7 @@
       "fr": "Dessin à deviner avec salons privés, un mode par équipes et un mode téléphone arabe. Gratuit avec publicités ; des pass payants accueillent de plus grands groupes.",
       "es": "Dibujar y adivinar con salas privadas, un modo por equipos y un modo de teléfono descompuesto. Gratis con publicidad; hay pases de pago para grupos más grandes."
     },
-    "inspiredBy": ["Pictionary"],
+    "inspiredBy": ["Pictionary", "Telestrations"],
     "tested": null
   },
   {
@@ -1215,6 +1217,7 @@
       "fr": "Une collection de jeux en temps réel dans des salons partagés : billard, mini-golf, puzzle coopératif, sudoku, un jeu de cartes façon Uno, petits chevaux et d'autres. Gratuit avec publicités ; on crée un salon et on partage son lien. Le nombre de joueurs dépend du jeu.",
       "es": "Una colección de juegos en tiempo real en salas compartidas: billar, minigolf, rompecabezas cooperativo, sudoku, un juego de cartas al estilo Uno, parchís y más. Gratis con publicidad; se crea una sala y se comparte su enlace. El número de jugadores depende del juego."
     },
+    "inspiredBy": ["Uno"],
     "tested": null
   },
   {
@@ -1888,6 +1891,7 @@
       "fr": "Tout le monde dessine la même phrase en même temps et jette des taches d'encre sur les autres pour gâcher leurs dessins. Puis chacun vote pour son préféré. Autres modes : téléphone dessiné, Deux moitiés, Copieur et dessin libre. On rejoint avec un lien ou un code de salon.",
       "es": "Todos dibujan la misma frase a la vez y lanzan manchas de tinta a los demás para estropear sus dibujos. Después, cada uno vota por su favorito. Otros modos: teléfono dibujado, Dos mitades, Copión y dibujo libre. Se entra con un enlace o un código de sala."
     },
+    "inspiredBy": ["Telestrations"],
     "tested": null
   },
   {

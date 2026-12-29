@@ -116,6 +116,16 @@ export const landings: Landing[] = [
       lead: "Juegos fáciles de explicar que se juegan durante una videollamada, para empezar una reunión o animar a un equipo a distancia." },
   },
   {
+    // No filter: the panel only has the opposite box (no shared screen).
+    key: 'party', match: (g) => g.sharedScreen && g.audience.includes('friends'),
+    en: { slug: 'party-games', label: 'Party games', h1: 'Party games to play on one screen with your phones',
+      lead: "One screen everyone can see, a TV or a laptop, and each player on their own phone: games for a party, a birthday or New Year's Eve." },
+    fr: { slug: 'jeux-de-soiree', label: 'Jeux de soirée', h1: 'Jeux de soirée sur un écran, avec vos téléphones',
+      lead: 'Un écran que tout le monde voit, télé ou ordinateur, et chacun joue sur son téléphone : des jeux pour une soirée entre amis, un anniversaire ou le nouvel an.' },
+    es: { slug: 'juegos-para-fiestas', label: 'Fiestas', h1: 'Juegos para fiestas en una pantalla, con sus teléfonos',
+      lead: 'Una pantalla que todos ven, un televisor o un PC, y cada uno juega desde su teléfono: juegos para una fiesta con amigos, un cumpleaños o Año Nuevo.' },
+  },
+  {
     key: 'large', match: (g) => g.players.max >= 10,
     en: { slug: 'games-for-large-groups', label: 'Large groups', h1: 'Online games for large groups, 10 players and more',
       lead: 'Games that take ten players or more in the same round.' },

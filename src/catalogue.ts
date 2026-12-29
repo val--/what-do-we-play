@@ -122,16 +122,18 @@ export const formatDate = (locale: Locale, iso?: string | null, month: 'long' | 
 export const gamePath = (locale: Locale, id: string) => `${SITES[locale].prefix}/${SITES[locale].games}/${id}/`;
 
 // Similar games, by one rule for the whole catalogue: at least one kind in common, then
-// 3 points per shared kind, 1 per shared audience, 1 if some group size suits both.
-// Equal scores keep the catalogue's order. Games that are offline are left out, and so are
-// games for adults only, unless the game itself is one.
+// 6 points per shared inspiration (inspiredBy), 3 per shared kind, minus 1 per kind the other
+// game has and this one lacks (so big collections don't crowd out close matches), 1 per shared
+// audience, 1 if some group size suits both. Equal scores keep the catalogue's order. Games that
+// are offline are left out, and so are games for adults only, unless the game itself is one.
 export function similar(game: Entry, count = 6) {
   const shared = (a: string[], b: string[]) => a.filter((x) => b.includes(x)).length;
   return entries
     .filter((g) => g.id !== game.id && !g.offline && (!adultsOnly(g) || adultsOnly(game)) && shared(g.types, game.types) > 0)
     .map((g, i) => ({
       g, i,
-      score: 3 * shared(g.types, game.types) + shared(g.audience, game.audience)
+      score: 6 * shared(inspiredBy(g), inspiredBy(game)) + 3 * shared(g.types, game.types)
+        - g.types.filter((x) => !game.types.includes(x)).length + shared(g.audience, game.audience)
         + Number(g.players.min <= game.players.max && game.players.min <= g.players.max),
     }))
     .sort((a, b) => b.score - a.score || a.i - b.i)
