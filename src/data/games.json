@@ -1973,9 +1973,9 @@
     "mobile": true,
     "sharedScreen": false,
     "desc": {
-      "en": "One player secretly picks three of nine cards, such as their midnight snacks, and everyone else guesses them at the same time on their own phone. The picks are revealed to the whole room, with one point per match. Each player takes a turn as the star, then the final scores appear. The host creates a live room and friends join with a QR code or an invite link.",
-      "fr": "Un joueur choisit en secret trois cartes sur neuf, par exemple ses grignotages de minuit, et les autres les devinent en même temps sur leur téléphone. Les choix sont révélés à tout le salon, avec un point par carte trouvée. Chacun passe une fois au centre, puis les scores s'affichent. L'hôte crée un salon et les autres le rejoignent avec un code QR ou un lien.",
-      "es": "Un jugador elige en secreto tres de nueve cartas, por ejemplo lo que comería a medianoche, y los demás las adivinan a la vez en su propio móvil. Las elecciones se revelan a toda la sala, con un punto por acierto. Cada jugador tiene un turno como protagonista y luego aparecen las puntuaciones. El anfitrión crea una sala y los demás entran con un código QR o un enlace."
+      "en": "One player secretly picks three of nine cards, such as their midnight snacks, and everyone else guesses them on their own phone. Each match scores a point, and everyone takes a turn in the spotlight.",
+      "fr": "Un joueur choisit en secret trois cartes sur neuf, par exemple ses grignotages de minuit, et les autres les devinent sur leur téléphone. Chaque bonne réponse rapporte un point, et chacun passe à son tour sur la sellette.",
+      "es": "Un jugador elige en secreto tres de nueve cartas, por ejemplo sus antojos de medianoche, y los demás las adivinan en su teléfono. Cada acierto da un punto, y todos pasan por turnos a ser el protagonista."
     },
     "tested": null
   },
@@ -2009,9 +2009,9 @@
     "mobile": true,
     "sharedScreen": false,
     "desc": {
-      "en": "The host creates a room and shares a code or a link, and up to eight friends join from their own phone or computer. Everyone gets the same question, such as a medical job, and types a secret answer. An answer already taken is refused, and the rarer a valid answer, the deeper your drill goes. There are nine modes, from duels to teams, with questions in English, Spanish or a mix of both.",
-      "fr": "L'hôte crée un salon et partage un code ou un lien, et jusqu'à huit amis le rejoignent depuis leur téléphone ou leur ordinateur. Tout le monde reçoit la même question, par exemple un métier de la santé, et tape une réponse secrète. Une réponse déjà prise est refusée, et plus une réponse valable est rare, plus votre foreuse descend. Il y a neuf modes, du duel aux équipes, avec des questions en anglais, en espagnol ou un mélange des deux.",
-      "es": "El anfitrión crea una sala y comparte un código o un enlace, y hasta ocho amigos entran desde su móvil u ordenador. Todos reciben la misma pregunta, por ejemplo una profesión sanitaria, y escriben una respuesta secreta. Una respuesta ya cogida no vale, y cuanto más rara sea una respuesta válida, más hondo baja tu taladro. Hay nueve modos, del duelo a los equipos, con preguntas en inglés, en español o mezcladas."
+      "en": "Everyone gets the same question, such as a medical job, and secretly types an answer. Answers already taken are refused, and the rarer your valid answer, the deeper your drill goes. Nine modes, in English, Spanish or both.",
+      "fr": "Tout le monde reçoit la même question, par exemple un métier de la santé, et tape une réponse en secret. Une réponse déjà prise est refusée, et plus la vôtre est rare, plus votre foreuse descend. Neuf modes, en anglais, en espagnol ou les deux.",
+      "es": "Todos reciben la misma pregunta, por ejemplo una profesión sanitaria, y escriben una respuesta en secreto. Una respuesta ya usada no vale, y cuanto más rara sea la tuya, más hondo baja tu taladro. Nueve modos, en inglés, en español o mezclados."
     },
     "inspiredBy": [
       "Pointless"
@@ -2045,9 +2045,9 @@
     "mobile": true,
     "sharedScreen": false,
     "desc": {
-      "en": "Pick one of three free cars, then create a private party and share its link so your friends join you in Mirai Bay, a 3D city. The host opens a race lobby and starts once everyone is ready. You can race on a circuit, score points in a 90-second drift event, take corners together in a tandem session or line up for a drag race. The other cars are ghosts, so nobody can push you off the road.",
-      "fr": "On choisit une des trois voitures gratuites, puis on crée une partie privée et on partage son lien pour que ses amis rejoignent Mirai Bay, une ville en 3D. L'hôte ouvre un salon de course et lance le départ quand tout le monde est prêt. On peut faire une course sur circuit, marquer des points en drift pendant 90 secondes, enchaîner les virages ensemble en tandem ou faire une course d'accélération. Les autres voitures sont des fantômes : personne ne peut vous pousser hors de la route.",
-      "es": "Se elige uno de los tres coches gratis, luego se crea una partida privada y se comparte su enlace para que los amigos entren en Mirai Bay, una ciudad en 3D. El anfitrión abre una sala de carrera y da la salida cuando todos están listos. Se puede correr en un circuito, sumar puntos derrapando durante 90 segundos, tomar las curvas juntos en tándem o hacer una carrera de aceleración. Los demás coches son fantasmas, así que nadie puede sacarte de la carretera."
+      "en": "Race your friends through a 3D city: circuit races, drift battles, tandem runs and drag races. Pick a free car, create a private party and share the link. Other cars are ghosts, so nobody can push you off the road.",
+      "fr": "Des courses de voitures entre amis dans une ville en 3D : circuit, drift, tandem ou accélération. On choisit une voiture gratuite, on crée une partie privée et on partage le lien. Les autres voitures sont des fantômes : personne ne peut vous sortir de la route.",
+      "es": "Carreras de autos entre amigos en una ciudad en 3D: circuito, derrape, tándem o aceleración. Se elige un auto gratis, se crea una partida privada y se comparte el enlace. Los demás autos son fantasmas, así que nadie puede sacarte de la carretera."
     },
     "tested": null
   },
@@ -2080,9 +2080,9 @@
     "mobile": true,
     "sharedScreen": true,
     "desc": {
-      "en": "The host opens a room on a shared screen, and friends join by scanning a QR code or typing the room code on their phones. In Most Likely, everyone votes for the friend who best fits a question, such as who would negotiate with a parking meter, and matching the room scores points. The other two games ask you to guess who wrote a secret answer, or to predict a friend's pick. A robot host reveals the results and keeps score over 12 rounds.",
-      "fr": "L'hôte ouvre un salon sur un écran partagé, et les amis le rejoignent en scannant un QR code ou en tapant le code sur leur téléphone. Dans Most Likely, chacun vote pour l'ami qui correspond le mieux à une question, par exemple qui négocierait avec un parcmètre, et voter comme la majorité rapporte des points. Les deux autres jeux demandent de deviner qui a écrit une réponse secrète, ou de prédire le choix d'un ami. Un animateur robot révèle les résultats et compte les points sur 12 manches.",
-      "es": "El anfitrión abre una sala en una pantalla compartida, y los amigos entran escaneando un código QR o escribiendo el código en su móvil. En Most Likely, todos votan por el amigo que mejor encaja con una pregunta, por ejemplo quién negociaría con un parquímetro, y coincidir con la mayoría da puntos. Los otros dos juegos consisten en adivinar quién escribió una respuesta secreta o predecir la elección de un amigo. Un presentador robot revela los resultados y lleva la cuenta durante 12 rondas."
+      "en": "Everyone votes on their phone for the friend who best fits a question, such as who would negotiate with a parking meter. Match the room's pick to score. Two more games: guess who wrote a secret answer, or predict a friend's pick, on a shared screen with a robot host.",
+      "fr": "Chacun vote sur son téléphone pour l'ami qui colle le mieux à la question, par exemple qui négocierait avec un parcmètre. Voter comme la majorité rapporte des points. Deux autres jeux : deviner qui a écrit une réponse ou prédire le choix d'un ami, sur un écran partagé avec un animateur robot.",
+      "es": "Cada uno vota en su teléfono por el amigo que mejor encaja con la pregunta, por ejemplo quién negociaría con un parquímetro. Coincidir con la mayoría da puntos. Dos juegos más: adivinar quién escribió una respuesta o predecir la elección de un amigo, en una pantalla compartida con un presentador robot."
     },
     "tested": null
   }
