@@ -26,18 +26,22 @@ Add an entry to [src/data/games.json](src/data/games.json):
 | --- | --- |
 | `id` | unique identifier, used as the key in `status.json` and as the thumbnail file name |
 | `keyword` | a word the link checker must find on the page (usually the game's name) |
-| `types` | `drawing`, `quiz`, `words`, `bluff`, `board`, `geography`, `music`, `humor`, `arcade`, `collection` |
+| `types` | `drawing`, `quiz`, `words`, `bluff`, `board`, `geography`, `music`, `humor`, `arcade`, `collection`, `drinking` (adults only: marked 18+, kept off the pages by need) |
 | `languages` | `en`, `fr`, `es`, `de`, `it`, `pt` |
 | `audience` | `kids`, `family`, `friends`, `coworkers` |
 | `players`, `duration` | minimum and maximum (duration in minutes) |
 | `free`, `noAccount`, `mobile`, `sharedScreen` | practical criteria |
-| `desc` | one or two sentences in every language of the site (`en`, `fr`, `es`) |
+| `desc` | two or three short sentences, starting with what you do in the game, in every language of the site (`en`, `fr`, `es`) |
 | `inspiredBy`, `official` | optional: the published games this one is an online version of (`["Wavelength"]`), and `true` when it is the publisher's own version |
 | `tested` | date of the last hands-on test (`null` until someone has actually played) |
 
 The top of the list ("Our pick") is [src/data/picks.json](src/data/picks.json): game ids, in order. The other games follow automatically, with their kinds mixed.
 
 Filter labels and all site text live in [src/i18n.ts](src/i18n.ts).
+
+## Popular games
+
+A game gets the "Popular" badge when its own site is among the 50,000 most visited sites in the world (`CLASSIC_RANK` in [src/catalogue.ts](src/catalogue.ts)), according to the [Tranco list](https://tranco-list.eu), a public ranking built for research. The ranks are kept in [src/data/popularity.json](src/data/popularity.json) and refreshed on the 2nd of every month by the Popularity workflow, which runs [scripts/popularity.mjs](scripts/popularity.mjs). A rank only counts when the game's link opens the home page of the ranked site, so a game on a page or subdomain of a bigger site (classic.minecraft.net) does not borrow its visits. The "Most popular" sort uses the same ranks.
 
 ## Thumbnails
 
@@ -100,6 +104,7 @@ each other under "More ideas" and are listed in the sitemap.
 The same file also builds one "games like …" page per published game that games of the catalogue are inspired by (`inspiredBy` in `games.json`): `/games-like-monopoly/`, `/fr/jeux-comme-monopoly/`, `/es/juegos-como-monopoly/`. Nothing to declare: filling `inspiredBy` on a game is enough.
 
 The "About" page (what the site is, contact, legal notice) has its text in `src/about.ts`, one block per language.
+The "Suggest a game" page has its text in `src/suggest.ts`. Its form posts to Formspree (`FORM_ACTION` in that file), which forwards each answer by email; `src/scripts/suggest.js` sends it without leaving the page.
 
 ## A page per game
 

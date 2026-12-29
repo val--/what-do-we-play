@@ -11,9 +11,9 @@
     "duration": { "min": 10, "max": 20 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
     "desc": {
-      "en": "One player picks a word and draws it; the others type their guesses in the chat, and quick answers score more points. Everyone draws in turn. In a private room, you choose the language of the words, the drawing time and the number of rounds, and you can add your own words. There are also public rooms, with strangers.",
-      "fr": "Un joueur choisit un mot et le dessine ; les autres proposent leurs réponses dans le chat, et les plus rapides marquent plus de points. Chacun dessine à son tour. Dans un salon privé, on règle la langue des mots, le temps de dessin et le nombre de manches, et on peut ajouter ses propres mots. Il existe aussi des salons publics, avec des inconnus.",
-      "es": "Un jugador elige una palabra y la dibuja; los demás escriben sus respuestas en el chat, y las más rápidas dan más puntos. Todos dibujan por turnos. En una sala privada se eligen el idioma de las palabras, el tiempo de dibujo y el número de rondas, y se pueden añadir palabras propias. También hay salas públicas, con desconocidos."
+      "en": "One player draws a word and the others race to guess it in the chat; quick answers score more. In a private room you pick the language, the drawing time and your own words.",
+      "fr": "Un joueur dessine un mot, les autres le devinent dans le chat, et les plus rapides marquent plus de points. En salon privé, on choisit la langue, le temps de dessin et ses propres mots.",
+      "es": "Un jugador dibuja una palabra y los demás intentan adivinarla en el chat; los más rápidos suman más puntos. En una sala privada se eligen el idioma, el tiempo de dibujo y palabras propias."
     },
     "inspiredBy": ["Pictionary"],
     "tested": null
@@ -30,9 +30,9 @@
     "duration": { "min": 10, "max": 20 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
     "desc": {
-      "en": "The telephone game, played with drawings. Everyone writes a sentence; the next player draws it, another describes the drawing, and so on. At the end, you all look at what each sentence has become. Fifteen modes, from frame-by-frame animation to drawing without seeing your own lines.",
-      "fr": "Le jeu du téléphone sans fil, en dessins. Chacun écrit une phrase ; le joueur suivant la dessine, un autre décrit le dessin, et ainsi de suite. À la fin, on regarde ensemble ce que chaque phrase est devenue. Quinze modes de jeu, de l'animation image par image au dessin sans voir ses propres traits.",
-      "es": "El teléfono descompuesto, con dibujos. Cada uno escribe una frase; el siguiente jugador la dibuja, otro describe el dibujo, y así sucesivamente. Al final, todos ven en qué se ha convertido cada frase. Quince modos de juego, desde la animación fotograma a fotograma hasta dibujar sin ver los propios trazos."
+      "en": "The telephone game with drawings: one player writes a sentence, the next draws it, the next describes the drawing. At the end, everyone sees what the sentence became. Fifteen modes, including animation.",
+      "fr": "Le téléphone arabe en dessins : l'un écrit une phrase, le suivant la dessine, le suivant décrit le dessin. À la fin, on découvre ce que la phrase est devenue. Quinze modes, dont l'animation image par image.",
+      "es": "El teléfono descompuesto con dibujos: uno escribe una frase, el siguiente la dibuja y el otro describe el dibujo. Al final, todos ven en qué se convirtió la frase. Quince modos, incluida la animación."
     },
     "inspiredBy": ["Telestrations"],
     "tested": null
@@ -146,6 +146,7 @@
       "fr": "Chacun répond sur son téléphone aux douze mêmes questions farfelues, puis le groupe vote pour la meilleure réponse. Une série de paquets de questions est gratuite ; les paquets supplémentaires et les questions personnalisées demandent un pass payant, acheté une seule fois par l'hôte.",
       "es": "Cada uno responde en su teléfono a las mismas doce preguntas absurdas y el grupo vota por la mejor respuesta. Hay una serie de paquetes de preguntas gratis; los paquetes adicionales y las preguntas propias requieren un pase de pago, que el anfitrión compra una sola vez."
     },
+    "inspiredBy": ["Quiplash"],
     "tested": null
   },
 
@@ -845,6 +846,7 @@
       "fr": "Une quarantaine de jeux de plateau et de cartes (Azul, Yahtzee, façon Uno, Dame de pique, petits chevaux...) : on choisit un nom de salon, on le partage, et chacun joue sur son appareil. Gratuit, avec un peu de publicité.",
       "es": "Unos cuarenta juegos de mesa y de cartas (Azul, Yahtzee, al estilo Uno, Corazones, parchís...): se elige un nombre de sala, se comparte, y cada uno juega en su dispositivo. Gratis, con algo de publicidad."
     },
+    "inspiredBy": ["Uno"],
     "tested": null
   },  {
     "id": "trickster-cards",
@@ -1042,9 +1044,9 @@
     "duration": { "min": 10, "max": 30 },
     "free": false, "noAccount": true, "mobile": true, "sharedScreen": true,
     "desc": {
-      "en": "A game console in the browser: one big screen shows the game, and each player's phone becomes the controller. Racing, sports and party games, no sign-up. The free version is limited to two players with waiting breaks; more players and the full catalogue need the AirConsole Hero subscription, which one person in the group is enough to hold.",
-      "fr": "Une console de jeu dans le navigateur : un grand écran affiche le jeu et le téléphone de chacun sert de manette. Courses, sport et jeux de soirée, sans inscription. La version gratuite est limitée à deux joueurs, avec des pauses d'attente ; au-delà, et pour tout le catalogue, il faut l'abonnement AirConsole Hero, qu'une seule personne du groupe suffit à détenir.",
-      "es": "Una consola de juegos en el navegador: una pantalla grande muestra el juego y el teléfono de cada uno sirve de mando. Carreras, deportes y juegos de fiesta, sin registro. La versión gratuita está limitada a dos jugadores, con pausas de espera; para más jugadores y para todo el catálogo hace falta la suscripción AirConsole Hero, y basta con que la tenga una persona del grupo."
+      "en": "Racing, sports and party games on one big screen, with each phone as a controller. The free version takes two players with breaks; the Hero subscription, held by one person, unlocks more players and games.",
+      "fr": "Des jeux de course, de sport et de soirée sur un grand écran, chaque téléphone servant de manette. La version gratuite se limite à deux joueurs avec des pauses ; l'abonnement Hero, pris par une seule personne, débloque le reste.",
+      "es": "Juegos de carreras, deportes y fiesta en una pantalla grande, con cada teléfono como mando. La versión gratis admite dos jugadores con pausas; la suscripción Hero, de una sola persona, desbloquea más jugadores y juegos."
     },
     "tested": null
   },
@@ -1121,7 +1123,7 @@
       "fr": "Dessin à deviner avec salons privés, un mode par équipes et un mode téléphone arabe. Gratuit avec publicités ; des pass payants accueillent de plus grands groupes.",
       "es": "Dibujar y adivinar con salas privadas, un modo por equipos y un modo de teléfono descompuesto. Gratis con publicidad; hay pases de pago para grupos más grandes."
     },
-    "inspiredBy": ["Pictionary"],
+    "inspiredBy": ["Pictionary", "Telestrations"],
     "tested": null
   },
   {
@@ -1215,6 +1217,7 @@
       "fr": "Une collection de jeux en temps réel dans des salons partagés : billard, mini-golf, puzzle coopératif, sudoku, un jeu de cartes façon Uno, petits chevaux et d'autres. Gratuit avec publicités ; on crée un salon et on partage son lien. Le nombre de joueurs dépend du jeu.",
       "es": "Una colección de juegos en tiempo real en salas compartidas: billar, minigolf, rompecabezas cooperativo, sudoku, un juego de cartas al estilo Uno, parchís y más. Gratis con publicidad; se crea una sala y se comparte su enlace. El número de jugadores depende del juego."
     },
+    "inspiredBy": ["Uno"],
     "tested": null
   },
   {
@@ -1469,9 +1472,9 @@
     "duration": { "min": 10, "max": 30 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
     "desc": {
-      "en": "A tower defence duel: each player lays the road the enemies will follow and places towers to protect their castle; the last castle standing wins. Private rooms by link or code, one against one, in teams or free-for-all, plus a co-op mode. Free, with optional purchases.",
-      "fr": "Un duel de défense de tours : chacun trace la route que suivront les ennemis et pose des tours pour protéger son château ; le dernier château debout gagne. Salons privés par lien ou par code, en un contre un, en équipes ou chacun pour soi, et un mode coopératif. Gratuit, avec achats facultatifs.",
-      "es": "Un duelo de defensa de torres: cada jugador traza el camino que seguirán los enemigos y coloca torres para proteger su castillo; gana el último castillo en pie. Salas privadas por enlace o código, uno contra uno, por equipos o todos contra todos, y un modo cooperativo. Gratis, con compras opcionales."
+      "en": "A tower defence duel: lay the road the enemies will follow and place towers to protect your castle. Play one against one, in teams or together against the waves. Free, with optional purchases.",
+      "fr": "Un duel de tower defense : on trace la route que suivront les ennemis et on place des tours pour protéger son château. En face à face, par équipes ou ensemble contre les vagues. Gratuit, avec des achats facultatifs.",
+      "es": "Un duelo de tower defense: se traza el camino que seguirán los enemigos y se colocan torres para proteger el castillo. Uno contra uno, por equipos o juntos contra las oleadas. Gratis, con compras opcionales."
     },
     "tested": null
   },
@@ -1487,9 +1490,9 @@
     "duration": { "min": 5, "max": 15 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
     "desc": {
-      "en": "A word duel: each turn shows a few letters and you have seconds to type a word that contains them, then pick who it hits. The rarer the word, the bigger the damage; power cards add a bit of strategy. Rooms by invite link, bots can fill empty seats. Free, no ads, nothing to buy.",
-      "fr": "Un duel de mots en anglais : à chaque tour, quelques lettres s'affichent et on a quelques secondes pour taper un mot qui les contient, puis on choisit qui il frappe. Plus le mot est rare, plus il fait mal ; des cartes de pouvoir ajoutent un peu de stratégie. Salons par lien d'invitation, des robots peuvent compléter. Gratuit, sans publicité, rien à acheter.",
-      "es": "Un duelo de palabras en inglés: en cada turno aparecen unas letras y hay unos segundos para escribir una palabra que las contenga y elegir a quién golpea. Cuanto más rara la palabra, más daño hace; las cartas de poder añaden algo de estrategia. Salas por enlace de invitación, con bots para completar. Gratis, sin publicidad y sin nada que comprar."
+      "en": "A word duel: you get a few letters and seconds to type a word that contains them, then choose who it hits. Rarer words deal more damage. Free, no ads; bots fill empty seats.",
+      "fr": "Un duel de mots : quelques lettres s'affichent, on a quelques secondes pour taper un mot qui les contient, puis on choisit qui il frappe. Plus le mot est rare, plus il fait mal. Gratuit, sans pub ; des robots complètent la table.",
+      "es": "Un duelo de palabras: aparecen unas letras y hay segundos para escribir una palabra que las contenga y elegir a quién golpea. Cuanto más rara la palabra, más daño. Gratis, sin anuncios; los bots completan la mesa."
     },
     "tested": null
   },
@@ -1505,9 +1508,9 @@
     "duration": { "min": 5, "max": 20 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
     "desc": {
-      "en": "A music blind test: a clip plays and everyone types the artist and title, with bonus points for speed. Private games by link, code or QR code, with 46 playlists or your own imported from Spotify or Deezer. Free, no sign-up; an optional paid plan adds extras.",
-      "fr": "Un blind test musical : un extrait passe et chacun tape l'artiste et le titre, avec des points en plus pour les plus rapides. Partie privée par lien, code ou QR code, avec 46 playlists ou la sienne importée de Spotify ou Deezer. Gratuit et sans inscription ; une offre payante facultative ajoute des bonus.",
-      "es": "Un juego de adivinar canciones: suena un fragmento y cada uno escribe el artista y el título, con puntos extra por rapidez. Partidas privadas por enlace, código o QR, con 46 listas o la tuya importada de Spotify o Deezer. Gratis y sin registro; un plan de pago opcional añade extras."
+      "en": "A clip plays and everyone types the artist and title, with bonus points for speed. Pick one of 46 playlists or import your own from Spotify or Deezer. Free, no sign-up.",
+      "fr": "Un extrait passe et chacun tape l'artiste et le titre, avec un bonus pour les plus rapides. On choisit parmi 46 playlists ou on importe la sienne depuis Spotify ou Deezer. Gratuit, sans inscription.",
+      "es": "Suena un fragmento y cada uno escribe el artista y el título, con puntos extra por rapidez. Hay 46 listas o se importa una propia de Spotify o Deezer. Gratis, sin registro."
     },
     "tested": null
   },
@@ -1541,9 +1544,9 @@
     "duration": { "min": 25, "max": 50 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
     "desc": {
-      "en": "Japanese riichi mahjong at a four-seat table. The host opens a private room and shares a code or link; bots fill the empty seats. A short game takes about 25 minutes, a full one about 50. Free, no account needed; ads and an optional subscription for extras.",
-      "fr": "Le mahjong japonais (riichi) autour d'une table de quatre. L'hôte ouvre une salle privée et partage un code ou un lien ; des robots prennent les places vides. Une partie courte dure environ 25 minutes, une complète environ 50. Gratuit et sans compte ; de la publicité et un abonnement facultatif pour des extras.",
-      "es": "Mahjong japonés (riichi) en una mesa de cuatro. El anfitrión abre una sala privada y comparte un código o un enlace; los bots ocupan los asientos libres. Una partida corta dura unos 25 minutos, una completa unos 50. Gratis y sin cuenta; con publicidad y una suscripción opcional para extras."
+      "en": "Japanese riichi mahjong at a four-seat table, with bots in the empty seats. A short game takes about 25 minutes. Free, no account; ads and an optional subscription.",
+      "fr": "Le mahjong japonais (riichi) à quatre, avec des robots aux places vides. Une partie courte dure environ 25 minutes. Gratuit, sans compte ; de la publicité et un abonnement facultatif.",
+      "es": "Mahjong japonés (riichi) en una mesa de cuatro, con bots en los asientos libres. Una partida corta dura unos 25 minutos. Gratis, sin cuenta; con anuncios y una suscripción opcional."
     },
     "tested": null
   },
@@ -1559,9 +1562,9 @@
     "duration": { "min": 5, "max": 15 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
     "desc": {
-      "en": "Logic puzzles in the style of an IQ test: everyone gets the same picture puzzle at the same time and picks the missing piece, with extra points for speed. The host creates a private room, sets the rounds, timer and difficulty, and shares a link. The puzzles are pictures, so they need almost no English. Free, no account.",
-      "fr": "Des énigmes de logique façon test de QI : tout le monde reçoit la même énigme en images au même moment et choisit la pièce manquante, avec des points en plus pour la rapidité. L'hôte crée un salon privé, règle le nombre de manches, le temps et la difficulté, puis partage un lien. Le site est en anglais, mais les énigmes sont des dessins, avec presque rien à lire. Gratuit et sans compte.",
-      "es": "Acertijos de lógica al estilo de un test de CI: todos reciben el mismo acertijo en imágenes a la vez y eligen la pieza que falta, con puntos extra por rapidez. El anfitrión crea una sala privada, ajusta las rondas, el tiempo y la dificultad, y comparte un enlace. El sitio está en inglés, pero los acertijos son dibujos y casi no hace falta leer. Gratis y sin cuenta."
+      "en": "Picture puzzles in the style of an IQ test: everyone gets the same puzzle and picks the missing piece, with extra points for speed. Almost no English needed. Free, no account.",
+      "fr": "Des énigmes en images façon test de QI : tout le monde reçoit la même et choisit la pièce manquante, avec un bonus pour la vitesse. Presque pas besoin de lire l'anglais. Gratuit, sans compte.",
+      "es": "Acertijos con imágenes al estilo de un test de CI: todos reciben el mismo y eligen la pieza que falta, con puntos extra por rapidez. Casi no hace falta inglés. Gratis, sin cuenta."
     },
     "tested": null
   },
@@ -1577,9 +1580,9 @@
     "duration": { "min": 10, "max": 20 },
     "free": false, "noAccount": true, "mobile": true, "sharedScreen": false,
     "desc": {
-      "en": "Two players draw the same word at the same time on their phones, the others guess, then everyone votes for their favourite drawing. A computer or TV can show the game to the whole room, or each player follows it in their own browser. The first three games are free with no account (up to 10 players), a free account adds six more, then a 72-hour pass is paid.",
-      "fr": "Deux joueurs dessinent le même mot en même temps sur leur téléphone, les autres devinent, puis tout le monde vote pour son dessin préféré. Un ordinateur ou une télé peut montrer la partie à toute la pièce, ou chacun la suit dans son propre navigateur. Les trois premières parties sont gratuites et sans compte (jusqu'à 10 joueurs), un compte gratuit en ajoute six, puis un pass de 72 heures est payant.",
-      "es": "Dos jugadores dibujan la misma palabra a la vez en su móvil, los demás adivinan y luego todos votan su dibujo favorito. Un ordenador o una tele puede mostrar la partida a toda la sala, o cada uno la sigue en su propio navegador. Las tres primeras partidas son gratis y sin cuenta (hasta 10 jugadores), una cuenta gratuita añade seis más y después hay que pagar un pase de 72 horas."
+      "en": "Two players draw the same word at once on their phones, the others guess, then everyone votes for the best drawing. Three games are free without an account, six more with one, then a 72-hour pass is paid.",
+      "fr": "Deux joueurs dessinent le même mot en même temps sur leur téléphone, les autres devinent, puis tout le monde vote pour le meilleur dessin. Trois parties gratuites sans compte, six de plus avec un compte, puis un pass de 72 heures payant.",
+      "es": "Dos jugadores dibujan la misma palabra a la vez en su teléfono, los demás adivinan y luego todos votan el mejor dibujo. Tres partidas gratis sin cuenta, seis más con cuenta y después un pase de 72 horas de pago."
     },
     "tested": null
   },
@@ -1595,9 +1598,9 @@
     "duration": { "min": 3, "max": 8 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
     "desc": {
-      "en": "Guess the movie from its images: everyone looks through stills from the same film and has five tries to name it. The host opens a private room, picks a list (animation, science fiction, the 1990s, Christmas films…) and shares a code or link. Horror films are in separate, labelled lists.",
-      "fr": "Devinez le film à partir de ses images : tout le monde parcourt des scènes du même film et a cinq essais pour trouver le titre. L'hôte ouvre un salon privé, choisit une liste (animation, science-fiction, années 1990, films de Noël…) et partage un code ou un lien. Les films d'horreur sont dans des listes à part, signalées.",
-      "es": "Adivina la película por sus imágenes: todos recorren escenas de la misma película y tienen cinco intentos para dar con el título. El anfitrión abre una sala privada, elige una lista (animación, ciencia ficción, años 90, películas de Navidad…) y comparte un código o un enlace. Las películas de terror están en listas aparte, señaladas."
+      "en": "Name the film from its stills: everyone looks at images from the same movie and has five tries. Lists include animation, the 1990s and Christmas films; horror has its own labelled lists.",
+      "fr": "Retrouvez le film à partir de ses images : tout le monde voit les mêmes et a cinq essais. Listes au choix, dont l'animation, les années 1990 et les films de Noël ; l'horreur a ses propres listes signalées.",
+      "es": "Adivina la película por sus fotogramas: todos ven las mismas imágenes y tienen cinco intentos. Hay listas de animación, de los años 90 o de Navidad; el terror va en listas aparte y señaladas."
     },
     "tested": null
   },
@@ -1613,9 +1616,9 @@
     "duration": { "min": 5, "max": 10 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
     "desc": {
-      "en": "Seventeen short games on one site. In several of them you unmask an imposter, through questions, words or a shared drawing; others are about words, geography or penguins pushing each other off the ice. Create a private lobby and share the link or code. The maximum number of players depends on the game, from 8 to 24.",
-      "fr": "Dix-sept petits jeux en anglais sur un même site. Dans plusieurs, il faut démasquer un imposteur, avec des questions, des mots ou un dessin commun ; d'autres parlent de mots, de géographie ou de pingouins qui se poussent hors de la glace. On crée un salon privé et on partage le lien ou le code. Le nombre maximum de joueurs dépend du jeu, de 8 à 24.",
-      "es": "Diecisiete juegos cortos en inglés en un mismo sitio. En varios hay que desenmascarar a un impostor, con preguntas, palabras o un dibujo común; otros van de palabras, de geografía o de pingüinos que se empujan fuera del hielo. Se crea una sala privada y se comparte el enlace o el código. El máximo de jugadores depende del juego, de 8 a 24."
+      "en": "Seventeen short games on one site, many about unmasking an imposter through questions, words or a shared drawing. Others are about words, geography or penguins pushing each other off the ice.",
+      "fr": "Dix-sept petits jeux sur un même site, dont beaucoup consistent à démasquer un imposteur par des questions, des mots ou un dessin commun. D'autres parlent de mots, de géographie ou de pingouins qui se poussent hors de la banquise.",
+      "es": "Diecisiete juegos cortos en un mismo sitio, muchos para desenmascarar a un impostor con preguntas, palabras o un dibujo compartido. Otros van de palabras, de geografía o de pingüinos que se empujan fuera del hielo."
     },
     "tested": null
   },
@@ -1632,17 +1635,17 @@
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
     "inspiredBy": ["Krillion"],
     "desc": {
-      "en": "A live race where a category appears and everyone types as many answers as they can in 30 seconds. Each accepted answer moves your krill forward, and rare ones move it further. Free with ads; create a private race, choose the number of prompts and the time, and share its six-digit code.",
-      "fr": "Une course en direct : une catégorie s'affiche et chacun tape le plus de réponses possible, en anglais, en 30 secondes. Chaque réponse acceptée fait avancer votre krill, et les plus rares le mènent plus loin. Gratuit avec publicités ; on crée une course privée, on choisit le nombre de questions et le temps, et on partage son code à six chiffres.",
-      "es": "Una carrera en directo: aparece una categoría y cada uno escribe, en inglés, todas las respuestas que pueda en 30 segundos. Cada respuesta aceptada hace avanzar a tu kril, y las poco comunes lo llevan más lejos. Gratis con publicidad; se crea una carrera privada, se elige el número de preguntas y el tiempo, y se comparte su código de seis cifras."
+      "en": "A category appears and everyone types as many answers as they can in 30 seconds. Each answer moves your krill forward, and rare ones move it further. Free with ads.",
+      "fr": "Une catégorie s'affiche et chacun tape un maximum de réponses en 30 secondes. Chaque réponse fait avancer votre krill, et les réponses rares le font avancer plus loin. Gratuit, avec de la publicité.",
+      "es": "Aparece una categoría y cada uno escribe todas las respuestas que pueda en 30 segundos. Cada respuesta hace avanzar a tu kril, y las raras lo llevan más lejos. Gratis, con anuncios."
     },
     "tested": null
   },
   {
     "id": "party-quiz",
-    "name": "Party Quiz",
-    "url": "https://www.partyquiz.fun/",
-    "keyword": "party quiz",
+    "name": "Q the Party",
+    "url": "https://qthe.party/",
+    "keyword": "q the party",
     "types": ["quiz"],
     "languages": ["en", "fr", "es", "de", "it", "pt"],
     "audience": ["family", "friends", "coworkers"],
@@ -1650,9 +1653,9 @@
     "duration": { "min": 15, "max": 25 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
     "desc": {
-      "en": "About sixty ready-made quizzes of 15 to 30 questions: general knowledge, music, movies, science, sports… The host picks one and opens a room; the others join with a code, a link or a QR code. Questions also appear on each player's phone, so it works remotely. The site has a few party games too, such as Undercover and charades.",
-      "fr": "Une soixantaine de quiz prêts à jouer, de 15 à 30 questions : culture générale, musique, cinéma, sciences, sport… L'hôte en choisit un et ouvre un salon ; les autres le rejoignent avec un code, un lien ou un QR code. Les questions s'affichent aussi sur le téléphone de chacun, ce qui permet de jouer à distance. Le site propose également quelques jeux de soirée, comme Undercover ou un jeu de mimes.",
-      "es": "Unos sesenta cuestionarios listos para jugar, de 15 a 30 preguntas: cultura general, música, cine, ciencia, deporte… El anfitrión elige uno y abre una sala; los demás entran con un código, un enlace o un código QR. Las preguntas aparecen también en el teléfono de cada jugador, así que se puede jugar a distancia. El sitio ofrece además algunos juegos de fiesta, como Undercover o uno de mímica."
+      "en": "About sixty ready-made quizzes on general knowledge, music, film, science or sport. Questions also show on each phone, so it works remotely. The site has eight party games too, such as Undercover.",
+      "fr": "Une soixantaine de quiz prêts à jouer : culture générale, musique, cinéma, sciences, sport. Les questions s'affichent aussi sur chaque téléphone, donc on peut jouer à distance. Le site propose aussi huit jeux de soirée, comme Undercover.",
+      "es": "Unos sesenta cuestionarios listos: cultura general, música, cine, ciencia o deporte. Las preguntas aparecen también en cada teléfono, así que se puede jugar a distancia. El sitio tiene además ocho juegos de fiesta, como Undercover."
     },
     "tested": null
   },
@@ -1668,9 +1671,9 @@
     "duration": { "min": 5, "max": 30 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
     "desc": {
-      "en": "Four classics to play online by sending a link: Hearts for up to four, and Connect Four, backgammon or checkers for two. In Hearts, the computer takes the empty seats. There is no chat, and you can enlarge the cards or raise the contrast. The other games on the site, such as solitaire and sudoku, are for one player.",
-      "fr": "Quatre classiques à jouer en ligne en envoyant un lien : la dame de pique jusqu'à quatre, et le Puissance 4, le backgammon ou les dames à deux. À la dame de pique, l'ordinateur prend les places vides. Il n'y a pas de discussion écrite, et on peut agrandir les cartes ou renforcer le contraste. Les autres jeux du site, comme le solitaire ou le sudoku, se jouent seul.",
-      "es": "Cuatro clásicos para jugar en línea enviando un enlace: Corazones para hasta cuatro, y Conecta 4, backgammon o damas para dos. En Corazones, el programa ocupa los lugares vacíos. No hay chat, y se pueden agrandar las cartas o aumentar el contraste. Los demás juegos del sitio, como el solitario o el sudoku, son para una sola persona."
+      "en": "Four classics to play by sending a link: Hearts for up to four, with the computer in empty seats, and Connect Four, backgammon or checkers for two. Cards can be enlarged and the contrast raised.",
+      "fr": "Quatre classiques à jouer en envoyant un lien : la dame de pique jusqu'à quatre, avec l'ordinateur aux places vides, et le puissance 4, le backgammon ou les dames à deux. On peut agrandir les cartes et renforcer le contraste.",
+      "es": "Cuatro clásicos para jugar enviando un enlace: Corazones hasta cuatro, con la computadora en los asientos libres, y Conecta 4, backgammon o damas para dos. Las cartas se pueden agrandar y subir el contraste."
     },
     "tested": null
   },
@@ -1686,9 +1689,9 @@
     "duration": { "min": 3, "max": 10 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
     "desc": {
-      "en": "A space shooter in the spirit of Asteroids: you steer a small ship between the rocks, pick up power-ups and shoot at the other pilots. To stay among yourselves, choose “Play with friends” and share the link; the “Play now” button leads to a public room. You set the length of the rounds, the weapons and the number of bots.",
-      "fr": "Un jeu de tir spatial dans l'esprit d'Asteroids : on pilote un petit vaisseau entre les rochers, on ramasse des bonus et on tire sur les autres pilotes. Pour rester entre vous, choisissez « Jouer entre amis » et partagez le lien ; le bouton « Jouer » mène à une salle publique. On règle la durée des manches, les armes et le nombre de robots.",
-      "es": "Un juego de disparos espacial al estilo de Asteroids: se pilota una pequeña nave entre las rocas, se recogen mejoras y se dispara a los demás pilotos. Para estar solo con amigos, hay que crear una sala privada y compartir el enlace; el botón principal de jugar lleva a una sala pública. Se ajustan la duración de las rondas, las armas y el número de bots."
+      "en": "A space shooter in the spirit of Asteroids: steer a small ship between the rocks, grab power-ups and shoot the other pilots. Choose “Play with friends” to get a private link.",
+      "fr": "Un jeu de tir spatial dans l'esprit d'Asteroids : on pilote un petit vaisseau entre les rochers, on ramasse des bonus et on tire sur les autres pilotes. Choisissez « Play with friends » pour avoir un lien privé.",
+      "es": "Un juego de disparos espacial al estilo de Asteroids: pilotas una navecita entre las rocas, recoges mejoras y disparas a los demás pilotos. Elige «Play with friends» para tener un enlace privado."
     },
     "tested": null
   },
@@ -1704,9 +1707,386 @@
     "duration": { "min": 5, "max": 15 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
     "desc": {
-      "en": "A top-down cartoon brawler: you run around the map, pick up swords, crossbows or blasters and knock out the other players. The host creates a private room and shares its code or link; bots fill the empty seats. Several modes, including free for all, capture the flag and waves of monsters to survive together. Online play is for ages 13 and up.",
-      "fr": "Un jeu de combat en vue de dessus, au dessin très cartoon : on court sur la carte, on ramasse épées, arbalètes ou pistolets et on met les autres joueurs K.-O. L'hôte crée une salle privée et partage son code ou son lien ; des robots prennent les places libres. Plusieurs modes, dont le chacun pour soi, la capture du drapeau et des vagues de monstres à repousser ensemble. Le jeu en ligne est réservé aux 13 ans et plus.",
-      "es": "Un juego de peleas con vista desde arriba y dibujo de caricatura: se recorre el mapa, se recogen espadas, ballestas o pistolas y se deja fuera de combate a los demás jugadores. El anfitrión crea una sala privada y comparte su código o su enlace; los bots ocupan los lugares libres. Tiene varios modos, como todos contra todos, capturar la bandera y oleadas de monstruos que se enfrentan en equipo. El juego en línea es para mayores de 13 años."
+      "en": "A cartoon brawler seen from above: grab swords, crossbows or blasters and knock out the other players. Modes include capture the flag and surviving monster waves together. Online play is for ages 13 and up.",
+      "fr": "Une bagarre cartoon vue de dessus : on ramasse épées, arbalètes ou pistolets et on met les autres K.-O. Plusieurs modes, dont la capture de drapeau et la survie à plusieurs contre des vagues de monstres. Jeu en ligne à partir de 13 ans.",
+      "es": "Una pelea de dibujos animados vista desde arriba: recoge espadas, ballestas o pistolas y noquea a los demás. Hay modos como captura la bandera o sobrevivir juntos a oleadas de monstruos. Juego en línea a partir de 13 años."
+    },
+    "tested": null
+  },
+  {
+    "id": "jinxed",
+    "name": "Jinxed",
+    "url": "https://jinxed.party/",
+    "keyword": "jinxed",
+    "types": ["words", "quiz"],
+    "languages": ["en"],
+    "audience": ["family", "friends", "coworkers"],
+    "players": { "min": 2, "max": 20 },
+    "duration": { "min": 5, "max": 15 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "A category appears, such as animals that lay eggs, and everyone types as many answers as they can in 30 seconds. Rare answers score more, but two players with the same one split its points. Free.",
+      "fr": "Une catégorie s'affiche, par exemple les animaux qui pondent des œufs, et chacun tape un maximum de réponses en 30 secondes. Les réponses rares rapportent plus, mais deux joueurs qui donnent la même se partagent les points. Gratuit.",
+      "es": "Aparece una categoría, por ejemplo animales que ponen huevos, y cada uno escribe todas las respuestas que pueda en 30 segundos. Las raras valen más, pero si dos dan la misma, se reparten los puntos. Gratis."
+    },
+    "tested": null
+  },
+  {
+    "id": "tappyhour",
+    "name": "TappyHour",
+    "url": "https://tappyhour.xyz/",
+    "keyword": "tappyhour",
+    "types": ["drinking", "collection"],
+    "languages": ["en"],
+    "audience": ["friends"],
+    "players": { "min": 2, "max": 12 },
+    "duration": { "min": 10, "max": 45 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "A drinking game for adults around one table, each on their own phone. Rounds come from 22 short games: reflexes, memory, Most Likely To, fake facts. Sips can be swapped for water or kept as points.",
+      "fr": "Un jeu à boire pour adultes autour d'une même table, chacun sur son téléphone. Les manches viennent de 22 petits jeux : réflexes, mémoire, « qui serait le plus capable de… », fausses anecdotes. Les gorgées peuvent devenir de l'eau ou de simples points.",
+      "es": "Un juego para beber para adultos en la misma mesa, cada uno con su teléfono. Las rondas salen de 22 juegos cortos: reflejos, memoria, «quién es más probable que…», datos falsos. Los tragos pueden ser de agua o solo puntos."
+    },
+    "tested": null
+  },
+  {
+    "id": "puzzlepit",
+    "name": "PuzzlePit",
+    "url": "https://puzzlepit.games/",
+    "keyword": "puzzlepit",
+    "types": ["collection", "quiz", "geography"],
+    "languages": ["en", "fr", "es", "de", "it", "pt"],
+    "audience": ["family", "friends", "coworkers"],
+    "players": { "min": 2, "max": 12 },
+    "duration": { "min": 15, "max": 25 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "Sixteen party minigames in one room: drawing, trivia, music, maps, films and bluffing. A match picks four of them and adds up the points. For ages 13 and up.",
+      "fr": "Seize mini-jeux de soirée dans un même salon : dessin, quiz, musique, cartes, cinéma et bluff. Une partie en enchaîne quatre et additionne les points. À partir de 13 ans.",
+      "es": "Dieciséis minijuegos de fiesta en una misma sala: dibujo, preguntas, música, mapas, cine y engaño. Una partida encadena cuatro y suma los puntos. A partir de 13 años."
+    },
+    "tested": null
+  },
+  {
+    "id": "party-mix",
+    "name": "Party Mix",
+    "url": "https://drawtheplot.com/party/mix",
+    "keyword": "party mix",
+    "types": ["collection", "quiz", "geography"],
+    "languages": ["en"],
+    "audience": ["family", "friends", "coworkers"],
+    "players": { "min": 2, "max": 8 },
+    "duration": { "min": 10, "max": 20 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "Eight short guessing games in a row: sort a list, guess a price, name a song, pin a country on a map and more. Everyone plays on their own phone or computer, and the room keeps the score.",
+      "fr": "Huit petits jeux de devinettes à la suite : classer une liste, deviner un prix, reconnaître une chanson, placer un pays sur la carte… Chacun joue sur son téléphone ou son ordinateur, et le salon compte les points.",
+      "es": "Ocho juegos cortos de adivinar seguidos: ordenar una lista, adivinar un precio, reconocer una canción, ubicar un país en el mapa… Cada uno juega en su teléfono o PC, y la sala lleva la puntuación."
+    },
+    "tested": null
+  },
+  {
+    "id": "rocket-fight",
+    "name": "Rocket Fight",
+    "url": "https://dropyard.party/games/rocket-fight",
+    "keyword": "rocket fight",
+    "types": ["arcade"],
+    "languages": ["en"],
+    "audience": ["family", "friends", "coworkers"],
+    "players": { "min": 2, "max": 8 },
+    "duration": { "min": 3, "max": 10 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "A cartoon 3D arena shooter where everyone carries a rocket launcher, with the jumpy feel of Quake III. Launch pads throw you into the air. To play together, choose “Invite friends” in the menu and send the link.",
+      "fr": "Un jeu de tir 3D cartoon où tout le monde a un lance-roquettes, avec les sauts nerveux de Quake III. Des tremplins vous projettent en l'air. Pour jouer ensemble, choisissez « Invite friends » dans le menu et envoyez le lien.",
+      "es": "Un juego de disparos 3D de dibujos animados donde todos llevan un lanzacohetes, con los saltos de Quake III. Las plataformas te lanzan por el aire. Para jugar juntos, elige «Invite friends» en el menú y envía el enlace."
+    },
+    "tested": null
+  },
+  {
+    "id": "chiby",
+    "name": "Chiby.io",
+    "url": "https://chiby.io/",
+    "keyword": "chiby",
+    "types": ["collection", "drawing", "quiz", "words", "bluff"],
+    "languages": ["en", "fr", "es", "de", "it", "pt"],
+    "audience": ["family", "friends", "coworkers"],
+    "players": { "min": 2, "max": 20 },
+    "duration": { "min": 5, "max": 15 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "Six party games in one room: guess a flag or a picture, draw and guess, find words before the bomb goes off, unmask the impostor and more. Rooms are private by default. For ages 13 and up.",
+      "fr": "Six jeux de soirée dans un même salon : deviner un drapeau ou une image, dessiner et deviner, trouver des mots avant que la bombe explose, démasquer l'imposteur… Les salons sont privés par défaut. À partir de 13 ans.",
+      "es": "Seis juegos de fiesta en una misma sala: adivinar una bandera o una imagen, dibujar y adivinar, encontrar palabras antes de que estalle la bomba, desenmascarar al impostor… Las salas son privadas por defecto. A partir de 13 años."
+    },
+    "tested": null
+  },
+  {
+    "id": "pass-and-play-games",
+    "name": "Pass and Play Games",
+    "url": "https://passandplaygames.com/online",
+    "keyword": "pass and play",
+    "types": ["collection", "board", "bluff", "drawing", "words"],
+    "languages": ["en", "es"],
+    "audience": ["family", "friends", "coworkers"],
+    "players": { "min": 2, "max": 12 },
+    "duration": { "min": 5, "max": 30 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "Nearly fifty board, party and card games on one site: chess, ludo, backgammon, Imposter, Mafia, Draw and Guess, Hearts and more. Everyone plays on their own device. Free, with ads.",
+      "fr": "Près de cinquante jeux de plateau, de soirée et de cartes sur un même site : échecs, petits chevaux, backgammon, Imposteur, Mafia, dessin à deviner, dame de pique… Chacun joue sur son appareil. Gratuit, avec de la publicité.",
+      "es": "Casi cincuenta juegos de mesa, de fiesta y de cartas en un mismo sitio: ajedrez, parchís, backgammon, Impostor, Mafia, dibujar y adivinar, Corazones… Cada uno juega en su dispositivo. Gratis, con anuncios."
+    },
+    "tested": null
+  },
+  {
+    "id": "world-clash",
+    "name": "World Clash",
+    "url": "https://playworldclash.com/duo",
+    "keyword": "world clash",
+    "types": ["arcade"],
+    "languages": ["en", "fr", "es", "de", "it", "pt"],
+    "audience": ["family", "friends", "coworkers"],
+    "players": { "min": 2, "max": 2 },
+    "duration": { "min": 2, "max": 5 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "A sword duel for two, where each player is a country's flag: jump, dash, parry and strike. The first to win two rounds takes the duel. On a phone, the controls are on-screen buttons.",
+      "fr": "Un duel à l'épée à deux, où chaque joueur est le drapeau d'un pays : sauter, foncer, parer, frapper. Le premier à gagner deux manches remporte le duel. Sur téléphone, les commandes sont des boutons à l'écran.",
+      "es": "Un duelo de espadas para dos, donde cada jugador es la bandera de un país: saltar, embestir, parar y golpear. Gana quien se lleve dos rondas. En el teléfono, los controles son botones en pantalla."
+    },
+    "tested": null
+  },
+  {
+    "id": "ucreastories",
+    "name": "UcréaStories",
+    "url": "https://ucreastories.com/",
+    "keyword": "ucréastories",
+    "types": ["quiz", "humor"],
+    "languages": ["fr", "en"],
+    "audience": ["family", "friends"],
+    "players": { "min": 2, "max": 8 },
+    "duration": { "min": 30, "max": 45 },
+    "free": false, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "An illustrated story read together like a comic. Ten times along the way, everyone predicts what happens next, and the author comments each choice with a joke. One story is free; then €4.99 for 28 days, paid by the host.",
+      "fr": "Une histoire illustrée à lire ensemble, comme une BD. Dix fois au fil du récit, chacun prédit la suite, et l'auteur commente chaque choix avec humour. Une histoire est gratuite ; ensuite 4,99 € pour 28 jours, payés par l'hôte.",
+      "es": "Una historia ilustrada para leer juntos, como un cómic. Diez veces a lo largo del relato, cada uno predice lo que pasa, y el autor comenta cada elección con humor. Una historia es gratis; después 4,99 € por 28 días, que paga el anfitrión."
+    },
+    "tested": null
+  },
+  {
+    "id": "scrawl-party",
+    "name": "Scrawl Party",
+    "url": "https://rofu.io/scrawl-party/",
+    "keyword": "scrawl party",
+    "types": ["drawing"],
+    "languages": ["en", "fr", "es", "de", "it", "pt"],
+    "audience": ["family", "friends", "coworkers"],
+    "players": { "min": 2, "max": 16 },
+    "duration": { "min": 5, "max": 15 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "Everyone draws the same phrase at the same time and throws ink blots at the others to mess up their drawings. Then everyone votes for a favourite. Other modes: drawing telephone, Two halves, Copycat and free drawing. Join with a link or a room code.",
+      "fr": "Tout le monde dessine la même phrase en même temps et jette des taches d'encre sur les autres pour gâcher leurs dessins. Puis chacun vote pour son préféré. Autres modes : téléphone dessiné, Deux moitiés, Copieur et dessin libre. On rejoint avec un lien ou un code de salon.",
+      "es": "Todos dibujan la misma frase a la vez y lanzan manchas de tinta a los demás para estropear sus dibujos. Después, cada uno vota por su favorito. Otros modos: teléfono dibujado, Dos mitades, Copión y dibujo libre. Se entra con un enlace o un código de sala."
+    },
+    "inspiredBy": ["Telestrations"],
+    "tested": null
+  },
+  {
+    "id": "klybop",
+    "name": "KLYBOP",
+    "url": "https://party.klyraven.com/",
+    "keyword": "klybop",
+    "types": ["collection", "quiz", "bluff", "drawing"],
+    "languages": ["en", "es", "pt"],
+    "audience": ["family", "friends", "coworkers"],
+    "players": { "min": 2, "max": 12 },
+    "duration": { "min": 10, "max": 30 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "Short party games in rounds: quiz, never have I ever, draw and guess, and a secret agent who has to bluff. Some rounds are for players in the same room. Most games are free; premium packs are paid.",
+      "fr": "De petits jeux de soirée en manches : quiz, « je n'ai jamais », dessin à deviner et un agent secret qui doit bluffer. Certaines manches se jouent dans la même pièce. La plupart des jeux sont gratuits ; des packs premium sont payants.",
+      "es": "Juegos de fiesta cortos por rondas: preguntas, «yo nunca», dibujar y adivinar, y un agente secreto que tiene que engañar. Algunas rondas son para jugar en la misma habitación. Casi todo es gratis; hay paquetes premium de pago."
+    },
+    "tested": null
+  },
+  {
+    "id": "toot-together",
+    "name": "Toot Together",
+    "url": "https://toottogether.fun/",
+    "keyword": "toot together",
+    "types": ["arcade"],
+    "languages": ["en"],
+    "audience": ["family", "friends", "coworkers"],
+    "players": { "min": 2, "max": 16 },
+    "duration": { "min": 5, "max": 20 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "Up to four hippos share one raft and push it down a river by farting. Everyone has to agree on where to go, or the raft spins. Create a room and send the link or code; there is also a race mode with several rafts. On a phone, hold it sideways.",
+      "fr": "Jusqu'à quatre hippopotames partagent un radeau et le font avancer sur une rivière en pétant. Il faut se mettre d'accord sur la direction, sinon le radeau tourne en rond. On crée un salon et on envoie le lien ou le code ; il y a aussi un mode course à plusieurs radeaux. Sur téléphone, on le tient à l'horizontale.",
+      "es": "Hasta cuatro hipopótamos comparten una balsa y la hacen avanzar por un río tirándose pedos. Hay que ponerse de acuerdo en la dirección o la balsa da vueltas. Se crea una sala y se envía el enlace o el código; también hay un modo carrera con varias balsas. En el teléfono, se sostiene en horizontal."
+    },
+    "tested": null
+  },
+  {
+    "id": "untatu",
+    "name": "Untatu",
+    "url": "https://untatu.com/",
+    "keyword": "untatu",
+    "types": ["collection", "words", "bluff", "drawing"],
+    "languages": ["en", "es", "pt"],
+    "audience": ["friends", "coworkers"],
+    "players": { "min": 2, "max": 16 },
+    "duration": { "min": 10, "max": 30 },
+    "free": true, "noAccount": false, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "Fifteen party games on your phones: find the impostor, charades, who am I, drawing telephone, categories with one letter and more. The free plan has some games and 8 players; a paid plan unlocks the rest. Ages 18 and up.",
+      "fr": "Quinze jeux de soirée sur vos téléphones : trouver l'imposteur, mimes, « qui suis-je », téléphone dessiné, le petit bac et d'autres. L'offre gratuite donne une partie des jeux et 8 joueurs ; l'offre payante débloque le reste. Réservé aux 18 ans et plus.",
+      "es": "Quince juegos de fiesta en sus teléfonos: encontrar al impostor, mímica, ¿quién soy?, teléfono dibujado, categorías con una letra y más. El plan gratis incluye parte de los juegos y 8 jugadores; el de pago desbloquea el resto. Para mayores de 18 años."
+    },
+    "inspiredBy": ["Scattergories", "Telestrations", "Codenames", "Wavelength", "Fibbage", "Quiplash", "Set"],
+    "tested": null
+  },
+  {
+    "id": "pick-and-guess",
+    "name": "Pick & Guess",
+    "url": "https://pickandguess.com/who-knows-me-best-game",
+    "keyword": "pickandguess",
+    "types": [
+      "humor"
+    ],
+    "languages": [
+      "en"
+    ],
+    "audience": [
+      "family",
+      "friends"
+    ],
+    "players": {
+      "min": 3,
+      "max": 6
+    },
+    "duration": {
+      "min": 10,
+      "max": 20
+    },
+    "free": true,
+    "noAccount": true,
+    "mobile": true,
+    "sharedScreen": false,
+    "desc": {
+      "en": "One player secretly picks three of nine cards, such as their midnight snacks, and everyone else guesses them on their own phone. Each match scores a point, and everyone takes a turn in the spotlight.",
+      "fr": "Un joueur choisit en secret trois cartes sur neuf, par exemple ses grignotages de minuit, et les autres les devinent sur leur téléphone. Chaque bonne réponse rapporte un point, et chacun passe à son tour sur la sellette.",
+      "es": "Un jugador elige en secreto tres de nueve cartas, por ejemplo sus antojos de medianoche, y los demás las adivinan en su teléfono. Cada acierto da un punto, y todos pasan por turnos a ser el protagonista."
+    },
+    "tested": null
+  },
+  {
+    "id": "drill-the-earth",
+    "name": "Drill the Earth",
+    "url": "https://drill-the-earth.pages.dev/en/play-with-friends",
+    "keyword": "drill the earth",
+    "types": [
+      "words",
+      "quiz"
+    ],
+    "languages": [
+      "en",
+      "es"
+    ],
+    "audience": [
+      "family",
+      "friends"
+    ],
+    "players": {
+      "min": 2,
+      "max": 8
+    },
+    "duration": {
+      "min": 5,
+      "max": 15
+    },
+    "free": true,
+    "noAccount": true,
+    "mobile": true,
+    "sharedScreen": false,
+    "desc": {
+      "en": "Everyone gets the same question, such as a medical job, and secretly types an answer. Answers already taken are refused, and the rarer your valid answer, the deeper your drill goes. Nine modes, in English, Spanish or both.",
+      "fr": "Tout le monde reçoit la même question, par exemple un métier de la santé, et tape une réponse en secret. Une réponse déjà prise est refusée, et plus la vôtre est rare, plus votre foreuse descend. Neuf modes, en anglais, en espagnol ou les deux.",
+      "es": "Todos reciben la misma pregunta, por ejemplo una profesión sanitaria, y escriben una respuesta en secreto. Una respuesta ya usada no vale, y cuanto más rara sea la tuya, más hondo baja tu taladro. Nueve modos, en inglés, en español o mezclados."
+    },
+    "inspiredBy": [
+      "Pointless"
+    ],
+    "tested": null
+  },
+  {
+    "id": "xrace",
+    "name": "xRace",
+    "url": "https://xrace.io/",
+    "keyword": "xrace",
+    "types": [
+      "arcade"
+    ],
+    "languages": [
+      "en"
+    ],
+    "audience": [
+      "friends"
+    ],
+    "players": {
+      "min": 2,
+      "max": 8
+    },
+    "duration": {
+      "min": 5,
+      "max": 20
+    },
+    "free": true,
+    "noAccount": true,
+    "mobile": true,
+    "sharedScreen": false,
+    "desc": {
+      "en": "Race your friends through a 3D city: circuit races, drift battles, tandem runs and drag races. Pick a free car, create a private party and share the link. Other cars are ghosts, so nobody can push you off the road.",
+      "fr": "Des courses de voitures entre amis dans une ville en 3D : circuit, drift, tandem ou accélération. On choisit une voiture gratuite, on crée une partie privée et on partage le lien. Les autres voitures sont des fantômes : personne ne peut vous sortir de la route.",
+      "es": "Carreras de autos entre amigos en una ciudad en 3D: circuito, derrape, tándem o aceleración. Se elige un auto gratis, se crea una partida privada y se comparte el enlace. Los demás autos son fantasmas, así que nadie puede sacarte de la carretera."
+    },
+    "tested": null
+  },
+  {
+    "id": "who-said-that",
+    "name": "Who Said That?!",
+    "url": "https://play.squarebizdocs.com/?src=directory",
+    "keyword": "who said that",
+    "types": [
+      "humor"
+    ],
+    "languages": [
+      "en"
+    ],
+    "audience": [
+      "family",
+      "friends",
+      "coworkers"
+    ],
+    "players": {
+      "min": 3,
+      "max": 12
+    },
+    "duration": {
+      "min": 15,
+      "max": 30
+    },
+    "free": true,
+    "noAccount": true,
+    "mobile": true,
+    "sharedScreen": true,
+    "desc": {
+      "en": "Everyone votes on their phone for the friend who best fits a question, such as who would negotiate with a parking meter. Match the room's pick to score. Two more games: guess who wrote a secret answer, or predict a friend's pick, on a shared screen with a robot host.",
+      "fr": "Chacun vote sur son téléphone pour l'ami qui colle le mieux à la question, par exemple qui négocierait avec un parcmètre. Voter comme la majorité rapporte des points. Deux autres jeux : deviner qui a écrit une réponse ou prédire le choix d'un ami, sur un écran partagé avec un animateur robot.",
+      "es": "Cada uno vota en su teléfono por el amigo que mejor encaja con la pregunta, por ejemplo quién negociaría con un parquímetro. Coincidir con la mayoría da puntos. Dos juegos más: adivinar quién escribió una respuesta o predecir la elección de un amigo, en una pantalla compartida con un presentador robot."
     },
     "tested": null
   },

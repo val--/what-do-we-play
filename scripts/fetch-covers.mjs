@@ -1,6 +1,6 @@
 // Fetches a thumbnail for every game: the preview image the site publishes itself
 // (og:image or twitter:image tag), cropped to 480 × 300 and stored in
-// public/covers/<id>.webp. Failing that, the site's icon on a blurred backdrop.
+// public/covers/<id>.webp. Failing that, the site's icon, large, on a plain backdrop.
 // A game with no usable image keeps the coloured tile drawn by the site.
 //
 // Usage: node scripts/fetch-covers.mjs            (only games without a thumbnail)
@@ -13,13 +13,17 @@ const WIDTH = 480;
 const HEIGHT = 300;
 const MIN_SOURCE_WIDTH = 300; // below this the image would be blurry once enlarged: treat it as an icon
 const MIN_ICON_WIDTH = 96;
-const ICON_SIZE = 150;
+const ICON_SIZE = 210;
 const MAX_BYTES = 8_000_000;
 const TIMEOUT_MS = 20_000;
 const USER_AGENT = 'Mozilla/5.0 (compatible; WhatDoWePlayBot/1.0; link preview)';
 
 const gamesUrl = new URL('../src/data/games.json', import.meta.url);
 const coversDir = new URL('../public/covers/', import.meta.url);
+// Games whose cover is only their icon (too poor for the home page header): this script adds icon
+// cards and removes real previews.
+const iconListUrl = new URL('../src/data/icon-covers.json', import.meta.url);
+const iconCovers = new Set(JSON.parse(await readFile(iconListUrl, 'utf8').catch(() => '[]')));
 const args = process.argv.slice(2);
 const force = args.includes('--force');
 const only = args.filter((a) => !a.startsWith('--'));
@@ -66,27 +70,48 @@ async function download(url) {
   return { bytes, width };
 }
 
-// Large image: a plain crop.
-const crop = (bytes) =>
-  sharp(bytes).flatten({ background: '#ffffff' }).resize(WIDTH, HEIGHT, { fit: 'cover', position: 'centre' });
+// Large image: shown whole, never cut at the sides, where titles and logos usually sit. A wider
+// image (most og:images are 1.9 : 1) fits the width and its top and bottom rows are stretched to
+// fill the frame; a taller one is cropped, keeping its top.
+async function crop(bytes) {
+  const { width = 1, height = 1 } = await sharp(bytes).metadata();
+  const base = sharp(bytes).flatten({ background: '#ffffff' });
+  if (width / height <= WIDTH / HEIGHT) return base.resize(WIDTH, HEIGHT, { fit: 'cover', position: 'top' });
+  const fitted = await base.resize(WIDTH, null).toBuffer({ resolveWithObject: true });
+  const missing = HEIGHT - fitted.info.height;
+  const top = Math.floor(missing / 2);
+  return sharp(fitted.data).extend({ top, bottom: missing - top, extendWith: 'copy' });
+}
 
-// Small image or icon: centred on an enlarged, blurred copy of itself.
+// Small image or icon: shown large and sharp in the middle of a plain backdrop, whose colour is the
+// mean of the icon's visible pixels softened toward white (more so for a dark icon). Its shadow is
+// cut from the icon's own shape, so a logo without a tile gets no square behind it.
 async function iconCard(bytes) {
   const icon = await sharp(bytes)
     .resize(ICON_SIZE, ICON_SIZE, { fit: 'contain', background: { r: 0, g: 0, b: 0, alpha: 0 } })
     .composite([{
-      input: Buffer.from(`<svg width="${ICON_SIZE}" height="${ICON_SIZE}"><rect width="100%" height="100%" rx="30" /></svg>`),
+      input: Buffer.from(`<svg width="${ICON_SIZE}" height="${ICON_SIZE}"><rect width="100%" height="100%" rx="40" /></svg>`),
       blend: 'dest-in',
     }])
     .png()
     .toBuffer();
-  const backdrop = await sharp(bytes)
-    .flatten({ background: '#ffffff' })
-    .resize(WIDTH, HEIGHT, { fit: 'cover' })
-    .blur(28)
-    .modulate({ brightness: 0.82, saturation: 1.5 })
-    .toBuffer();
-  return sharp(backdrop).composite([{ input: icon, gravity: 'centre' }]);
+  const { data } = await sharp(bytes).ensureAlpha()
+    .resize(64, 64, { fit: 'contain', background: { r: 0, g: 0, b: 0, alpha: 0 } })
+    .raw().toBuffer({ resolveWithObject: true });
+  let r = 0, g = 0, b = 0, n = 0;
+  for (let i = 0; i < data.length; i += 4) if (data[i + 3] > 128) { r += data[i]; g += data[i + 1]; b += data[i + 2]; n++; }
+  n ||= 1;
+  const white = (0.2126 * r + 0.7152 * g + 0.0722 * b) / n < 90 ? 0.65 : 0.4;
+  const soft = (v) => Math.round((v / n) * (1 - white) + 255 * white);
+  const pad = 30;
+  const shadow = await sharp(icon).ensureAlpha().linear([0, 0, 0, 0.3], [0, 0, 0, 0])
+    .extend({ top: pad, bottom: pad, left: pad, right: pad, background: { r: 0, g: 0, b: 0, alpha: 0 } })
+    .blur(9).png().toBuffer();
+  return sharp({ create: { width: WIDTH, height: HEIGHT, channels: 3, background: { r: soft(r), g: soft(g), b: soft(b) } } })
+    .composite([
+      { input: shadow, left: (WIDTH - ICON_SIZE) / 2 - pad, top: (HEIGHT - ICON_SIZE) / 2 - pad + 6 },
+      { input: icon, gravity: 'centre' },
+    ]);
 }
 
 async function cover(game) {
@@ -99,8 +124,9 @@ async function cover(game) {
     try {
       const { bytes, width } = await download(url);
       if (width < MIN_ICON_WIDTH) { tried.push(`${kind} too small (${width}px)`); continue; }
-      const image = kind === 'preview' && width >= MIN_SOURCE_WIDTH ? crop(bytes) : await iconCard(bytes);
+      const image = kind === 'preview' && width >= MIN_SOURCE_WIDTH ? await crop(bytes) : await iconCard(bytes);
       await writeFile(new URL(`${game.id}.webp`, coversDir), await image.webp({ quality: 78 }).toBuffer());
+      if (kind === 'preview' && width >= MIN_SOURCE_WIDTH) iconCovers.delete(game.id); else iconCovers.add(game.id);
       console.log(`ok    ${game.id.padEnd(18)} ${kind}${width < MIN_SOURCE_WIDTH ? ' as icon' : ''}`);
       return null;
     } catch (err) {
@@ -121,4 +147,5 @@ for (const game of games) {
   if (!problem) made++;
   if (problem) console.log(`skip  ${game.id.padEnd(18)} ${problem}`);
 }
+await writeFile(iconListUrl, JSON.stringify([...iconCovers].sort(), null, 2) + '\n');
 console.log(`\n${made} cover(s) written to public/covers/`);

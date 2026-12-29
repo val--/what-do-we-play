@@ -9,11 +9,14 @@ export const SITES: Record<Locale, { prefix: string; games: string; date: string
   fr: { prefix: '/fr', games: 'jeux', date: 'fr-FR', og: 'fr_FR' },
   es: { prefix: '/es', games: 'juegos', date: 'es-ES', og: 'es_ES' },
 };
+// The owner's address, shown on the About page and the Suggest a game page.
+export const CONTACT = 'contact@whatdoweplay.games';
 // One value per language, e.g. a page's address in each.
 export const perLocale = <T>(make: (locale: Locale) => T) =>
   Object.fromEntries(LOCALES.map((l) => [l, make(l)])) as Record<Locale, T>;
 
-export const TYPES = ['drawing', 'quiz', 'words', 'bluff', 'board', 'geography', 'music', 'humor', 'arcade', 'collection'] as const;
+export const TYPES = ['drawing', 'quiz', 'words', 'bluff', 'board', 'geography', 'music', 'humor', 'arcade', 'collection', 'drinking'] as const;
+// A game of the `drinking` kind is for adults only: the site says so and keeps it apart (see adultsOnly in src/catalogue.ts).
 export const AUDIENCES = ['kids', 'family', 'friends', 'coworkers'] as const;
 export const LANGUAGES = ['en', 'fr', 'es', 'de', 'it', 'pt'] as const;
 
@@ -29,9 +32,13 @@ export const strings = {
     toDark: 'Switch to dark theme',
     toLight: 'Switch to light theme',
     sortBy: 'Sort by',
-    sorts: { '': 'Our pick', new: 'Newest first', az: 'A–Z', short: 'Shortest first', big: 'Biggest groups' },
+    sorts: { '': 'Our pick', popular: 'Most popular', new: 'Newest first', az: 'A–Z', short: 'Shortest first', big: 'Biggest groups' },
     added: (n: number, d: string) => `+${n} ${n === 1 ? 'game' : 'games'} added on ${d}`,
     isNew: 'New',
+    classic: 'Popular',
+    classicHint: 'One of the most visited game sites in the world',
+    popularRow: 'Most popular',
+    popularRowLead: 'Safe bets for a group, among the most visited game sites in the world.',
     latestAdded: (d: string) => `Latest addition · ${d}`,
     showNewest: 'Show the newest first',
     perks: ['Links checked every day', 'No sign-up (most of them)', 'Computer and phone', 'Family, friends or work'],
@@ -54,7 +61,7 @@ export const strings = {
     audience: { kids: 'Kids', family: 'Family', friends: 'Friends', coworkers: 'Coworkers' },
     types: {
       drawing: 'drawing', quiz: 'quiz', words: 'words', bluff: 'bluffing', board: 'board & cards',
-      geography: 'geography', music: 'music', humor: 'humour', arcade: 'arcade', collection: 'several games',
+      geography: 'geography', music: 'music', humor: 'humour', arcade: 'arcade', collection: 'several games', drinking: 'drinking game',
     },
     languages: { en: 'English', fr: 'French', es: 'Spanish', de: 'German', it: 'Italian', pt: 'Portuguese' },
     count: (n: number) => (n === 1 ? '1 game found' : `${n} games found`),
@@ -68,6 +75,7 @@ export const strings = {
     playersLabel: 'players',
     min: 'min',
     paid: 'paid',
+    adults: '18+',
     account: 'sign-up needed',
     noPhone: 'computer only',
     screen: 'screen sharing',
@@ -94,7 +102,7 @@ export const strings = {
     shotsAll: (n: number) => `See all ${n} screenshots`, shotClose: 'Close', shotPrev: 'Previous screenshot', shotNext: 'Next screenshot',
     fact: {
       inspiredBy: 'Inspired by', officialOf: 'Official version of',
-      paid: 'Paid', noAccount: 'No sign-up', needsAccount: 'Sign-up needed',
+      adults: 'Adults only (18+)', paid: 'Paid', noAccount: 'No sign-up', needsAccount: 'Sign-up needed',
       anyDevice: 'Computer and phone', computerOnly: 'Computer only', screenNeeded: 'Screen sharing needed',
     },
     langNav: 'Language',
@@ -111,9 +119,13 @@ export const strings = {
     toDark: 'Passer au thème sombre',
     toLight: 'Passer au thème clair',
     sortBy: 'Trier par',
-    sorts: { '': 'Notre sélection', new: 'Les plus récents', az: 'A–Z', short: 'Les plus courts', big: 'Grands groupes' },
+    sorts: { '': 'Notre sélection', popular: 'Les plus populaires', new: 'Les plus récents', az: 'A–Z', short: 'Les plus courts', big: 'Grands groupes' },
     added: (n: number, d: string) => `+${n} ${n === 1 ? 'jeu ajouté' : 'jeux ajoutés'} le ${d}`,
     isNew: 'Nouveau',
+    classic: 'Populaire',
+    classicHint: 'Un des sites de jeux les plus visités au monde',
+    popularRow: 'Les plus populaires',
+    popularRowLead: 'Des valeurs sûres pour jouer en groupe, parmi les sites de jeux les plus visités au monde.',
     latestAdded: (d: string) => `Dernier ajout · ${d}`,
     showNewest: 'Afficher les plus récents en premier',
     perks: ['Liens vérifiés chaque jour', 'Sans inscription (la plupart)', 'Ordinateur et mobile', 'Famille, amis ou entreprise'],
@@ -136,7 +148,7 @@ export const strings = {
     audience: { kids: 'Enfants', family: 'Famille', friends: 'Amis', coworkers: 'Collègues' },
     types: {
       drawing: 'dessin', quiz: 'quiz', words: 'mots', bluff: 'bluff', board: 'plateau & cartes',
-      geography: 'géographie', music: 'musique', humor: 'humour', arcade: 'arcade', collection: 'plusieurs jeux',
+      geography: 'géographie', music: 'musique', humor: 'humour', arcade: 'arcade', collection: 'plusieurs jeux', drinking: 'jeu à boire',
     },
     languages: { en: 'anglais', fr: 'français', es: 'espagnol', de: 'allemand', it: 'italien', pt: 'portugais' },
     count: (n: number) => (n === 0 ? 'Aucun jeu trouvé' : n === 1 ? '1 jeu trouvé' : `${n} jeux trouvés`),
@@ -150,6 +162,7 @@ export const strings = {
     playersLabel: 'joueurs',
     min: 'min',
     paid: 'payant',
+    adults: '18+',
     account: 'inscription requise',
     noPhone: 'ordinateur seulement',
     screen: "partage d'écran",
@@ -175,7 +188,7 @@ export const strings = {
     shotsAll: (n: number) => `Voir les ${n} captures`, shotClose: 'Fermer', shotPrev: 'Capture précédente', shotNext: 'Capture suivante',
     fact: {
       inspiredBy: 'Inspiré de', officialOf: 'Version officielle de',
-      paid: 'Payant', noAccount: 'Sans inscription', needsAccount: 'Inscription requise',
+      adults: 'Adultes uniquement (18+)', paid: 'Payant', noAccount: 'Sans inscription', needsAccount: 'Inscription requise',
       anyDevice: 'Ordinateur et téléphone', computerOnly: 'Ordinateur seulement', screenNeeded: "Partage d'écran nécessaire",
     },
     langNav: 'Langue',
@@ -192,9 +205,13 @@ export const strings = {
     toDark: 'Cambiar al tema oscuro',
     toLight: 'Cambiar al tema claro',
     sortBy: 'Ordenar por',
-    sorts: { '': 'Nuestra selección', new: 'Más recientes', az: 'A–Z', short: 'Más cortos', big: 'Grupos grandes' },
+    sorts: { '': 'Nuestra selección', popular: 'Más populares', new: 'Más recientes', az: 'A–Z', short: 'Más cortos', big: 'Grupos grandes' },
     added: (n: number, d: string) => `+${n} ${n === 1 ? 'juego añadido' : 'juegos añadidos'} el ${d}`,
     isNew: 'Nuevo',
+    classic: 'Popular',
+    classicHint: 'Uno de los sitios de juegos más visitados del mundo',
+    popularRow: 'Los más populares',
+    popularRowLead: 'Apuestas seguras para jugar en grupo, entre los sitios de juegos más visitados del mundo.',
     latestAdded: (d: string) => `Último añadido · ${d}`,
     showNewest: 'Mostrar primero los más recientes',
     perks: ['Enlaces comprobados cada día', 'Sin registro (la mayoría)', 'PC y teléfono', 'Familia, amigos o trabajo'],
@@ -217,7 +234,7 @@ export const strings = {
     audience: { kids: 'Niños', family: 'Familia', friends: 'Amigos', coworkers: 'Compañeros de trabajo' },
     types: {
       drawing: 'dibujo', quiz: 'quiz', words: 'palabras', bluff: 'engaño', board: 'tablero y cartas',
-      geography: 'geografía', music: 'música', humor: 'humor', arcade: 'arcade', collection: 'varios juegos',
+      geography: 'geografía', music: 'música', humor: 'humor', arcade: 'arcade', collection: 'varios juegos', drinking: 'juego para beber',
     },
     languages: { en: 'inglés', fr: 'francés', es: 'español', de: 'alemán', it: 'italiano', pt: 'portugués' },
     count: (n: number) => (n === 0 ? 'Ningún juego encontrado' : n === 1 ? '1 juego encontrado' : `${n} juegos encontrados`),
@@ -231,6 +248,7 @@ export const strings = {
     playersLabel: 'jugadores',
     min: 'min',
     paid: 'de pago',
+    adults: '+18',
     account: 'registro obligatorio',
     noPhone: 'solo en PC',
     screen: 'compartir pantalla',
@@ -256,7 +274,7 @@ export const strings = {
     shotsAll: (n: number) => `Ver las ${n} capturas`, shotClose: 'Cerrar', shotPrev: 'Captura anterior', shotNext: 'Captura siguiente',
     fact: {
       inspiredBy: 'Inspirado en', officialOf: 'Versión oficial de',
-      paid: 'De pago', noAccount: 'Sin registro', needsAccount: 'Registro obligatorio',
+      adults: 'Solo para adultos (+18)', paid: 'De pago', noAccount: 'Sin registro', needsAccount: 'Registro obligatorio',
       anyDevice: 'PC y teléfono', computerOnly: 'Solo en PC', screenNeeded: 'Hay que compartir pantalla',
     },
     langNav: 'Idioma',

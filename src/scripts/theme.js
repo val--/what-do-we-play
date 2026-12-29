@@ -1,10 +1,9 @@
-// Light/dark button in the header. Without a stored choice the page follows the device.
+// Light/dark button in the header. Without a stored choice the page is dark.
 const KEY = 'wdwp:theme';
 const root = document.documentElement;
 const button = document.querySelector('[data-theme-toggle]');
-const deviceDark = matchMedia('(prefers-color-scheme: dark)');
 
-const current = () => root.dataset.theme || (deviceDark.matches ? 'dark' : 'light');
+const current = () => root.dataset.theme || 'dark';
 
 function paint() {
   const mode = current();
@@ -17,7 +16,6 @@ function paint() {
 if (button) {
   button.hidden = false;
   paint();
-  deviceDark.addEventListener('change', paint);
   button.addEventListener('click', () => {
     const next = current() === 'dark' ? 'light' : 'dark';
     root.dataset.theme = next;

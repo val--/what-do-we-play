@@ -36,7 +36,9 @@ const lucky = document.getElementById('lucky');
 const luckyBox = document.getElementById('lucky-box');
 const luckyAgain = document.getElementById('lucky-again');
 const luckyAmong = document.getElementById('lucky-among');
-const drawable = () => games.filter((el) => !el.hidden && !el.classList.contains('off'));
+// Games for adults only (data-adults) are drawn only when their kind is ticked.
+const drawable = () => games.filter((el) => !el.hidden && !el.classList.contains('off')
+  && (!el.dataset.adults || form.querySelector('input[name=type][value=drinking]')?.checked));
 // Games already drawn: none comes back before all the others have been shown.
 let drawn = [];
 function draw() {
@@ -85,6 +87,8 @@ const SORTS = {
   '': (a, b) => b.classList.contains('latest') - a.classList.contains('latest') || a.dataset.i - b.dataset.i,
   // Same day: the game added later to games.json comes first (the robot only records the day).
   new: (a, b) => b.dataset.added.localeCompare(a.dataset.added) || b.dataset.pos - a.dataset.pos,
+  // Most visited sites first (Tranco rank); games without a rank keep our order after them.
+  popular: (a, b) => (+a.dataset.rank || Infinity) - (+b.dataset.rank || Infinity) || a.dataset.i - b.dataset.i,
   az: (a, b) => a.dataset.name.localeCompare(b.dataset.name),
   short: (a, b) => a.dataset.dmin - b.dataset.dmin || a.dataset.i - b.dataset.i,
   big: (a, b) => b.dataset.max - a.dataset.max || a.dataset.i - b.dataset.i,

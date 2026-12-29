@@ -1,7 +1,7 @@
 // Pages by need: one page per kind of game or situation, in every language, built from the catalogue.
 // To add one, add an entry below. A page is published only once enough games match (MIN_GAMES),
 // so a thin category appears by itself the day the catalogue fills it.
-import { entries, inspiredBy, isOfficial, slugOf, type Entry } from './catalogue';
+import { entries, inspiredBy, isOfficial, slugOf, adultsOnly, type Entry } from './catalogue';
 import { SITES, type Locale } from './i18n';
 
 export type Game = Entry;
@@ -116,6 +116,16 @@ export const landings: Landing[] = [
       lead: "Juegos fáciles de explicar que se juegan durante una videollamada, para empezar una reunión o animar a un equipo a distancia." },
   },
   {
+    // No filter: the panel only has the opposite box (no shared screen).
+    key: 'party', match: (g) => g.sharedScreen && g.audience.includes('friends'),
+    en: { slug: 'party-games', label: 'Party games', h1: 'Party games to play on one screen with your phones',
+      lead: "One screen everyone can see, a TV or a laptop, and each player on their own phone: games for a party, a birthday or New Year's Eve." },
+    fr: { slug: 'jeux-de-soiree', label: 'Jeux de soirée', h1: 'Jeux de soirée sur un écran, avec vos téléphones',
+      lead: 'Un écran que tout le monde voit, télé ou ordinateur, et chacun joue sur son téléphone : des jeux pour une soirée entre amis, un anniversaire ou le nouvel an.' },
+    es: { slug: 'juegos-para-fiestas', label: 'Fiestas', h1: 'Juegos para fiestas en una pantalla, con sus teléfonos',
+      lead: 'Una pantalla que todos ven, un televisor o un PC, y cada uno juega desde su teléfono: juegos para una fiesta con amigos, un cumpleaños o Año Nuevo.' },
+  },
+  {
     key: 'large', match: (g) => g.players.max >= 10,
     en: { slug: 'games-for-large-groups', label: 'Large groups', h1: 'Online games for large groups, 10 players and more',
       lead: 'Games that take ten players or more in the same round.' },
@@ -171,6 +181,9 @@ export const landings: Landing[] = [
   },
 ];
 
+// Games for adults only stay out of every page by need.
+for (const l of landings) { const rule = l.match; l.match = (g) => !adultsOnly(g) && rule(g); }
+
 // The pages that have enough games today.
 export const published = landings.filter((l) => entries.filter(l.match).length >= MIN_GAMES);
 
@@ -183,7 +196,7 @@ export const likePages: Landing[] = [...new Set(entries.flatMap(inspiredBy))]
   .map((name) => ({
     key: `like-${slugOf(name)}`,
     like: name,
-    match: (g: Game) => inspiredBy(g).includes(name) || g.name === name,
+    match: (g: Game) => !adultsOnly(g) && (inspiredBy(g).includes(name) || g.name === name),
     en: { slug: `games-like-${slugOf(name)}`, label: name, h1: `Online games like ${name}`,
       lead: `Browser games inspired by ${name}, to play together with nothing to install.` },
     fr: { slug: `jeux-comme-${slugOf(name)}`, label: name, h1: `Jeux en ligne comme ${name}`,

@@ -1,12 +1,13 @@
 ---
 // The shell every page shares: head, header with theme and language choice, footer.
 // `paths` gives this page's address in each language, without the site's base.
-import '@fontsource-variable/outfit';
+import '@fontsource-variable/bricolage-grotesque';
 import '@fontsource-variable/dm-sans';
 import '../styles/site.css';
 import Icon from './Icon.astro';
 import { strings, LOCALES, SITES, type Locale } from '../i18n';
 import { about, aboutPath } from '../about';
+import { suggest, suggestPath } from '../suggest';
 
 interface Props { locale: Locale; title: string; desc: string; paths: Record<Locale, string> }
 const { locale, title, desc, paths } = Astro.props;
@@ -43,8 +44,8 @@ const ogImage = new URL(`${base}/og-${locale}.png`, Astro.site);
     <script is:inline data-goatcounter="https://whatdoweplay.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
     <!-- Applies a theme chosen earlier before the page paints, to avoid a flash. -->
     <script is:inline>try { var th = localStorage.getItem('wdwp:theme'); if (th === 'light' || th === 'dark') document.documentElement.dataset.theme = th; } catch (e) {}</script>
-    <!-- Christmas season (5 to 26 December, visitor's own date): light snow on the dark theme, see scripts/festive.js. -->
-    <script is:inline>(function () { var d = new Date(); if (d.getMonth() === 11 && d.getDate() >= 5 && d.getDate() <= 26) document.documentElement.classList.add('xmas'); })();</script>
+    <!-- Holiday season (5 December to 15 January, visitor's own date): light snow on the dark theme, see scripts/festive.js. -->
+    <script is:inline>(function () { var d = new Date(); if ((d.getMonth() === 11 && d.getDate() >= 5) || (d.getMonth() === 0 && d.getDate() <= 15)) document.documentElement.classList.add('xmas'); })();</script>
     <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
   </head>
   <body>
@@ -68,7 +69,7 @@ const ogImage = new URL(`${base}/og-${locale}.png`, Astro.site);
 
     <footer>
       <p>{t.foot}</p>
-      <p><a href={base + aboutPath(locale)}>{about[locale].title}</a></p>
+      <p><a href={base + suggestPath(locale)}>{suggest[locale].title}</a> · <a href={base + aboutPath(locale)}>{about[locale].title}</a></p>
     </footer>
 
     <script src="../scripts/theme.js"></script>

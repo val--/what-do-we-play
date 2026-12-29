@@ -1,5 +1,5 @@
-// Christmas season, 5 to 26 December by the visitor's own date (class `xmas`, set in Base.astro):
-// a few snowflakes drift down the screen. It switches itself off after the 26th and comes back
+// Holiday season, 5 December to 15 January by the visitor's own date (class `xmas`, set in Base.astro):
+// a few snowflakes drift down the screen. It switches itself off after 15 January and comes back
 // every year. Snow only on the dark theme, and none for visitors who ask for reduced motion.
 if (document.documentElement.classList.contains('xmas') && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
   const canvas = document.createElement('canvas');
@@ -27,7 +27,7 @@ if (document.documentElement.classList.contains('xmas') && !matchMedia('(prefers
     alpha: 0.35 + Math.random() * 0.4,
   });
   const flakes = Array.from({ length: count }, () => flake(false));
-  const light = () => document.documentElement.dataset.theme === 'light' || (!document.documentElement.dataset.theme && matchMedia('(prefers-color-scheme: light)').matches);
+  const light = () => document.documentElement.dataset.theme === 'light';
   const step = () => {
     ctx.clearRect(0, 0, w, h);
     // The theme can change while the page is open: on the light theme, draw nothing.
