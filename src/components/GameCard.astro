@@ -45,13 +45,16 @@ const counted = { 'data-goatcounter-click': `open/${g.id}`, 'data-goatcounter-ti
   data-adults={adultsOnly(g) ? 1 : undefined}
 >
   {latest && <span class="latest-tag">{t.latestAdded(formatDate(locale, g.added, 'short', false) ?? '')}</span>}
+  <div class="cover-wrap">
+  {isClassic(g) && <span class="cover-tag" title={t.classicHint}><Icon name="star" />{t.classic}</span>}
   <div class:list={['cover', `k-${g.types[0]}`, { photo: covers.has(g.id) }]} aria-hidden="true">
     {covers.has(g.id)
       ? <img src={`${base}/covers/${g.id}.webp`} alt="" width="480" height="300" loading="lazy" decoding="async" />
       : <span>{g.name}</span>}
   </div>
+  </div>
   <div class="body">
-    <h2><a class="to-page" href={page}>{g.name}</a>{isNew(g) && <span class="new">{t.isNew}</span>}{isClassic(g) && <span class="classic" title={t.classicHint}><Icon name="star" />{t.classic}</span>}</h2>
+    <h2><a class="to-page" href={page}>{g.name}</a>{isNew(g) && <span class="new">{t.isNew}</span>}</h2>
     <p>{g.desc[locale]}</p>
     <ul class="meta">
       <li><Icon name="users" />{range(g.players.min, g.players.max)}</li>

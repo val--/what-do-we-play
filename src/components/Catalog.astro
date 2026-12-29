@@ -3,7 +3,7 @@ import Base from './Base.astro';
 import GameCard from './GameCard.astro';
 import Icon from './Icon.astro';
 import { strings, perLocale, TYPES, AUDIENCES, LANGUAGES, type Locale } from '../i18n';
-import { ranked, daysAgo, formatDate, similar, latest, covers, iconCovers, gamePath, adultsOnly } from '../catalogue';
+import { ranked, popularRow, daysAgo, formatDate, similar, latest, covers, iconCovers, gamePath, adultsOnly } from '../catalogue';
 import { published, likePages, pathOf, type Landing } from '../landings';
 
 // Without `landing` this is the home page with every game; with one, a page by need (src/landings.ts).
@@ -108,6 +108,23 @@ const perkIcons = ['shield', 'check', 'monitor', 'users'];
       <button type="button" class="lucky" id="lucky-again"><Icon name="dice" />{t.luckyAgain}</button>
     </div>
   </dialog>
+
+  {!landing && (
+    <section class="popular-row" aria-labelledby="popular-title">
+      <h2 id="popular-title"><Icon name="star" />{t.popularRow}</h2>
+      <p>{t.popularRowLead}</p>
+      <ul>
+        {popularRow().map((g) => (
+          <li><a href={base + gamePath(locale, g.id)}>
+            <span class:list={['cover', `k-${g.types[0]}`, { photo: covers.has(g.id) }]} aria-hidden="true">
+              {covers.has(g.id) ? <img src={`${base}/covers/${g.id}.webp`} alt="" width="480" height="300" loading="lazy" decoding="async" /> : <span>{g.name}</span>}
+            </span>
+            <strong>{g.name}</strong>
+          </a></li>
+        ))}
+      </ul>
+    </section>
+  )}
 
   <div class="tally">
     <strong id="count" aria-live="polite" data-one={t.count(1)} data-many={t.count(2).replace('2', '{n}')} data-zero={t.count(0)}>{t.count(visible.length)}</strong>

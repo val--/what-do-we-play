@@ -109,6 +109,13 @@ export const shotsOf = (id: string) =>
 // (Tranco list, ranks in popularity.json, refreshed every month by scripts/popularity.mjs).
 export const CLASSIC_RANK = 50_000;
 export const isClassic = (g: Entry) => g.rank > 0 && g.rank <= CLASSIC_RANK;
+// The home page's "Most popular" row: the most visited popular games for a group of friends (8 players or more)
+// whose kinds are all party kinds, so chess, card tables and typing races stay in the list below.
+const PARTY_KINDS = ['drawing', 'words', 'quiz', 'humor', 'bluff', 'geography', 'music', 'collection'];
+export const popularRow = () => entries
+  .filter((g) => !g.offline && !adultsOnly(g) && isClassic(g) && g.audience.includes('friends') && g.players.max >= 8 && g.types.every((x) => PARTY_KINDS.includes(x)))
+  .sort((a, b) => a.rank - b.rank)
+  .slice(0, 6);
 
 // Latest arrivals: the daily robot stamps each game the first time it sees it (status.json, `added`).
 export const daysAgo = (iso: string) => (Date.now() - Date.parse(iso)) / 864e5;
