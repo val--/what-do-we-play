@@ -4,6 +4,7 @@ import games from './data/games.json';
 import picks from './data/picks.json';
 import status from './data/status.json';
 import iconCoverList from './data/icon-covers.json';
+import popularity from './data/popularity.json';
 import { LOCALES, SITES, type Locale } from './i18n';
 
 // A game must be described in every language the site is published in: stop the build otherwise,
@@ -53,7 +54,7 @@ export const slugOf = (s: string) =>
 // Every game still listed (archived ones are gone), those that answer first.
 export const entries = games
   .filter((g) => st[g.id]?.state !== 'archived')
-  .map((g) => ({ ...g, offline: st[g.id]?.state === 'offline', offlineSince: st[g.id]?.offlineSince, lastOk: st[g.id]?.lastOk, added: st[g.id]?.added ?? '' }))
+  .map((g) => ({ ...g, offline: st[g.id]?.state === 'offline', offlineSince: st[g.id]?.offlineSince, lastOk: st[g.id]?.lastOk, added: st[g.id]?.added ?? '', rank: (popularity.ranks as Record<string, number>)[g.id] ?? 0 }))
   .sort((a, b) => Number(a.offline) - Number(b.offline));
 export type Entry = (typeof entries)[number];
 
@@ -103,6 +104,11 @@ export const shotsOf = (id: string) =>
   shotFiles
     .filter((f) => f.startsWith(`${id}-`) && /^\d+\.webp$/.test(f.slice(id.length + 1)))
     .sort((a, b) => parseInt(a.slice(id.length + 1)) - parseInt(b.slice(id.length + 1)));
+
+// Popular games ("Popular" badge): games whose own site is among the CLASSIC_RANK most visited sites in the world
+// (Tranco list, ranks in popularity.json, refreshed every month by scripts/popularity.mjs).
+export const CLASSIC_RANK = 50_000;
+export const isClassic = (g: Entry) => g.rank > 0 && g.rank <= CLASSIC_RANK;
 
 // Latest arrivals: the daily robot stamps each game the first time it sees it (status.json, `added`).
 export const daysAgo = (iso: string) => (Date.now() - Date.parse(iso)) / 864e5;

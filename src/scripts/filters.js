@@ -87,6 +87,8 @@ const SORTS = {
   '': (a, b) => b.classList.contains('latest') - a.classList.contains('latest') || a.dataset.i - b.dataset.i,
   // Same day: the game added later to games.json comes first (the robot only records the day).
   new: (a, b) => b.dataset.added.localeCompare(a.dataset.added) || b.dataset.pos - a.dataset.pos,
+  // Most visited sites first (Tranco rank); games without a rank keep our order after them.
+  popular: (a, b) => (+a.dataset.rank || Infinity) - (+b.dataset.rank || Infinity) || a.dataset.i - b.dataset.i,
   az: (a, b) => a.dataset.name.localeCompare(b.dataset.name),
   short: (a, b) => a.dataset.dmin - b.dataset.dmin || a.dataset.i - b.dataset.i,
   big: (a, b) => b.dataset.max - a.dataset.max || a.dataset.i - b.dataset.i,

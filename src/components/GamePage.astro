@@ -5,7 +5,7 @@ import Base from './Base.astro';
 import GameCard from './GameCard.astro';
 import Icon from './Icon.astro';
 import { strings, perLocale, type Locale } from '../i18n';
-import { covers, range, formatDate, gamePath, similar, shotsOf, inspiredBy, isOfficial, adultsOnly, type Entry } from '../catalogue';
+import { covers, isClassic, range, formatDate, gamePath, similar, shotsOf, inspiredBy, isOfficial, adultsOnly, type Entry } from '../catalogue';
 import { published, likePages, pathOf } from '../landings';
 
 interface Props { locale: Locale; g: Entry }
@@ -59,7 +59,7 @@ const counted = { 'data-goatcounter-click': `open/${g.id}`, 'data-goatcounter-ti
         : <span>{g.name}</span>}
     </a>
     <div>
-      <h1 class="need">{g.name}</h1>
+      <h1 class="need">{g.name}{isClassic(g) && <span class="classic" title={t.classicHint}><Icon name="star" />{t.classic}</span>}</h1>
       {g.offline
         ? <p class="site">{site}</p>
         : <p class="site"><a href={g.url} {...counted} target="_blank" rel="noopener">{site}</a></p>}

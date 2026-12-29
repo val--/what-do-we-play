@@ -31,13 +31,17 @@ Add an entry to [src/data/games.json](src/data/games.json):
 | `audience` | `kids`, `family`, `friends`, `coworkers` |
 | `players`, `duration` | minimum and maximum (duration in minutes) |
 | `free`, `noAccount`, `mobile`, `sharedScreen` | practical criteria |
-| `desc` | one or two sentences in every language of the site (`en`, `fr`, `es`) |
+| `desc` | two or three short sentences, starting with what you do in the game, in every language of the site (`en`, `fr`, `es`) |
 | `inspiredBy`, `official` | optional: the published games this one is an online version of (`["Wavelength"]`), and `true` when it is the publisher's own version |
 | `tested` | date of the last hands-on test (`null` until someone has actually played) |
 
 The top of the list ("Our pick") is [src/data/picks.json](src/data/picks.json): game ids, in order. The other games follow automatically, with their kinds mixed.
 
 Filter labels and all site text live in [src/i18n.ts](src/i18n.ts).
+
+## Popular games
+
+A game gets the "Popular" badge when its own site is among the 50,000 most visited sites in the world (`CLASSIC_RANK` in [src/catalogue.ts](src/catalogue.ts)), according to the [Tranco list](https://tranco-list.eu), a public ranking built for research. The ranks are kept in [src/data/popularity.json](src/data/popularity.json) and refreshed on the 2nd of every month by the Popularity workflow, which runs [scripts/popularity.mjs](scripts/popularity.mjs). A rank only counts when the game's link opens the home page of the ranked site, so a game on a page or subdomain of a bigger site (classic.minecraft.net) does not borrow its visits. The "Most popular" sort uses the same ranks.
 
 ## Thumbnails
 

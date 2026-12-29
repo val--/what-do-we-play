@@ -1,0 +1,40 @@
+name: Popularity
+
+# Once a month: the rank of each game's site in the Tranco list (src/data/popularity.json),
+# which decides the "Popular" badge. See scripts/popularity.mjs.
+on:
+  schedule:
+    - cron: '41 4 2 * *' # the 2nd of every month at 04:41 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  rank:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Download the Tranco list
+        run: |
+          curl -sSfL -o "$RUNNER_TEMP/top-1m.csv.zip" https://tranco-list.eu/top-1m.csv.zip
+          unzip -o -q "$RUNNER_TEMP/top-1m.csv.zip" -d "$RUNNER_TEMP"
+      - run: node scripts/popularity.mjs "$RUNNER_TEMP/top-1m.csv"
+      - name: Commit ranks
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/popularity.json
+          git diff --cached --quiet || git commit -m "Bot: popularity ranks"
+          git pull --rebase
+          git push
+
+  # A push made with the bot's token does not trigger Deploy, so it is called from here.
+  deploy:
+    needs: rank
+    uses: ./.github/workflows/deploy.yml

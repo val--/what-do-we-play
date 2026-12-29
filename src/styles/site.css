@@ -244,6 +244,9 @@ legend .icon, .field .icon { color: var(--soft); }
 .fresh { padding: 0; font: inherit; font-size: .85rem; font-weight: 600; color: var(--soft); background: none; border: 0; cursor: pointer; text-decoration: underline dotted; text-underline-offset: .22em; }
 .fresh:hover { color: var(--green-ink); text-decoration-style: solid; }
 .body h2 a { text-decoration: none; }
+.classic { display: inline-flex; align-items: center; gap: .25rem; margin-left: .5rem; padding: .1rem .5rem .1rem .4rem; font-family: var(--body); font-size: .68rem; font-weight: 700; letter-spacing: .03em; text-transform: uppercase; vertical-align: .2em; color: var(--green-ink); background: var(--green-tint); border-radius: 999px; }
+.classic .icon { width: .85rem; height: .85rem; fill: currentColor; }
+h1 .classic { font-size: .8rem; vertical-align: .55em; }
 .new { display: inline-block; margin-left: .5rem; padding: .1rem .5rem; font-family: var(--body); font-size: .68rem; font-weight: 700; letter-spacing: .03em; text-transform: uppercase; vertical-align: .2em; color: var(--amber-ink); background: var(--amber-tint); border-radius: 999px; }
 .body h2 a:hover { color: var(--green-ink); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .18em; }
 .body p { margin: .2rem 0 .55rem; color: var(--soft); font-size: .95rem; line-height: 1.4; }
