@@ -2017,5 +2017,38 @@
       "Pointless"
     ],
     "tested": null
+  },
+  {
+    "id": "xrace",
+    "name": "xRace",
+    "url": "https://xrace.io/",
+    "keyword": "xrace",
+    "types": [
+      "arcade"
+    ],
+    "languages": [
+      "en"
+    ],
+    "audience": [
+      "friends"
+    ],
+    "players": {
+      "min": 2,
+      "max": 8
+    },
+    "duration": {
+      "min": 5,
+      "max": 20
+    },
+    "free": true,
+    "noAccount": true,
+    "mobile": true,
+    "sharedScreen": false,
+    "desc": {
+      "en": "Pick one of three free cars, then create a private party and share its link so your friends join you in Mirai Bay, a 3D city. The host opens a race lobby and starts once everyone is ready. You can race on a circuit, score points in a 90-second drift event, take corners together in a tandem session or line up for a drag race. The other cars are ghosts, so nobody can push you off the road.",
+      "fr": "On choisit une des trois voitures gratuites, puis on crée une partie privée et on partage son lien pour que ses amis rejoignent Mirai Bay, une ville en 3D. L'hôte ouvre un salon de course et lance le départ quand tout le monde est prêt. On peut faire une course sur circuit, marquer des points en drift pendant 90 secondes, enchaîner les virages ensemble en tandem ou faire une course d'accélération. Les autres voitures sont des fantômes : personne ne peut vous pousser hors de la route.",
+      "es": "Se elige uno de los tres coches gratis, luego se crea una partida privada y se comparte su enlace para que los amigos entren en Mirai Bay, una ciudad en 3D. El anfitrión abre una sala de carrera y da la salida cuando todos están listos. Se puede correr en un circuito, sumar puntos derrapando durante 90 segundos, tomar las curvas juntos en tándem o hacer una carrera de aceleración. Los demás coches son fantasmas, así que nadie puede sacarte de la carretera."
+    },
+    "tested": null
   }
 ]
