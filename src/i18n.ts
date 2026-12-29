@@ -24,7 +24,7 @@ export const strings = {
   en: {
     htmlLang: 'en',
     titleA: 'What do we ', titleMark: 'play', titleEnd: '?',
-    lead: 'Quickly find an online game to play together, with family, friends or your team at work.',
+    lead: 'Quickly find an online game to play together: with family, friends or coworkers.',
     filterTitle: 'Filter games',
     favOnly: 'My favourites',
     fav: 'Add to favourites',
@@ -110,7 +110,7 @@ export const strings = {
   fr: {
     htmlLang: 'fr',
     titleA: 'On ', titleMark: 'joue', titleEnd: ' à quoi ?',
-    lead: 'Trouvez rapidement un jeu en ligne à plusieurs, pour la famille, les amis ou vos équipes au travail.',
+    lead: 'Trouvez vite un jeu en ligne à plusieurs : en famille, entre amis ou avec vos collègues.',
     filterTitle: 'Filtrer les jeux',
     favOnly: 'Mes favoris',
     fav: 'Ajouter aux favoris',
@@ -195,7 +195,7 @@ export const strings = {
   es: {
     htmlLang: 'es',
     titleA: '¿A qué ', titleMark: 'jugamos', titleEnd: '?',
-    lead: 'Encuentra rápido un juego online para jugar en grupo, con la familia, los amigos o tu equipo de trabajo.',
+    lead: 'Encuentra rápido un juego online para jugar en grupo: en familia, con amigos o con tus compañeros de trabajo.',
     filterTitle: 'Filtrar los juegos',
     favOnly: 'Mis favoritos',
     fav: 'Añadir a favoritos',
