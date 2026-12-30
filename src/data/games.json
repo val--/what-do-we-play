@@ -2288,5 +2288,23 @@
       "es": "De dos a cuatro arqueros defienden una balsa en un río. Si cae un compañero, hay siete segundos para acertar al + verde y traerlo de vuelta. Se juega en el móvil, en el ordenador o con un casco Meta Quest, mezclados en la misma partida, compartiendo un código de seis cifras. Un modo versus admite hasta cinco, con bots. En inglés."
     },
     "tested": null
+  },
+  {
+    "id": "phonerally",
+    "name": "PhoneRally",
+    "url": "https://phonerally.com/",
+    "keyword": "PhoneRally",
+    "types": ["collection", "arcade", "drawing", "bluff"],
+    "languages": ["en"],
+    "audience": ["family", "friends", "coworkers"],
+    "players": { "min": 1, "max": 16 },
+    "duration": { "min": 5, "max": 30 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": true,
+    "desc": {
+      "en": "Twenty-four party games on one TV or computer screen, with each phone as a controller: toy-car races, obstacle courses, team cooking, disc golf, drawing and bluffing. Everyone joins with a four-letter code, and computer players fill the empty spots. A few games have toilet humour.",
+      "fr": "Vingt-quatre jeux de soirée sur un même écran de télé ou d'ordinateur, chaque téléphone servant de manette : courses de petites voitures, parcours d'obstacles, cuisine en équipe, disc golf, dessin et bluff. Chacun rejoint avec un code de quatre lettres, et des joueurs ordinateur comblent les places vides. Quelques jeux ont un humour pipi-caca. En anglais.",
+      "es": "Veinticuatro juegos de fiesta en una misma pantalla de tele u ordenador, con cada móvil como mando: carreras de cochecitos, circuitos de obstáculos, cocina en equipo, disc golf, dibujo y faroles. Cada uno entra con un código de cuatro letras, y jugadores del ordenador ocupan los huecos. Algunos juegos tienen humor escatológico. En inglés."
+    },
+    "tested": null
   }
 ]
