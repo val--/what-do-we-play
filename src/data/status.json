@@ -911,5 +911,13 @@
     "lastOk": "2026-12-30",
     "lastResult": "HTTP 200",
     "added": "2026-12-30"
+  },
+  "bowshot-vr": {
+    "state": "online",
+    "fails": 0,
+    "lastChecked": "2026-12-30",
+    "lastOk": "2026-12-30",
+    "lastResult": "HTTP 200",
+    "added": "2026-12-30"
   }
 }
