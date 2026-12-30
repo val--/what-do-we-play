@@ -895,5 +895,13 @@
     "lastOk": "2026-12-30",
     "lastResult": "HTTP 200",
     "added": "2026-12-30"
+  },
+  "echo-imposter": {
+    "state": "online",
+    "fails": 0,
+    "lastChecked": "2026-12-30",
+    "lastOk": "2026-12-30",
+    "lastResult": "HTTP 200",
+    "added": "2026-12-30"
   }
 }
