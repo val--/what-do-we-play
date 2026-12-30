@@ -2252,5 +2252,23 @@
     },
     "inspiredBy": ["Undercover"],
     "tested": null
+  },
+  {
+    "id": "matchbox",
+    "name": "Matchbox",
+    "url": "https://matchboxparty.com/",
+    "keyword": "matchboxparty",
+    "types": ["collection", "quiz", "drawing", "bluff"],
+    "languages": ["en"],
+    "audience": ["family", "friends", "coworkers"],
+    "players": { "min": 1, "max": 12 },
+    "duration": { "min": 5, "max": 30 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "About thirty short games to switch between in the same room: remember a color and mix it from memory, race across Wikipedia, guess the year of a photo, draw, caption memes or bluff your way into the least crowded lift. One person opens a room and shares the link. No ads.",
+      "fr": "Une trentaine de petits jeux qu'on enchaîne dans le même salon : retenir une couleur puis la recréer de mémoire, courir d'un article Wikipédia à l'autre, deviner l'année d'une photo, dessiner, légender des mèmes ou bluffer pour monter dans l'ascenseur le moins plein. Une personne ouvre un salon et partage le lien. En anglais, sans pub.",
+      "es": "Una treintena de minijuegos que se encadenan en la misma sala: recordar un color y recrearlo de memoria, correr de un artículo de Wikipedia a otro, adivinar el año de una foto, dibujar, poner textos a memes o engañar para subir al ascensor menos lleno. Una persona abre la sala y comparte el enlace. En inglés, sin anuncios."
+    },
+    "tested": null
   }
 ]
