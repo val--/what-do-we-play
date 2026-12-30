@@ -2197,5 +2197,23 @@
       "es": "Salen letras al azar y cada uno escribe una frase graciosa, en inglés, con una palabra por letra. Las frases aparecen sin autor y el grupo vota la mejor; al llegar a 30 puntos empieza el duelo final. A partir de 13 años."
     },
     "tested": null
+  },
+  {
+    "id": "wizi",
+    "name": "Wizi",
+    "url": "https://wizigame.com/play/",
+    "keyword": "wizi",
+    "types": ["board"],
+    "languages": ["en", "de", "es", "fr", "it"],
+    "audience": ["family", "friends"],
+    "players": { "min": 3, "max": 6 },
+    "duration": { "min": 30, "max": 60 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "Each round, you bid how many tricks you will win, then try to take exactly that many. Wizards always win a trick and Jesters always lose, and one card is added per round. Private rooms with friends need no account; public matches do.",
+      "fr": "À chaque manche, on annonce combien de plis on va remporter, puis on essaie d'en faire exactement autant. Les Magiciens gagnent toujours le pli, les Bouffons le perdent, et chaque manche ajoute une carte en main. Les salons privés entre amis se jouent sans compte ; les parties publiques en demandent un.",
+      "es": "En cada ronda se apuesta cuántas bazas se van a ganar y luego hay que hacer exactamente esas. Los Magos siempre ganan la baza y los Bufones la pierden, y cada ronda suma una carta a la mano. Las salas privadas con amigos no piden cuenta; las partidas públicas sí."
+    },
+    "tested": null
   }
 ]
