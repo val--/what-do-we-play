@@ -2233,5 +2233,24 @@
       "es": "Diriges un reino en tiempo real: colocas tus tropas en formación, cargas contra el enemigo, tomas aldeas para conseguir oro y capturas su ayuntamiento. Partida por invitación en un mapa real (Francia, Europa, una isla...), de 2 a 8 reinos, por equipos o todos contra todos; los bots ocupan los puestos libres. Mejor en ordenador, con ratón."
     },
     "tested": null
+  },
+  {
+    "id": "echo-imposter",
+    "name": "Echo",
+    "url": "https://impostertv.party/",
+    "keyword": "impostertv",
+    "types": ["bluff", "words"],
+    "languages": ["en"],
+    "audience": ["family", "friends", "coworkers"],
+    "players": { "min": 3, "max": 8 },
+    "duration": { "min": 10, "max": 20 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": true,
+    "desc": {
+      "en": "Each phone shows a secret word, but the imposter gets a slightly different one, like tent instead of cabin. Everyone types a one-word clue, all clues appear on the big screen at once, then the group votes. A Phones only mode works without a shared screen.",
+      "fr": "Chaque téléphone affiche un mot secret, mais l'imposteur en reçoit un légèrement différent, comme « tente » au lieu de « cabane ». Chacun tape un indice d'un mot, tous s'affichent en même temps sur le grand écran, puis le groupe vote. Un mode « téléphones seulement » se passe d'écran commun.",
+      "es": "Cada teléfono muestra una palabra secreta, pero el impostor recibe una un poco distinta, como «tienda» en vez de «cabaña». Cada uno escribe una pista de una palabra, todas aparecen a la vez en la pantalla grande y luego el grupo vota. Un modo «solo teléfonos» funciona sin pantalla común."
+    },
+    "inspiredBy": ["Undercover"],
+    "tested": null
   }
 ]
