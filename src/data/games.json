@@ -2215,5 +2215,23 @@
       "es": "En cada ronda se apuesta cuántas bazas se van a ganar y luego hay que hacer exactamente esas. Los Magos siempre ganan la baza y los Bufones la pierden, y cada ronda suma una carta a la mano. Las salas privadas con amigos no piden cuenta; las partidas públicas sí."
     },
     "tested": null
+  },
+  {
+    "id": "terriwar",
+    "name": "Terriwar",
+    "url": "https://terriwar.io/",
+    "keyword": "terriwar",
+    "types": ["arcade"],
+    "languages": ["en"],
+    "audience": ["friends"],
+    "players": { "min": 2, "max": 8 },
+    "duration": { "min": 15, "max": 30 },
+    "free": true, "noAccount": true, "mobile": false, "sharedScreen": false,
+    "desc": {
+      "en": "Lead a kingdom in real time: drag out troop formations, charge the enemy, take villages for gold and capture their town hall. A host sets up an invite-only game on a real map with 2 to 8 kingdoms, in teams or free-for-all, and bots fill empty seats. Best on a computer with a mouse.",
+      "fr": "On dirige un royaume en temps réel : on place ses troupes en formation, on charge l'ennemi, on prend des villages pour l'or et on s'empare de son hôtel de ville. Partie sur invitation, sur une vraie carte (France, Europe, une île...), de 2 à 8 royaumes, en équipes ou chacun pour soi ; des robots prennent les places vides. Mieux sur ordinateur, à la souris.",
+      "es": "Diriges un reino en tiempo real: colocas tus tropas en formación, cargas contra el enemigo, tomas aldeas para conseguir oro y capturas su ayuntamiento. Partida por invitación en un mapa real (Francia, Europa, una isla...), de 2 a 8 reinos, por equipos o todos contra todos; los bots ocupan los puestos libres. Mejor en ordenador, con ratón."
+    },
+    "tested": null
   }
 ]
