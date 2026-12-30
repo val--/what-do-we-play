@@ -2270,5 +2270,23 @@
       "es": "Una treintena de minijuegos que se encadenan en la misma sala: recordar un color y recrearlo de memoria, correr de un artículo de Wikipedia a otro, adivinar el año de una foto, dibujar, poner textos a memes o engañar para subir al ascensor menos lleno. Una persona abre la sala y comparte el enlace. En inglés, sin anuncios."
     },
     "tested": null
+  },
+  {
+    "id": "bowshot-vr",
+    "name": "Bowshot VR",
+    "url": "https://bowshotvr.com/",
+    "keyword": "bowshotvr",
+    "types": ["arcade"],
+    "languages": ["en"],
+    "audience": ["family", "friends"],
+    "players": { "min": 2, "max": 5 },
+    "duration": { "min": 5, "max": 20 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "Two to four archers defend a raft on a river. If a teammate falls, you have seven seconds to hit the green + and bring them back. Play on a phone, a computer or a Meta Quest headset, mixed in the same game, by sharing a six-digit code. A versus mode takes up to five, with bots.",
+      "fr": "De deux à quatre archers défendent un radeau sur une rivière. Si un coéquipier tombe, on a sept secondes pour toucher le + vert et le ramener. On joue sur téléphone, sur ordinateur ou avec un casque Meta Quest, mélangés dans la même partie, en partageant un code à six chiffres. Un mode duel va jusqu'à cinq, avec des robots. En anglais.",
+      "es": "De dos a cuatro arqueros defienden una balsa en un río. Si cae un compañero, hay siete segundos para acertar al + verde y traerlo de vuelta. Se juega en el móvil, en el ordenador o con un casco Meta Quest, mezclados en la misma partida, compartiendo un código de seis cifras. Un modo versus admite hasta cinco, con bots. En inglés."
+    },
+    "tested": null
   }
 ]
