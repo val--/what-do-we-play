@@ -1,0 +1,75 @@
+name: Submissions
+
+# Pull requests opened by the submission checker (docs/submissions.md), on branches `submissions/<id>`.
+# - Closed without merging: the game's address is added to src/data/rejected.json.
+# - After anything changes games.json on main: every open submission is brought up to date,
+#   so each one can still be merged in one click.
+on:
+  pull_request:
+    types: [closed]
+  push:
+    branches: [main]
+    paths: ['src/data/games.json']
+  workflow_dispatch:
+
+concurrency:
+  group: submissions
+
+permissions:
+  contents: write
+  pull-requests: read
+
+jobs:
+  reject:
+    if: github.event_name == 'pull_request' && !github.event.pull_request.merged && startsWith(github.event.pull_request.head.ref, 'submissions/')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Add the game to rejected.json
+        env:
+          BRANCH: ${{ github.event.pull_request.head.ref }}
+        run: |
+          git fetch origin "$BRANCH"
+          node scripts/submissions.mjs reject "$BRANCH"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/rejected.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Refusé : ${BRANCH#submissions/}"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 10; done
+
+  refresh:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Update open submissions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for BRANCH in $(gh pr list --state open --base main --json headRefName --jq '.[].headRefName | select(startswith("submissions/"))'); do
+            git fetch origin "$BRANCH"
+            git checkout -B "$BRANCH" "origin/$BRANCH"
+            git merge --no-commit --no-ff origin/main || true
+            node scripts/submissions.mjs refresh "$BRANCH"
+            git add -A
+            if git diff --cached --quiet && ! git rev-parse -q --verify MERGE_HEAD >/dev/null; then
+              echo "$BRANCH already up to date"
+            else
+              git commit -m "Mise à jour avec main" && git push origin "$BRANCH"
+            fi
+            git checkout -q main
+          done

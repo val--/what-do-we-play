@@ -78,6 +78,8 @@ To have a game looked at, add its address to [docs/suggestions.md](docs/suggesti
 
 To stop a refused game from being proposed again, add its address to [src/data/rejected.json](src/data/rejected.json), for example `["https://example.io/"]`.
 
+Games suggested through the site's form are handled by a second scheduled task, which runs on the owner's computer: it tests each game itself and opens one pull request per game, on a branch `submissions/<id>`, with screenshots and a confidence index. Its instructions are in [docs/submissions.md](docs/submissions.md). Merging publishes the game; closing the pull request refuses it, and [.github/workflows/submissions.yml](.github/workflows/submissions.yml) then adds its address to `rejected.json`. The same workflow brings the other open submissions up to date after each merge, so that each one can still be merged in one click.
+
 ## Thumbnails and trademarks
 
 Game names, logos, preview images and screenshots belong to their respective owners. They are shown only to identify, describe and link to each game. If you publish one of these games and want an image removed, open an issue.
