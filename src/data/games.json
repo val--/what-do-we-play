@@ -2306,5 +2306,23 @@
       "es": "Veinticuatro juegos de fiesta en una misma pantalla de tele u ordenador, con cada móvil como mando: carreras de cochecitos, circuitos de obstáculos, cocina en equipo, disc golf, dibujo y faroles. Cada uno entra con un código de cuatro letras, y jugadores del ordenador ocupan los huecos. Algunos juegos tienen humor escatológico. En inglés."
     },
     "tested": null
+  },
+  {
+    "id": "quick-party-games",
+    "name": "Quick Party Games",
+    "url": "https://quickpartygames.com/",
+    "keyword": "party games",
+    "types": ["collection", "bluff", "board"],
+    "languages": ["en"],
+    "audience": ["family", "friends", "coworkers"],
+    "players": { "min": 2, "max": 40 },
+    "duration": { "min": 10, "max": 30 },
+    "free": true, "noAccount": false, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "Housie, bingo, Codenames, Imposter, charades, Ludo and about twenty other party games, each guest on their own phone. Free, with no ads; guests sign in with Google, Facebook or an emailed code, and a TV or shared screen can show the board.",
+      "fr": "Housie, bingo, Codenames, Imposter, charades, Ludo et une vingtaine d'autres jeux de soirée, chaque invité sur son téléphone. Gratuit et sans publicité ; les invités se connectent avec Google, Facebook ou un code reçu par e-mail, et une télé ou un écran partagé peut afficher le plateau.",
+      "es": "Housie, bingo, Codenames, Imposter, charadas, Ludo y unos veinte juegos de fiesta más, cada invitado en su teléfono. Gratis y sin anuncios; los invitados entran con Google, Facebook o un código por correo, y una TV o pantalla compartida puede mostrar el tablero."
+    },
+    "tested": null
   }
 ]
