@@ -85,9 +85,12 @@ export const filePosition = (id: string) => games.findIndex((g) => g.id === id);
 // `official` marks the version made by the game's own publisher.
 export const inspiredBy = (g: object) => (g as { inspiredBy?: string[] }).inspiredBy ?? [];
 export const isOfficial = (g: object) => (g as { official?: boolean }).official === true;
-// Drinking games are for adults only: they carry an 18+ mark, are never suggested next to other
-// games, stay out of the pages by need and out of "Pick for us" unless their kind is ticked.
-export const adultsOnly = (g: { types: string[] }) => g.types.includes('drinking');
+// Games for adults only: drinking games, and games marked `"adults": true` in games.json (poker with
+// play chips). They carry an 18+ mark, are never suggested next to other games, stay out of the pages
+// by need and out of "Pick for us" unless one of their kinds is ticked (drinking, for a drinking game).
+export const adultsOnly = (g: { types: string[] }) => g.types.includes('drinking') || (g as { adults?: boolean }).adults === true;
+// The kinds that must be ticked for "Pick for us" to draw an adults-only game.
+export const adultKinds = (g: { types: string[] }) => (g.types.includes('drinking') ? ['drinking'] : g.types);
 
 
 // Thumbnails fetched by scripts/fetch-covers.mjs; games without a file keep the coloured tile.

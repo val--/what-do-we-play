@@ -2306,5 +2306,24 @@
       "es": "Veinticuatro juegos de fiesta en una misma pantalla de tele u ordenador, con cada móvil como mando: carreras de cochecitos, circuitos de obstáculos, cocina en equipo, disc golf, dibujo y faroles. Cada uno entra con un código de cuatro letras, y jugadores del ordenador ocupan los huecos. Algunos juegos tienen humor escatológico. En inglés."
     },
     "tested": null
+  },
+  {
+    "id": "pokersofa",
+    "name": "PokerSofa",
+    "url": "https://pokersofa.com/en/",
+    "keyword": "PokerSofa",
+    "types": ["board"],
+    "adults": true,
+    "languages": ["en", "fr", "es", "de", "it", "pt"],
+    "audience": ["friends"],
+    "players": { "min": 2, "max": 90 },
+    "duration": { "min": 30, "max": 120 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "Texas Hold'em or Omaha at a private table, reached only by its link or code: a one-table Sit & Go, a tournament of up to 90, or a casual game you come and go from. Turn on your camera to read a bluff, and add bots to fill the seats. Chips are points only: nothing to buy and no prizes; 18 and over.",
+      "fr": "Du Texas Hold'em ou de l'Omaha à une table privée, qu'on rejoint seulement par son lien ou son code : Sit & Go sur une table, tournoi jusqu'à 90 joueurs ou partie libre où l'on va et vient. On allume sa caméra pour lire un bluff, et des robots complètent les places. Les jetons ne sont que des points : rien à acheter, rien à gagner ; 18 ans et plus.",
+      "es": "Texas Hold'em u Omaha en una mesa privada, a la que solo se entra con su enlace o su código: un Sit & Go de una mesa, un torneo de hasta 90 o una partida libre donde cada uno entra y sale. Se enciende la cámara para descubrir un farol, y los bots completan los asientos. Las fichas son solo puntos: nada que comprar ni premios; para mayores de 18."
+    },
+    "tested": null
   }
 ]

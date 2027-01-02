@@ -27,6 +27,7 @@ Add an entry to [src/data/games.json](src/data/games.json):
 | `id` | unique identifier, used as the key in `status.json` and as the thumbnail file name |
 | `keyword` | a word the link checker must find on the page (usually the game's name) |
 | `types` | `drawing`, `quiz`, `words`, `bluff`, `board`, `geography`, `music`, `humor`, `arcade`, `collection`, `drinking` (adults only: marked 18+, kept off the pages by need) |
+| `adults` | optional: `true` for a game for adults only that is not a drinking game (poker with play chips); marked 18+ and kept apart like drinking games |
 | `languages` | `en`, `fr`, `es`, `de`, `it`, `pt` |
 | `audience` | `kids`, `family`, `friends`, `coworkers` |
 | `players`, `duration` | minimum and maximum (duration in minutes) |
