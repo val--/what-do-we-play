@@ -520,6 +520,7 @@
     "players": { "min": 3, "max": 200 },
     "duration": { "min": 10, "max": 30 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": false,
     "desc": {
       "en": "An online buzzer for your own quiz night: the host reads the questions, everyone buzzes from their phone and the site shows who was first. You bring the questions.",
       "fr": "Un buzzer en ligne pour votre propre soirée quiz : l'hôte lit les questions, chacun buzze depuis son téléphone et le site indique qui a été le plus rapide. Les questions sont à préparer soi-même.",
@@ -537,6 +538,7 @@
     "players": { "min": 2, "max": 10 },
     "duration": { "min": 10, "max": 30 },
     "free": true, "noAccount": true, "mobile": false, "sharedScreen": true,
+    "ads": false,
     "desc": {
       "en": "Jeopardy-style quiz boards: build your own or pick one of millions made by others, show it on one screen and keep score by team. Players have no device; the host reads and awards the points.",
       "fr": "Des grilles de quiz façon Jeopardy : on crée la sienne ou on en choisit une parmi des millions, on l'affiche sur un écran et on compte les points par équipe. Les joueurs n'ont pas d'appareil ; l'hôte lit et attribue les points.",
@@ -555,6 +557,7 @@
     "players": { "min": 2, "max": 4 },
     "duration": { "min": 5, "max": 10 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": false,
     "desc": {
       "en": "Short races where the right answer makes your car, penguin or tractor go faster: times tables, sums, spelling. Children can set up a private game with a password. In English, for primary school children.",
       "fr": "De courtes courses où la bonne réponse fait avancer sa voiture, son pingouin ou son tracteur : tables de multiplication, calcul, orthographe. Les enfants peuvent créer une partie privée avec un mot de passe. En anglais, pour les élèves de primaire.",
@@ -730,6 +733,7 @@
     "players": { "min": 2, "max": 10 },
     "duration": { "min": 10, "max": 60 },
     "free": true, "noAccount": false, "mobile": true, "sharedScreen": false,
+    "ads": false,
     "desc": {
       "en": "Hundreds of board games with the rules enforced for you. Free for most games; some need one premium player at the table.",
       "fr": "Des centaines de jeux de société dont les règles sont appliquées automatiquement. Gratuit pour la plupart ; certains exigent un joueur premium à la table.",
@@ -826,6 +830,7 @@
     "players": { "min": 2, "max": 12 },
     "duration": { "min": 10, "max": 40 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": false,
     "desc": {
       "en": "Dozens of classic card games (Hearts, Spades, Rummy, Crazy Eights...) with private tables.",
       "fr": "Des dizaines de jeux de cartes classiques (Dame de pique, Rami, Huit américain...) avec tables privées.",
@@ -1076,6 +1081,7 @@
     "players": { "min": 3, "max": 8 },
     "duration": { "min": 15, "max": 30 },
     "free": false, "noAccount": true, "mobile": true, "sharedScreen": true,
+    "ads": false,
     "desc": {
       "en": "The party-pack reference. One person buys and runs the game and shares the screen; everyone else joins from a phone browser.",
       "fr": "La référence des jeux de soirée. Une personne achète et lance le jeu puis partage son écran ; les autres rejoignent depuis le navigateur de leur téléphone.",
@@ -2112,6 +2118,7 @@
     "noAccount": true,
     "mobile": true,
     "sharedScreen": false,
+    "ads": false,
     "desc": {
       "en": "Everyone gets the same question, such as a medical job, and secretly types an answer. Answers already taken are refused, and the rarer your valid answer, the deeper your drill goes. Nine modes, in English, Spanish or both.",
       "fr": "Tout le monde reçoit la même question, par exemple un métier de la santé, et tape une réponse en secret. Une réponse déjà prise est refusée, et plus la vôtre est rare, plus votre foreuse descend. Neuf modes, en anglais, en espagnol ou les deux.",
