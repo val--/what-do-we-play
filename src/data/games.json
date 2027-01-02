@@ -188,6 +188,7 @@
     "players": { "min": 2, "max": 12 },
     "duration": { "min": 5, "max": 20 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": false,
     "desc": {
       "en": "A single room with a dozen party games: drawing, quiz, word and bluffing games.",
       "fr": "Un seul salon et une douzaine de jeux de soirée : dessin, quiz, mots et bluff.",
@@ -284,6 +285,7 @@
     "players": { "min": 5, "max": 20 },
     "duration": { "min": 15, "max": 40 },
     "free": true, "noAccount": false, "mobile": true, "sharedScreen": false,
+    "ads": false,
     "desc": {
       "en": "Online Werewolf with many roles, text or voice games.",
       "fr": "Le Loup-garou en ligne, avec de nombreux rôles, en parties écrites ou vocales.",
@@ -401,6 +403,7 @@
     "players": { "min": 2, "max": 6 },
     "duration": { "min": 10, "max": 30 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "A French take on Wordle in the style of the TV show Motus: create a private room, share the link and race to find the same words. Free rooms hold 6 players; bigger rooms need the host to be a paying supporter.",
       "fr": "Le Motus en ligne : on crée un salon privé, on partage le lien et tout le monde cherche les mêmes mots le plus vite possible. Les salons gratuits accueillent 6 joueurs ; au-delà, l'hôte doit être membre payant.",
@@ -461,6 +464,7 @@
     "players": { "min": 2, "max": 40 },
     "duration": { "min": 10, "max": 30 },
     "free": false, "noAccount": false, "mobile": true, "sharedScreen": true,
+    "ads": false,
     "desc": {
       "en": "The classic live quiz: the host shares the questions on screen, players answer on their phones. Host account needed; the free plan is limited.",
       "fr": "Le quiz en direct classique : l'hôte affiche les questions, les joueurs répondent sur leur téléphone. Compte nécessaire pour l'hôte ; l'offre gratuite est limitée.",
@@ -479,6 +483,7 @@
     "players": { "min": 2, "max": 60 },
     "duration": { "min": 10, "max": 20 },
     "free": true, "noAccount": false, "mobile": true, "sharedScreen": true,
+    "ads": false,
     "desc": {
       "en": "Quizzes wrapped in mini-games, popular in classrooms. The host needs an account.",
       "fr": "Des quiz habillés en mini-jeux, très utilisés en classe. L'hôte a besoin d'un compte.",
@@ -497,6 +502,7 @@
     "players": { "min": 2, "max": 50 },
     "duration": { "min": 10, "max": 30 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": true,
+    "ads": false,
     "desc": {
       "en": "Trivia and party games for video calls: one person shares the screen, everyone joins from their phone.",
       "fr": "Quiz et jeux de soirée pour la visio : une personne partage son écran, les autres rejoignent sur leur téléphone.",
@@ -930,6 +936,7 @@
     "players": { "min": 2, "max": 4 },
     "duration": { "min": 10, "max": 30 },
     "free": true, "noAccount": false, "mobile": false, "sharedScreen": false,
+    "ads": false,
     "desc": {
       "en": "A virtual table with over 2,500 modern board games; you move the pieces yourself, rules are not enforced. Many games are free, others need a subscription; the host needs an account. Best on a computer.",
       "fr": "Une table virtuelle avec plus de 2 500 jeux de société modernes ; on déplace soi-même les pièces, les règles ne sont pas appliquées. Beaucoup de jeux sont gratuits, d'autres demandent un abonnement ; l'hôte a besoin d'un compte. À privilégier sur ordinateur.",
@@ -992,6 +999,7 @@
     "players": { "min": 2, "max": 20 },
     "duration": { "min": 5, "max": 15 },
     "free": true, "noAccount": true, "mobile": false, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "Minimalist top-down football: push the ball, score, argue about it. Keyboard required.",
       "fr": "Du football minimaliste vu de dessus : pousser le ballon, marquer, contester. Clavier nécessaire.",
@@ -1085,6 +1093,7 @@
     "players": { "min": 2, "max": 4 },
     "duration": { "min": 10, "max": 30 },
     "free": false, "noAccount": true, "mobile": true, "sharedScreen": true,
+    "ads": true,
     "desc": {
       "en": "Racing, sports and party games on one big screen, with each phone as a controller. The free version takes two players with breaks; the Hero subscription, held by one person, unlocks more players and games.",
       "fr": "Des jeux de course, de sport et de soirée sur un grand écran, chaque téléphone servant de manette. La version gratuite se limite à deux joueurs avec des pauses ; l'abonnement Hero, pris par une seule personne, débloque le reste.",
@@ -1104,6 +1113,7 @@
     "players": { "min": 3, "max": 50 },
     "duration": { "min": 10, "max": 30 },
     "free": false, "noAccount": false, "mobile": true, "sharedScreen": false,
+    "ads": false,
     "desc": {
       "en": "Icebreakers and meeting games built for remote teams. Partly paid; the host needs an account.",
       "fr": "Brise-glaces et jeux de réunion conçus pour les équipes à distance. En partie payant ; l'hôte a besoin d'un compte.",
@@ -1242,6 +1252,7 @@
     "players": { "min": 2, "max": 10 },
     "duration": { "min": 10, "max": 30 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": false,
     "desc": {
       "en": "A French music blind test: type the title and the artist of each clip before the others. Free and without sign-up; create a private game and send the link to your friends.",
       "fr": "Un blind test musical français : il faut taper le titre et l'artiste de chaque extrait avant les autres. Gratuit et sans inscription ; on crée une partie privée et on envoie le lien à ses amis.",
@@ -1319,6 +1330,7 @@
     "players": { "min": 2, "max": 2 },
     "duration": { "min": 35, "max": 45 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": false,
     "desc": {
       "en": "A free cooperative escape room for two: each player sees a different screen and has to describe it to the other to solve the puzzles. Allow about 45 minutes and a voice call alongside. Easier to read on a computer or tablet.",
       "fr": "Une salle d'évasion coopérative et gratuite pour deux : chacun voit un écran différent et doit le décrire à l'autre pour résoudre les énigmes. Compter environ 45 minutes, avec un appel vocal à côté. Plus lisible sur ordinateur ou tablette.",
@@ -1337,6 +1349,7 @@
     "players": { "min": 2, "max": 8 },
     "duration": { "min": 15, "max": 25 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": true,
+    "ads": false,
     "desc": {
       "en": "A party console in the browser: a computer or TV shows short action games (races, arenas, platforms) and each phone becomes the gamepad. Free for now, no sign-up; up to 8 players.",
       "fr": "Une console de soirée dans le navigateur : un ordinateur ou une télé affiche de courts jeux d'action (courses, arènes, plateformes) et chaque téléphone sert de manette. Gratuit pour l'instant, sans inscription ; jusqu'à 8 joueurs.",
@@ -1375,6 +1388,7 @@
     "players": { "min": 3, "max": 20 },
     "duration": { "min": 10, "max": 20 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": false,
     "desc": {
       "en": "Everyone gets the same secret word except one imposter, who has to bluff through the clue rounds and survive the vote. Free, no account; up to 20 players, each on their own device.",
       "fr": "Tout le monde reçoit le même mot secret sauf un imposteur, qui doit bluffer pendant les tours d'indices et échapper au vote. Gratuit, sans compte ; jusqu'à 20 joueurs, chacun sur son appareil.",
@@ -1452,6 +1466,7 @@
     "players": { "min": 2, "max": 10 },
     "duration": { "min": 5, "max": 10 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": false,
     "desc": {
       "en": "A French party game: each round is a different quick mini-game (quiz, reflexes, estimates) played on your own phone, with a TV as an optional recap screen. Free; an account is only needed to keep scores and appear on the leaderboard.",
       "fr": "Un party game français : chaque manche est un mini-jeu différent et rapide (quiz, réflexes, estimations) joué sur son propre téléphone, la télé étant un écran récap facultatif. Gratuit ; un compte ne sert qu'à garder ses scores et à figurer au classement.",
@@ -1490,6 +1505,7 @@
     "players": { "min": 2, "max": 8 },
     "duration": { "min": 10, "max": 30 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": true,
+    "ads": true,
     "desc": {
       "en": "Put the page on the TV (or a laptop plugged into it), scan the QR code and play short party mini-games with your phone as the controller. Bots fill empty seats, so two people are enough.",
       "fr": "On ouvre la page sur la télé (ou un ordinateur branché dessus), on scanne le QR code et on joue à de courts mini-jeux de soirée avec son téléphone comme manette. Des robots occupent les places vides : deux personnes suffisent.",
@@ -1642,6 +1658,7 @@
     "players": { "min": 3, "max": 16 },
     "duration": { "min": 10, "max": 20 },
     "free": false, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": false,
     "desc": {
       "en": "Two players draw the same word at once on their phones, the others guess, then everyone votes for the best drawing. Three games are free without an account, six more with one, then a 72-hour pass is paid.",
       "fr": "Deux joueurs dessinent le même mot en même temps sur leur téléphone, les autres devinent, puis tout le monde vote pour le meilleur dessin. Trois parties gratuites sans compte, six de plus avec un compte, puis un pass de 72 heures payant.",
@@ -1717,6 +1734,7 @@
     "players": { "min": 2, "max": 30 },
     "duration": { "min": 15, "max": 25 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "About sixty ready-made quizzes on general knowledge, music, film, science or sport. Questions also show on each phone, so it works remotely. The site has eight party games too, such as Undercover.",
       "fr": "Une soixantaine de quiz prêts à jouer : culture générale, musique, cinéma, sciences, sport. Les questions s'affichent aussi sur chaque téléphone, donc on peut jouer à distance. Le site propose aussi huit jeux de soirée, comme Undercover.",
@@ -1792,6 +1810,7 @@
     "players": { "min": 2, "max": 20 },
     "duration": { "min": 5, "max": 15 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "A category appears, such as animals that lay eggs, and everyone types as many answers as they can in 30 seconds. Rare answers score more, but two players with the same one split its points. Free.",
       "fr": "Une catégorie s'affiche, par exemple les animaux qui pondent des œufs, et chacun tape un maximum de réponses en 30 secondes. Les réponses rares rapportent plus, mais deux joueurs qui donnent la même se partagent les points. Gratuit.",
@@ -1810,6 +1829,7 @@
     "players": { "min": 2, "max": 12 },
     "duration": { "min": 10, "max": 45 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": false,
     "desc": {
       "en": "A drinking game for adults around one table, each on their own phone. Rounds come from 22 short games: reflexes, memory, Most Likely To, fake facts. Sips can be swapped for water or kept as points.",
       "fr": "Un jeu à boire pour adultes autour d'une même table, chacun sur son téléphone. Les manches viennent de 22 petits jeux : réflexes, mémoire, « qui serait le plus capable de… », fausses anecdotes. Les gorgées peuvent devenir de l'eau ou de simples points.",
@@ -1866,6 +1886,7 @@
     "players": { "min": 2, "max": 8 },
     "duration": { "min": 3, "max": 10 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": false,
     "desc": {
       "en": "A cartoon 3D arena shooter where everyone carries a rocket launcher, with the jumpy feel of Quake III. Launch pads throw you into the air. To play together, choose “Invite friends” in the menu and send the link.",
       "fr": "Un jeu de tir 3D cartoon où tout le monde a un lance-roquettes, avec les sauts nerveux de Quake III. Des tremplins vous projettent en l'air. Pour jouer ensemble, choisissez « Invite friends » dans le menu et envoyez le lien.",
@@ -1980,6 +2001,7 @@
     "players": { "min": 2, "max": 12 },
     "duration": { "min": 10, "max": 30 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "Short party games in rounds: quiz, never have I ever, draw and guess, and a secret agent who has to bluff. Some rounds are for players in the same room. Most games are free; premium packs are paid.",
       "fr": "De petits jeux de soirée en manches : quiz, « je n'ai jamais », dessin à deviner et un agent secret qui doit bluffer. Certaines manches se jouent dans la même pièce. La plupart des jeux sont gratuits ; des packs premium sont payants.",
@@ -2053,6 +2075,7 @@
     "noAccount": true,
     "mobile": true,
     "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "One player secretly picks three of nine cards, such as their midnight snacks, and everyone else guesses them on their own phone. Each match scores a point, and everyone takes a turn in the spotlight.",
       "fr": "Un joueur choisit en secret trois cartes sur neuf, par exemple ses grignotages de minuit, et les autres les devinent sur leur téléphone. Chaque bonne réponse rapporte un point, et chacun passe à son tour sur la sellette.",
@@ -2125,6 +2148,7 @@
     "noAccount": true,
     "mobile": true,
     "sharedScreen": false,
+    "ads": false,
     "desc": {
       "en": "Race your friends through a 3D city: circuit races, drift battles, tandem runs and drag races. Pick a free car, create a private party and share the link. Other cars are ghosts, so nobody can push you off the road.",
       "fr": "Des courses de voitures entre amis dans une ville en 3D : circuit, drift, tandem ou accélération. On choisit une voiture gratuite, on crée une partie privée et on partage le lien. Les autres voitures sont des fantômes : personne ne peut vous sortir de la route.",
@@ -2274,6 +2298,7 @@
     "players": { "min": 3, "max": 12 },
     "duration": { "min": 15, "max": 30 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": true,
+    "ads": false,
     "desc": {
       "en": "Random letters appear, and everyone writes a funny phrase with one word per letter, like CAT for Cats Avoid Taxes. Lines are shown unsigned and the room votes for the best; the first to 30 points reaches the final face-off. For ages 13 and up.",
       "fr": "Des lettres sont tirées au hasard, et chacun écrit une phrase drôle avec un mot par lettre, en anglais. Les phrases s'affichent sans nom d'auteur et le groupe vote pour la meilleure ; à 30 points, on passe au duel final. À partir de 13 ans.",
