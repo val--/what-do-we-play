@@ -2325,5 +2325,23 @@
       "es": "Texas Hold'em u Omaha en una mesa privada, a la que solo se entra con su enlace o su código: un Sit & Go de una mesa, un torneo de hasta 90 o una partida libre donde cada uno entra y sale. Se enciende la cámara para descubrir un farol, y los bots completan los asientos. Las fichas son solo puntos: nada que comprar ni premios; para mayores de 18."
     },
     "tested": null
+  },
+  {
+    "id": "boxtina",
+    "name": "Boxtina",
+    "url": "https://www.boxtina.com/",
+    "keyword": "boxtina",
+    "types": ["words"],
+    "languages": ["en"],
+    "audience": ["family", "friends", "coworkers"],
+    "players": { "min": 1, "max": 24 },
+    "duration": { "min": 5, "max": 10 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "desc": {
+      "en": "Everyone gets the same letters and races to make three, four, then five words before the box seals. Stack your words so that the columns spell extra words, and find rarer ones: words others also found score less. Free with ads; join by link or code.",
+      "fr": "Tout le monde reçoit les mêmes lettres et doit former trois, quatre puis cinq mots avant que la boîte se ferme. On empile ses mots pour que les colonnes en forment d'autres, et on cherche les plus rares : un mot trouvé aussi par les autres rapporte moins. Gratuit avec publicités ; on rejoint par lien ou par code. En anglais.",
+      "es": "Todos reciben las mismas letras y compiten por formar tres, cuatro y luego cinco palabras antes de que se cierre la caja. Se apilan las palabras para que las columnas formen otras, y conviene buscar las más raras: una palabra que otros también encontraron vale menos. Gratis con anuncios; se entra con enlace o código. En inglés."
+    },
+    "tested": null
   }
 ]
