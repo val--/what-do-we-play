@@ -39,6 +39,7 @@ Create a branch `submissions/<id>` from an up-to-date main, where `<id>` is the 
 
 - Append the entry to src/data/games.json as the last element, in the exact style of the existing entries (see docs/scout.md section 4 and README.md for the fields). Edit the file as text: keep its layout, never rewrite it through JSON.stringify. `tested` is null.
 - Descriptions: two or three short sentences, starting with what you do in the game. Never open with a stock sentence such as "The host opens a room…". Do not copy the maker's text. FR and ES say the language when the game is English only ("En anglais.").
+- `ads`: `true` when you saw ads, an ad consent dialog or ad network requests during your test; `false` when you played a round and saw none.
 - Cover: `public/covers/<id>.webp`, 480×300, from the site's og:image. Show the image WHOLE, never cut at the sides: a blurred, darkened copy as the background and the image fitted inside on top (sharp: background `resize(480,300,{fit:'cover'}).blur(18).modulate({brightness:0.7})`, image `resize(480,300,{fit:'inside'})`, centred, webp quality 84). Without a usable og:image, take a screenshot of the game itself. Look at the result before committing it.
 - Screenshots: 3 or 4 from your own test (a round in progress, the room with its code, the phone controller), placed in `screenshots/<id>/` then turned into `public/shots/<id>-<n>.webp` by `npm run shots`. Look at each one: nothing unsuitable, no real names, no faces, no other people's chat messages.
 - Run `npm run build`; it must succeed.

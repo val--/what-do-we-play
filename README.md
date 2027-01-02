@@ -32,6 +32,7 @@ Add an entry to [src/data/games.json](src/data/games.json):
 | `audience` | `kids`, `family`, `friends`, `coworkers` |
 | `players`, `duration` | minimum and maximum (duration in minutes) |
 | `free`, `noAccount`, `mobile`, `sharedScreen` | practical criteria |
+| `ads` | `true` when the game's site shows ads, `false` when it shows none; left out while nobody has checked. Only games with `false` pass the "No ads" filter |
 | `desc` | two or three short sentences, starting with what you do in the game, in every language of the site (`en`, `fr`, `es`) |
 | `inspiredBy`, `official` | optional: the published games this one is an online version of (`["Wavelength"]`), and `true` when it is the publisher's own version |
 | `tested` | date of the last hands-on test (`null` until someone has actually played) |

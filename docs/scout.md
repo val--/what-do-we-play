@@ -78,6 +78,7 @@ Before writing an entry, fetch the game's home page AND, when they exist, its pr
 - needs one shared screen
 - minimum and maximum number of players
 - interface languages
+- ads: whether the site shows ads (ad slots, an ad consent dialog, ad network scripts such as Google AdSense in the page)
 
 When you find no supporting statement for a fact, you MUST use its default below. Never fill a field from what seems likely.
 
@@ -87,6 +88,7 @@ When you find no supporting statement for a fact, you MUST use its default below
 - `sharedScreen`: true.
 - `players.max`: the lowest figure you saw anywhere; if you saw none, 4.
 - `languages`: only the languages you actually saw in the interface or in a language selector.
+- `ads`: `true` when you saw ads or ad network scripts, `false` only when you opened the game itself and saw none; leave the field out when you could not tell.
 - `duration`: a range based on what the site or a source says about the length of one round or game; if nothing is said, 10 to 30.
 
 `url` must be the address a visitor opens to start or join a game. If the home page is a technical or redirect page, find the real entry address and fetch it.

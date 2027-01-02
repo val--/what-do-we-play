@@ -5,7 +5,7 @@ import Base from './Base.astro';
 import GameCard from './GameCard.astro';
 import Icon from './Icon.astro';
 import { strings, perLocale, type Locale } from '../i18n';
-import { covers, isClassic, range, formatDate, gamePath, similar, shotsOf, inspiredBy, isOfficial, adultsOnly, type Entry } from '../catalogue';
+import { covers, isClassic, range, formatDate, gamePath, similar, shotsOf, inspiredBy, isOfficial, adultsOnly, hasAds, type Entry } from '../catalogue';
 import { published, likePages, pathOf } from '../landings';
 
 interface Props { locale: Locale; g: Entry }
@@ -30,6 +30,7 @@ const practical: [boolean, string][] = [
   g.noAccount ? [true, t.fact.noAccount] : [false, t.fact.needsAccount],
   g.mobile ? [true, t.fact.anyDevice] : [false, t.fact.computerOnly],
   g.sharedScreen ? [false, t.fact.screenNeeded] : [true, t.flags.noscreen],
+  ...(hasAds(g) === undefined ? [] : [hasAds(g) ? [false, t.fact.ads] : [true, t.fact.noAds]] as [boolean, string][]),
 ];
 // Each game it is inspired by, with its "games like …" page when there is one.
 const origins = inspiredBy(g).map((name) => ({ name, page: likePages.find((l) => l.like === name) }));

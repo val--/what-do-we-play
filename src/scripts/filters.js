@@ -13,7 +13,7 @@ const countMore = () => more.querySelectorAll('input:checked').length;
 const langSwitches = [...document.querySelectorAll('[data-lang-switch]')].map((link) => ({ link, href: link.getAttribute('href') }));
 
 const GROUPS = { for: 'for', lang: 'langs', type: 'types' };
-const FLAGS = ['free', 'noaccount', 'phone', 'noscreen'];
+const FLAGS = ['free', 'noaccount', 'phone', 'noscreen', 'noads'];
 const list = document.getElementById('games');
 const sort = document.getElementById('sort');
 const search = document.getElementById('q');

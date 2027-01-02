@@ -88,7 +88,7 @@ const durations = [10, 20, 30];
         </div>
       </fieldset>
       <div class="flags">
-        {(['free', 'noaccount', 'phone', 'noscreen'] as const).map((f) => <label class="box"><input type="checkbox" name={f} value="1" /><span>{t.flags[f]}</span></label>)}
+        {(['free', 'noaccount', 'phone', 'noscreen', 'noads'] as const).map((f) => <label class="box"><input type="checkbox" name={f} value="1" /><span>{t.flags[f]}</span></label>)}
         <label class="box favs"><input type="checkbox" name="favs" value="1" /><span><Icon name="heart" />{t.favOnly}</span></label>
       </div>
     </details>

@@ -89,6 +89,8 @@ export const isOfficial = (g: object) => (g as { official?: boolean }).official 
 // play chips). They carry an 18+ mark, are never suggested next to other games, stay out of the pages
 // by need and out of "Pick for us" unless one of their kinds is ticked (drinking, for a drinking game).
 export const adultsOnly = (g: { types: string[] }) => g.types.includes('drinking') || (g as { adults?: boolean }).adults === true;
+// Ads on the game's site: true, false, or undefined while nobody has checked (`ads` in games.json).
+export const hasAds = (g: object) => (g as { ads?: boolean }).ads;
 // The kinds that must be ticked for "Pick for us" to draw an adults-only game.
 export const adultKinds = (g: { types: string[] }) => (g.types.includes('drinking') ? ['drinking'] : g.types);
 

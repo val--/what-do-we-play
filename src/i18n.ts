@@ -56,7 +56,7 @@ export const strings = {
     inLang: 'Language',
     kind: 'Kind of game',
     also: 'Practical',
-    flags: { free: 'Free', noaccount: 'No sign-up', phone: 'On a phone', noscreen: 'No screen sharing' },
+    flags: { free: 'Free', noaccount: 'No sign-up', phone: 'On a phone', noscreen: 'No screen sharing', noads: 'No ads' },
     audience: { kids: 'Kids', family: 'Family', friends: 'Friends', coworkers: 'Coworkers' },
     types: {
       drawing: 'drawing', quiz: 'quiz', words: 'words', bluff: 'bluffing', board: 'board & cards',
@@ -78,6 +78,7 @@ export const strings = {
     account: 'sign-up needed',
     noPhone: 'computer only',
     screen: 'screen sharing',
+    ads: 'ads',
     play: 'Play',
     offline: 'Offline',
     offlineSince: (d: string) => `not responding since ${d}`,
@@ -101,7 +102,7 @@ export const strings = {
     shotsAll: (n: number) => `See all ${n} screenshots`, shotClose: 'Close', shotPrev: 'Previous screenshot', shotNext: 'Next screenshot',
     fact: {
       inspiredBy: 'Inspired by', officialOf: 'Official version of',
-      adults: 'Adults only (18+)', paid: 'Paid', noAccount: 'No sign-up', needsAccount: 'Sign-up needed',
+      adults: 'Adults only (18+)', paid: 'Paid', noAccount: 'No sign-up', needsAccount: 'Sign-up needed', ads: 'Ads', noAds: 'No ads',
       anyDevice: 'Computer and phone', computerOnly: 'Computer only', screenNeeded: 'Screen sharing needed',
     },
     langNav: 'Language',
@@ -142,7 +143,7 @@ export const strings = {
     inLang: 'Langue',
     kind: 'Type de jeu',
     also: 'Pratique',
-    flags: { free: 'Gratuit', noaccount: 'Sans compte', phone: 'Sur mobile', noscreen: "Sans partage d'écran" },
+    flags: { free: 'Gratuit', noaccount: 'Sans compte', phone: 'Sur mobile', noscreen: "Sans partage d'écran", noads: 'Sans publicité' },
     audience: { kids: 'Enfants', family: 'Famille', friends: 'Amis', coworkers: 'Collègues' },
     types: {
       drawing: 'dessin', quiz: 'quiz', words: 'mots', bluff: 'bluff', board: 'plateau & cartes',
@@ -164,6 +165,7 @@ export const strings = {
     account: 'inscription requise',
     noPhone: 'ordinateur seulement',
     screen: "partage d'écran",
+    ads: 'publicités',
     play: 'Jouer',
     offline: 'Hors ligne',
     offlineSince: (d: string) => `ne répond plus depuis le ${d}`,
@@ -186,7 +188,7 @@ export const strings = {
     shotsAll: (n: number) => `Voir les ${n} captures`, shotClose: 'Fermer', shotPrev: 'Capture précédente', shotNext: 'Capture suivante',
     fact: {
       inspiredBy: 'Inspiré de', officialOf: 'Version officielle de',
-      adults: 'Adultes uniquement (18+)', paid: 'Payant', noAccount: 'Sans inscription', needsAccount: 'Inscription requise',
+      adults: 'Adultes uniquement (18+)', paid: 'Payant', noAccount: 'Sans inscription', needsAccount: 'Inscription requise', ads: 'Publicités', noAds: 'Sans publicité',
       anyDevice: 'Ordinateur et téléphone', computerOnly: 'Ordinateur seulement', screenNeeded: "Partage d'écran nécessaire",
     },
     langNav: 'Langue',
@@ -227,7 +229,7 @@ export const strings = {
     inLang: 'Idioma',
     kind: 'Tipo de juego',
     also: 'Práctico',
-    flags: { free: 'Gratis', noaccount: 'Sin registro', phone: 'En el teléfono', noscreen: 'Sin compartir pantalla' },
+    flags: { free: 'Gratis', noaccount: 'Sin registro', phone: 'En el teléfono', noscreen: 'Sin compartir pantalla', noads: 'Sin anuncios' },
     audience: { kids: 'Niños', family: 'Familia', friends: 'Amigos', coworkers: 'Compañeros de trabajo' },
     types: {
       drawing: 'dibujo', quiz: 'quiz', words: 'palabras', bluff: 'engaño', board: 'tablero y cartas',
@@ -249,6 +251,7 @@ export const strings = {
     account: 'registro obligatorio',
     noPhone: 'solo en PC',
     screen: 'compartir pantalla',
+    ads: 'anuncios',
     play: 'Jugar',
     offline: 'Fuera de línea',
     offlineSince: (d: string) => `no responde desde el ${d}`,
@@ -271,7 +274,7 @@ export const strings = {
     shotsAll: (n: number) => `Ver las ${n} capturas`, shotClose: 'Cerrar', shotPrev: 'Captura anterior', shotNext: 'Captura siguiente',
     fact: {
       inspiredBy: 'Inspirado en', officialOf: 'Versión oficial de',
-      adults: 'Solo para adultos (+18)', paid: 'De pago', noAccount: 'Sin registro', needsAccount: 'Registro obligatorio',
+      adults: 'Solo para adultos (+18)', paid: 'De pago', noAccount: 'Sin registro', needsAccount: 'Registro obligatorio', ads: 'Con anuncios', noAds: 'Sin anuncios',
       anyDevice: 'PC y teléfono', computerOnly: 'Solo en PC', screenNeeded: 'Hay que compartir pantalla',
     },
     langNav: 'Idioma',

@@ -10,6 +10,7 @@
     "players": { "min": 2, "max": 20 },
     "duration": { "min": 10, "max": 20 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "One player draws a word and the others race to guess it in the chat; quick answers score more. In a private room you pick the language, the drawing time and your own words.",
       "fr": "Un joueur dessine un mot, les autres le devinent dans le chat, et les plus rapides marquent plus de points. En salon privé, on choisit la langue, le temps de dessin et ses propres mots.",
@@ -67,6 +68,7 @@
     "players": { "min": 2, "max": 16 },
     "duration": { "min": 10, "max": 20 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "A simple draw-and-guess game with private rooms.",
       "fr": "Un jeu de dessin à deviner tout simple, avec salons privés.",
@@ -86,6 +88,7 @@
     "players": { "min": 2, "max": 16 },
     "duration": { "min": 10, "max": 20 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "Draw-and-guess with richer drawing tools and custom word lists.",
       "fr": "Dessin à deviner avec des outils de dessin plus riches et des listes de mots personnalisées.",
@@ -197,6 +200,7 @@
     "players": { "min": 2, "max": 12 },
     "duration": { "min": 5, "max": 20 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "A collection of small multiplayer games: drawing, hangman, chess, checkers and more.",
       "fr": "Une collection de petits jeux à plusieurs : dessin, pendu, échecs, dames et d'autres.",
@@ -233,6 +237,7 @@
     "players": { "min": 3, "max": 20 },
     "duration": { "min": 10, "max": 30 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "Social deduction games (Spyfall, Avalon, Codewords, Werewolf...) played on everyone's phone.",
       "fr": "Jeux de déduction sociale (Spyfall, Avalon, Codewords, Loup-garou...) joués sur le téléphone de chacun.",
@@ -252,6 +257,7 @@
     "players": { "min": 3, "max": 12 },
     "duration": { "min": 5, "max": 15 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "Everyone knows the location except the spy, who must work it out from the questions asked.",
       "fr": "Tout le monde connaît le lieu sauf l'espion, qui doit le deviner à partir des questions posées.",
@@ -347,6 +353,7 @@
     "players": { "min": 2, "max": 20 },
     "duration": { "min": 10, "max": 20 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "One letter, several categories, a timer: find a word for each before time runs out.",
       "fr": "Le petit bac : une lettre, plusieurs catégories, un chrono, et un mot à trouver pour chacune.",
@@ -366,6 +373,7 @@
     "players": { "min": 2, "max": 10 },
     "duration": { "min": 5, "max": 10 },
     "free": true, "noAccount": true, "mobile": false, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "A typing race: invite friends to a private track and see who types the quote fastest.",
       "fr": "Une course de frappe au clavier : on invite ses amis sur une piste privée, le plus rapide gagne.",
@@ -550,6 +558,7 @@
     "players": { "min": 2, "max": 20 },
     "duration": { "min": 10, "max": 20 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "A music blind test: guess the song or the artist faster than the others.",
       "fr": "Un blind test musical : trouver le titre ou l'artiste plus vite que les autres.",
@@ -567,6 +576,7 @@
     "players": { "min": 2, "max": 4 },
     "duration": { "min": 10, "max": 30 },
     "free": true, "noAccount": false, "mobile": false, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "A French multiplayer music blind test with themed rooms (2000s, Disney, French songs, rock...). Free and volunteer-run, but everyone needs a free account to play; you can then create a private room and give its name or password to your friends.",
       "fr": "Un blind test musical multijoueur avec des salles à thème (années 2000, Disney, chanson française, rock...). Gratuit et tenu par des bénévoles, mais chaque joueur doit créer un compte gratuit ; on peut ensuite créer une salle privée et donner son nom ou son mot de passe à ses amis.",
@@ -601,6 +611,7 @@
     "players": { "min": 2, "max": 20 },
     "duration": { "min": 15, "max": 20 },
     "free": true, "noAccount": false, "mobile": true, "sharedScreen": true,
+    "ads": true,
     "desc": {
       "en": "A French music blind test where each phone becomes a buzzer: the host's device plays the 30 clips, everyone else joins with a code and no sign-up. The host needs a free account to create a game.",
       "fr": "Un blind test musical où le téléphone de chacun sert de buzzer : l'appareil de l'hôte diffuse les 30 extraits, les autres rejoignent avec un code, sans inscription. L'hôte doit créer un compte gratuit pour lancer une partie.",
@@ -622,6 +633,7 @@
     "players": { "min": 2, "max": 20 },
     "duration": { "min": 10, "max": 30 },
     "free": false, "noAccount": false, "mobile": true, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "Dropped somewhere in Street View, guess where you are. Party mode requires a paid subscription for the host.",
       "fr": "Lâché quelque part dans Street View, il faut deviner où l'on est. Le mode groupe demande un abonnement payant pour l'hôte.",
@@ -676,6 +688,7 @@
     "players": { "min": 2, "max": 250 },
     "duration": { "min": 10, "max": 30 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "The successor to City Guesser: watch a video walk through a city somewhere in the world and guess where it is on the map. Create a room, share the six-digit code, up to 250 players.",
       "fr": "Le successeur de City Guesser : on regarde une promenade filmée dans une ville quelque part dans le monde et on devine où elle se trouve sur la carte. On crée un salon, on partage le code à six chiffres, jusqu'à 250 joueurs.",
@@ -714,6 +727,7 @@
     "players": { "min": 2, "max": 4 },
     "duration": { "min": 30, "max": 60 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "A settlers-style board game of trading and building, playable as a guest.",
       "fr": "Un jeu de plateau de commerce et de construction à la manière des colons, jouable en invité.",
@@ -733,6 +747,7 @@
     "players": { "min": 2, "max": 6 },
     "duration": { "min": 30, "max": 60 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "A property-trading board game in the browser: buy cities, build, bankrupt your friends.",
       "fr": "Un jeu de plateau d'achat de propriétés dans le navigateur : acheter des villes, construire, ruiner ses amis.",
@@ -752,6 +767,7 @@
     "players": { "min": 2, "max": 2 },
     "duration": { "min": 5, "max": 10 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "Pen-and-paper classics for two: tic-tac-toe, battleship, connect four, with tournaments for groups.",
       "fr": "Les classiques papier-crayon à deux : morpion, bataille navale, puissance 4, avec des tournois pour les groupes.",
@@ -824,6 +840,7 @@
     "players": { "min": 2, "max": 2 },
     "duration": { "min": 10, "max": 30 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": false,
     "desc": {
       "en": "Free chess with no ads: create a game, send the link to a friend and play, no sign-up needed.",
       "fr": "Des échecs gratuits et sans publicité : on crée une partie, on envoie le lien à un ami et on joue, sans inscription.",
@@ -841,6 +858,7 @@
     "players": { "min": 2, "max": 8 },
     "duration": { "min": 10, "max": 30 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "Around forty board and card games (Azul, Yahtzee, Uno-style, Hearts, Ludo...): pick a room name, share it, and everyone plays on their own device. Free with light ads.",
       "fr": "Une quarantaine de jeux de plateau et de cartes (Azul, Yahtzee, façon Uno, Dame de pique, petits chevaux...) : on choisit un nom de salon, on le partage, et chacun joue sur son appareil. Gratuit, avec un peu de publicité.",
@@ -876,6 +894,7 @@
     "players": { "min": 2, "max": 4 },
     "duration": { "min": 10, "max": 30 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "Classic card and board games (Hearts, Spades, Rummy, Yahtzee, Backgammon...) with no login: create a private table and share it with friends. Paid for by ads.",
       "fr": "Des classiques de cartes et de plateau (Dame de pique, Rami, Yahtzee, Backgammon...) sans connexion : on crée une table privée et on la partage avec ses amis. Financé par la publicité.",
@@ -971,6 +990,7 @@
     "players": { "min": 2, "max": 8 },
     "duration": { "min": 5, "max": 15 },
     "free": true, "noAccount": true, "mobile": false, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "Physics brawls: bump the other balls off the level. Keyboard required.",
       "fr": "Des bagarres physiques : pousser les autres billes hors du niveau. Clavier nécessaire.",
@@ -989,6 +1009,7 @@
     "players": { "min": 2, "max": 8 },
     "duration": { "min": 5, "max": 10 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "Three-minute kart battles with cartoon weapons, in private rooms.",
       "fr": "Des batailles de karts de trois minutes avec des armes de dessin animé, en salons privés.",
@@ -1080,6 +1101,7 @@
     "players": { "min": 2, "max": 200 },
     "duration": { "min": 10, "max": 30 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "Dropped at a random spot on Street View, everyone guesses where they are on a map. Free with ads; the host shares a link to start a private party.",
       "fr": "Déposé au hasard dans Street View, chacun devine sur une carte où il se trouve. Gratuit avec publicités ; l'hôte partage un lien pour lancer une partie privée.",
@@ -1100,6 +1122,7 @@
     "players": { "min": 2, "max": 10 },
     "duration": { "min": 5, "max": 10 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "A category appears and everyone types an answer in turn to pass the pufferfish before it pops; rarer answers earn extra lives. Free with ads; host a room and share its four-letter code.",
       "fr": "Une catégorie s'affiche et chacun tape une réponse à son tour pour passer le poisson-globe avant qu'il n'éclate ; les réponses rares rapportent des vies. Gratuit avec publicités ; on crée un salon et on partage son code à quatre lettres.",
@@ -1118,6 +1141,7 @@
     "players": { "min": 2, "max": 20 },
     "duration": { "min": 10, "max": 30 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "Draw-and-guess with private rooms, a teams mode and a telephone-style drawing mode. Free with ads; paid passes take bigger groups.",
       "fr": "Dessin à deviner avec salons privés, un mode par équipes et un mode téléphone arabe. Gratuit avec publicités ; des pass payants accueillent de plus grands groupes.",
@@ -1137,6 +1161,7 @@
     "players": { "min": 2, "max": 14 },
     "duration": { "min": 10, "max": 30 },
     "free": true, "noAccount": true, "mobile": false, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "The categories game (Stop, Tutti Frutti) from the makers of Gartic: a random letter, a word to find for each category, then the group checks the answers. Free with ads; private rooms with a password.",
       "fr": "Le petit bac par les créateurs de Gartic : une lettre au hasard, un mot à trouver par catégorie, puis le groupe valide les réponses. Gratuit avec publicités ; salons privés avec mot de passe.",
@@ -1156,6 +1181,7 @@
     "players": { "min": 2, "max": 4 },
     "duration": { "min": 10, "max": 30 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "A Spanish draw-and-guess classic: one player draws a secret word, the others type their guesses. Free with ads; create a private room and share its code.",
       "fr": "Un classique espagnol du dessin à deviner : un joueur dessine un mot secret, les autres écrivent leurs propositions. Gratuit avec publicités ; on crée une salle privée et on partage son code.",
@@ -1175,6 +1201,7 @@
     "players": { "min": 1, "max": 12 },
     "duration": { "min": 10, "max": 30 },
     "free": true, "noAccount": true, "mobile": false, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "A Spanish-language live trivia game: the host opens a room, picks the themes and the answer time, and everyone answers four-choice questions against the clock. Free with ads; join by link or five-letter code.",
       "fr": "Un quiz en direct en espagnol : l'hôte ouvre une salle, choisit les thèmes et le temps de réponse, et chacun répond à des questions à quatre choix contre la montre. Gratuit avec publicités ; on rejoint par lien ou par code à cinq lettres.",
@@ -1212,6 +1239,7 @@
     "players": { "min": 2, "max": 100 },
     "duration": { "min": 10, "max": 30 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "A collection of real-time games in shared rooms: pool, mini golf, a co-op jigsaw, sudoku, a Uno-style card game, ludo and more. Free with ads; create a room and share its link. The number of players depends on the game.",
       "fr": "Une collection de jeux en temps réel dans des salons partagés : billard, mini-golf, puzzle coopératif, sudoku, un jeu de cartes façon Uno, petits chevaux et d'autres. Gratuit avec publicités ; on crée un salon et on partage son lien. Le nombre de joueurs dépend du jeu.",
@@ -1231,6 +1259,7 @@
     "players": { "min": 1, "max": 20 },
     "duration": { "min": 10, "max": 30 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "Online jigsaw puzzles to assemble together: open a puzzle, switch on multiplayer and share the game link; up to 20 people move the pieces at once. Free with ads. More comfortable on a computer or tablet than on a phone.",
       "fr": "Des puzzles en ligne à assembler ensemble : on ouvre un puzzle, on active le mode multijoueur et on partage le lien ; jusqu'à 20 personnes déplacent les pièces en même temps. Gratuit avec publicités. Plus confortable sur ordinateur ou tablette que sur téléphone.",
@@ -1249,6 +1278,7 @@
     "players": { "min": 2, "max": 4 },
     "duration": { "min": 10, "max": 30 },
     "free": true, "noAccount": true, "mobile": false, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "A free GeoGuessr-style game, paid for by ads: guess where the Street View image was taken. Multiplayer lobbies need no account.",
       "fr": "Un jeu gratuit à la GeoGuessr, financé par la publicité : deviner où l'image Street View a été prise. Les salons multijoueurs ne demandent pas de compte.",
@@ -1304,6 +1334,7 @@
     "players": { "min": 2, "max": 255 },
     "duration": { "min": 10, "max": 30 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": false,
     "desc": {
       "en": "Everyone steers a line that keeps growing; the last one not to crash wins the round. Free, no ads, no account: pick a name, create a room and share its link. Several players can share one keyboard.",
       "fr": "Chacun dirige une ligne qui ne cesse de s'allonger ; le dernier à ne pas s'écraser gagne la manche. Gratuit, sans publicité ni compte : on choisit un pseudo, on crée un salon et on partage son lien. Plusieurs joueurs peuvent partager un clavier.",
@@ -1342,6 +1373,7 @@
     "players": { "min": 2, "max": 8 },
     "duration": { "min": 10, "max": 30 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "Everyone writes a believable fake answer to a trivia, picture or map question, then the group votes for the real one. Free; computer-controlled players fill in for small groups.",
       "fr": "Chacun invente une fausse réponse crédible à une question de culture, d'image ou de carte, puis le groupe vote pour la vraie. Gratuit ; des joueurs contrôlés par l'ordinateur complètent les petits groupes.",
@@ -1361,6 +1393,7 @@
     "players": { "min": 2, "max": 1000 },
     "duration": { "min": 10, "max": 30 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "A song-guessing game on any public Spotify or Deezer playlist: the host picks the playlist, shares a room code, and everyone races to name the songs. Free with ads, no account.",
       "fr": "Un blind test sur n'importe quelle playlist publique Spotify ou Deezer : l'hôte choisit la playlist, partage un code de salon, et chacun tente de trouver les titres avant les autres. Gratuit avec publicités, sans compte.",
@@ -1452,6 +1485,7 @@
     "players": { "min": 2, "max": 15 },
     "duration": { "min": 10, "max": 30 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": true,
+    "ads": true,
     "desc": {
       "en": "Sudoku as a race: everyone solves the same grid at once and each block goes to the first player who gets it right. Create a game, share the 4-letter code, up to 15 players. Free with ads.",
       "fr": "Le sudoku en course : tout le monde remplit la même grille en même temps et chaque bloc revient au premier qui le réussit. On crée une partie, on partage le code à 4 lettres, jusqu'à 15 joueurs. Gratuit, avec publicité.",
@@ -1471,6 +1505,7 @@
     "players": { "min": 2, "max": 8 },
     "duration": { "min": 10, "max": 30 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "A tower defence duel: lay the road the enemies will follow and place towers to protect your castle. Play one against one, in teams or together against the waves. Free, with optional purchases.",
       "fr": "Un duel de tower defense : on trace la route que suivront les ennemis et on place des tours pour protéger son château. En face à face, par équipes ou ensemble contre les vagues. Gratuit, avec des achats facultatifs.",
@@ -1489,6 +1524,7 @@
     "players": { "min": 2, "max": 10 },
     "duration": { "min": 5, "max": 15 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": false,
     "desc": {
       "en": "A word duel: you get a few letters and seconds to type a word that contains them, then choose who it hits. Rarer words deal more damage. Free, no ads; bots fill empty seats.",
       "fr": "Un duel de mots : quelques lettres s'affichent, on a quelques secondes pour taper un mot qui les contient, puis on choisit qui il frappe. Plus le mot est rare, plus il fait mal. Gratuit, sans pub ; des robots complètent la table.",
@@ -1525,10 +1561,11 @@
     "players": { "min": 2, "max": 50 },
     "duration": { "min": 5, "max": 15 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": true,
     "desc": {
-      "en": "An estimation game: everyone guesses the same real-world numbers, and the closest guesses send their little rocket higher. The host creates a room and friends join by code on their own phone or computer. Free, no account, no ads.",
-      "fr": "Un jeu d'estimation en anglais : tout le monde devine les mêmes chiffres réels, et les réponses les plus proches font monter leur petite fusée. L'hôte crée un salon et les amis le rejoignent par code, chacun sur son téléphone ou son ordinateur. Gratuit, sans compte et sans publicité.",
-      "es": "Un juego de estimación en inglés: todos adivinan las mismas cifras reales y las respuestas más cercanas hacen subir su pequeño cohete. El anfitrión crea una sala y los amigos entran con un código, cada uno desde su móvil u ordenador. Gratis, sin cuenta y sin publicidad."
+      "en": "An estimation game: everyone guesses the same real-world numbers, and the closest guesses send their little rocket higher. The host creates a room and friends join by code on their own phone or computer. Free with ads, no account.",
+      "fr": "Un jeu d'estimation en anglais : tout le monde devine les mêmes chiffres réels, et les réponses les plus proches font monter leur petite fusée. L'hôte crée un salon et les amis le rejoignent par code, chacun sur son téléphone ou son ordinateur. Gratuit avec publicités, sans compte.",
+      "es": "Un juego de estimación en inglés: todos adivinan las mismas cifras reales y las respuestas más cercanas hacen subir su pequeño cohete. El anfitrión crea una sala y los amigos entran con un código, cada uno desde su móvil u ordenador. Gratis con anuncios, sin cuenta."
     },
     "tested": null
   },
@@ -1543,6 +1580,7 @@
     "players": { "min": 2, "max": 4 },
     "duration": { "min": 25, "max": 50 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "Japanese riichi mahjong at a four-seat table, with bots in the empty seats. A short game takes about 25 minutes. Free, no account; ads and an optional subscription.",
       "fr": "Le mahjong japonais (riichi) à quatre, avec des robots aux places vides. Une partie courte dure environ 25 minutes. Gratuit, sans compte ; de la publicité et un abonnement facultatif.",
@@ -1634,6 +1672,7 @@
     "duration": { "min": 3, "max": 7 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
     "inspiredBy": ["Krillion"],
+    "ads": true,
     "desc": {
       "en": "A category appears and everyone types as many answers as they can in 30 seconds. Each answer moves your krill forward, and rare ones move it further. Free with ads.",
       "fr": "Une catégorie s'affiche et chacun tape un maximum de réponses en 30 secondes. Chaque réponse fait avancer votre krill, et les réponses rares le font avancer plus loin. Gratuit, avec de la publicité.",
@@ -1832,6 +1871,7 @@
     "players": { "min": 2, "max": 12 },
     "duration": { "min": 5, "max": 30 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "Nearly fifty board, party and card games on one site: chess, ludo, backgammon, Imposter, Mafia, Draw and Guess, Hearts and more. Everyone plays on their own device. Free, with ads.",
       "fr": "Près de cinquante jeux de plateau, de soirée et de cartes sur un même site : échecs, petits chevaux, backgammon, Imposteur, Mafia, dessin à deviner, dame de pique… Chacun joue sur son appareil. Gratuit, avec de la publicité.",
@@ -2119,6 +2159,7 @@
     "players": { "min": 2, "max": 12 },
     "duration": { "min": 10, "max": 15 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "Fourteen short party games about your friends (Same Brain, Know Me?, Most Likely To, Draw & Guess, Bluff Me…). Open a room, send one link and play on your own phones. Free with a few ads, never during a round.",
       "fr": "Quatorze petits jeux de soirée sur vos amis (Same Brain, Know Me?, Most Likely To, Draw & Guess, Bluff Me…). On ouvre un salon, on envoie un lien et chacun joue sur son téléphone. Gratuit, avec quelques publicités, jamais pendant une manche.",
@@ -2173,6 +2214,7 @@
     "players": { "min": 2, "max": 15 },
     "duration": { "min": 5, "max": 20 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": true,
+    "ads": true,
     "desc": {
       "en": "A song clip plays for everyone at once, and the first to type its title scores the most; letters of the title appear as hints. Pick a decade or genre pack, or a random mix. A TV mode puts the music and scores on one big screen while everyone guesses from their phone.",
       "fr": "Un extrait de chanson passe chez tout le monde en même temps, et le premier à taper le titre marque le plus de points ; des lettres du titre apparaissent en indice. On choisit une décennie, un genre ou un mélange au hasard. Un mode TV met la musique et les scores sur un grand écran pendant que chacun devine sur son téléphone.",
@@ -2245,6 +2287,7 @@
     "players": { "min": 3, "max": 8 },
     "duration": { "min": 10, "max": 20 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": true,
+    "ads": false,
     "desc": {
       "en": "Each phone shows a secret word, but the imposter gets a slightly different one, like tent instead of cabin. Everyone types a one-word clue, all clues appear on the big screen at once, then the group votes. A Phones only mode works without a shared screen.",
       "fr": "Chaque téléphone affiche un mot secret, mais l'imposteur en reçoit un légèrement différent, comme « tente » au lieu de « cabane ». Chacun tape un indice d'un mot, tous s'affichent en même temps sur le grand écran, puis le groupe vote. Un mode « téléphones seulement » se passe d'écran commun.",
@@ -2264,6 +2307,7 @@
     "players": { "min": 1, "max": 12 },
     "duration": { "min": 5, "max": 30 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": false,
     "desc": {
       "en": "About thirty short games to switch between in the same room: remember a color and mix it from memory, race across Wikipedia, guess the year of a photo, draw, caption memes or bluff your way into the least crowded lift. One person opens a room and shares the link. No ads.",
       "fr": "Une trentaine de petits jeux qu'on enchaîne dans le même salon : retenir une couleur puis la recréer de mémoire, courir d'un article Wikipédia à l'autre, deviner l'année d'une photo, dessiner, légender des mèmes ou bluffer pour monter dans l'ascenseur le moins plein. Une personne ouvre un salon et partage le lien. En anglais, sans pub.",
@@ -2282,6 +2326,7 @@
     "players": { "min": 2, "max": 5 },
     "duration": { "min": 5, "max": 20 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": false,
     "desc": {
       "en": "Two to four archers defend a raft on a river. If a teammate falls, you have seven seconds to hit the green + and bring them back. Play on a phone, a computer or a Meta Quest headset, mixed in the same game, by sharing a six-digit code. A versus mode takes up to five, with bots.",
       "fr": "De deux à quatre archers défendent un radeau sur une rivière. Si un coéquipier tombe, on a sept secondes pour toucher le + vert et le ramener. On joue sur téléphone, sur ordinateur ou avec un casque Meta Quest, mélangés dans la même partie, en partageant un code à six chiffres. Un mode duel va jusqu'à cinq, avec des robots. En anglais.",
@@ -2300,6 +2345,7 @@
     "players": { "min": 1, "max": 16 },
     "duration": { "min": 5, "max": 30 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": true,
+    "ads": false,
     "desc": {
       "en": "Twenty-four party games on one TV or computer screen, with each phone as a controller: toy-car races, obstacle courses, team cooking, disc golf, drawing and bluffing. Everyone joins with a four-letter code, and computer players fill the empty spots. A few games have toilet humour.",
       "fr": "Vingt-quatre jeux de soirée sur un même écran de télé ou d'ordinateur, chaque téléphone servant de manette : courses de petites voitures, parcours d'obstacles, cuisine en équipe, disc golf, dessin et bluff. Chacun rejoint avec un code de quatre lettres, et des joueurs ordinateur comblent les places vides. Quelques jeux ont un humour pipi-caca. En anglais.",
@@ -2319,6 +2365,7 @@
     "players": { "min": 2, "max": 90 },
     "duration": { "min": 30, "max": 120 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": false,
     "desc": {
       "en": "Texas Hold'em or Omaha at a private table, reached only by its link or code: a one-table Sit & Go, a tournament of up to 90, or a casual game you come and go from. Turn on your camera to read a bluff, and add bots to fill the seats. Chips are points only: nothing to buy and no prizes; 18 and over.",
       "fr": "Du Texas Hold'em ou de l'Omaha à une table privée, qu'on rejoint seulement par son lien ou son code : Sit & Go sur une table, tournoi jusqu'à 90 joueurs ou partie libre où l'on va et vient. On allume sa caméra pour lire un bluff, et des robots complètent les places. Les jetons ne sont que des points : rien à acheter, rien à gagner ; 18 ans et plus.",
@@ -2337,6 +2384,7 @@
     "players": { "min": 1, "max": 24 },
     "duration": { "min": 5, "max": 10 },
     "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "ads": true,
     "desc": {
       "en": "Everyone gets the same letters and races to make three, four, then five words before the box seals. Stack your words so that the columns spell extra words, and find rarer ones: words others also found score less. Free with ads; join by link or code.",
       "fr": "Tout le monde reçoit les mêmes lettres et doit former trois, quatre puis cinq mots avant que la boîte se ferme. On empile ses mots pour que les colonnes en forment d'autres, et on cherche les plus rares : un mot trouvé aussi par les autres rapporte moins. Gratuit avec publicités ; on rejoint par lien ou par code. En anglais.",
