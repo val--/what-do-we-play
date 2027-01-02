@@ -935,5 +935,13 @@
     "lastOk": "2027-01-02",
     "lastResult": "HTTP 200",
     "added": "2027-01-02"
+  },
+  "boxtina": {
+    "state": "online",
+    "fails": 0,
+    "lastChecked": "2027-01-02",
+    "lastOk": "2027-01-02",
+    "lastResult": "HTTP 200",
+    "added": "2027-01-02"
   }
 }
