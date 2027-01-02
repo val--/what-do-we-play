@@ -2466,5 +2466,24 @@
       "es": "Todos reciben las mismas letras y compiten por formar tres, cuatro y luego cinco palabras antes de que se cierre la caja. Se apilan las palabras para que las columnas formen otras, y conviene buscar las más raras: una palabra que otros también encontraron vale menos. Gratis con anuncios; se entra con enlace o código. En inglés."
     },
     "tested": null
+  },
+  {
+    "id": "spielo",
+    "name": "Spielo.io",
+    "url": "https://spielo.io/",
+    "keyword": "Spielo.io",
+    "types": ["collection", "quiz", "drawing", "geography"],
+    "languages": ["en"],
+    "audience": ["family", "friends", "coworkers"],
+    "players": { "min": 1, "max": 10 },
+    "duration": { "min": 5, "max": 20 },
+    "free": true, "noAccount": true, "mobile": true, "sharedScreen": true,
+    "ads": true,
+    "desc": {
+      "en": "Answer trivia questions against the clock, draw a secret word while the others guess, or find where you are in a Street View panorama and drop a pin on the map. A mixed game shuffles the three. Free with ads, no account; a TV can join as a shared screen.",
+      "fr": "Un quiz en anglais où les réponses rapides rapportent plus, un jeu de dessin où l'on fait deviner un mot secret, et une manche Street View où il faut placer sur la carte l'endroit où l'on se trouve. Une partie mixte enchaîne les trois. Gratuit avec publicités, sans compte ; une télé peut servir d'écran commun.",
+      "es": "Un juego de preguntas en inglés donde las respuestas rápidas suman más, un juego de dibujo para adivinar una palabra secreta y una ronda en Street View para marcar en el mapa dónde estás. Una partida mixta combina las tres. Gratis con anuncios y sin cuenta; un televisor puede servir de pantalla compartida."
+    },
+    "tested": null
   }
 ]
