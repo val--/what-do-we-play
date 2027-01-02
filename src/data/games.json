@@ -2323,12 +2323,12 @@
     "audience": ["family", "friends"],
     "players": { "min": 3, "max": 6 },
     "duration": { "min": 30, "max": 60 },
-    "free": true, "noAccount": true, "mobile": true, "sharedScreen": false,
+    "free": false, "noAccount": false, "mobile": true, "sharedScreen": false,
     "ads": false,
     "desc": {
-      "en": "Each round, you bid how many tricks you will win, then try to take exactly that many. Wizards always win a trick and Jesters always lose, and one card is added per round. Private rooms with friends need no account; public matches do.",
-      "fr": "À chaque manche, on annonce combien de plis on va remporter, puis on essaie d'en faire exactement autant. Les Magiciens gagnent toujours le pli, les Bouffons le perdent, et chaque manche ajoute une carte en main. Les salons privés entre amis se jouent sans compte ; les parties publiques en demandent un.",
-      "es": "En cada ronda se apuesta cuántas bazas se van a ganar y luego hay que hacer exactamente esas. Los Magos siempre ganan la baza y los Bufones la pierden, y cada ronda suma una carta a la mano. Las salas privadas con amigos no piden cuenta; las partidas públicas sí."
+      "en": "Each round, you bid how many tricks you will win, then try to take exactly that many. Wizards always win a trick and Jesters always lose, and one card is added per round. Playing solo against bots is free without an account; hosting a private room for friends needs an account and Premium, with a seven-day free trial.",
+      "fr": "À chaque manche, on annonce combien de plis on va remporter, puis on essaie d'en faire exactement autant. Les Magiciens gagnent toujours le pli, les Bouffons le perdent, et chaque manche ajoute une carte en main. Jouer seul contre des bots est gratuit et sans compte ; pour créer un salon privé entre amis, l'hôte doit avoir un compte et Premium, avec sept jours d'essai gratuit.",
+      "es": "En cada ronda se apuesta cuántas bazas se van a ganar y luego hay que hacer exactamente esas. Los Magos siempre ganan la baza y los Bufones la pierden, y cada ronda suma una carta a la mano. Jugar solo contra bots es gratis y sin cuenta; para crear una sala privada con amigos, el anfitrión necesita una cuenta y Premium, con siete días de prueba gratis."
     },
     "tested": null
   },
